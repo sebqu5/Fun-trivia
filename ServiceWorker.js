@@ -1,4 +1,4 @@
-const CACHE_VERSION = "funtrivia-v4.2.6";
+const CACHE_VERSION = "funtrivia-v4.2.7";
 const CACHE_NAME = CACHE_VERSION;
 
 const BASE_PATH = "/Fun-trivia/";
