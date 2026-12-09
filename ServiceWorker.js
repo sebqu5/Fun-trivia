@@ -1,11 +1,7 @@
-const CACHE_VERSION = "funtrivia-v4.2.2";
+const CACHE_VERSION = "funtrivia-v4.2.3";
+const CACHE_NAME = CACHE_VERSION;
 
 const BASE_PATH = "/Fun-trivia/";
-const CACHE_NAME = `${CACHE_VERSION}`;
-
-/* ===============================
-   FILES TO PRECACHE
-================================= */
 
 const PRECACHE_URLS = [
     BASE_PATH,
@@ -18,96 +14,106 @@ const PRECACHE_URLS = [
     BASE_PATH + "icon-512.png"
 ];
 
-/* ===============================
-   INSTALL
-================================= */
-
+/* INSTALL */
 self.addEventListener("install", event => {
     event.waitUntil((async () => {
-
         const cache = await caches.open(CACHE_NAME);
 
-        // Force fresh downloads (ignore HTTP cache)
         for (const url of PRECACHE_URLS) {
             try {
-                const response = await fetch(url, { cache: "no-store" });
-                await cache.put(url, response);
+                const response = await fetch(url, {
+                    cache: "no-store"
+                });
+
+                if (response.ok) {
+                    await cache.put(url, response);
+                } else {
+                    console.warn("Could not cache:", url, response.status);
+                }
             } catch (err) {
                 console.warn("Failed to cache:", url, err);
             }
         }
 
-        // Activate immediately
-        self.skipWaiting();
-
+        await self.skipWaiting();
     })());
 });
 
-/* ===============================
-   ACTIVATE
-================================= */
-
+/* ACTIVATE */
 self.addEventListener("activate", event => {
     event.waitUntil((async () => {
-
         const keys = await caches.keys();
 
-        // Delete old versions
         await Promise.all(
             keys.map(key => {
-                if (key !== CACHE_NAME) {
+                // Only delete older caches belonging to this game.
+                if (
+                    key.startsWith("funtrivia-") &&
+                    key !== CACHE_NAME
+                ) {
                     return caches.delete(key);
                 }
             })
         );
 
         await self.clients.claim();
-
-        // Notify open tabs about update
-        const clients = await self.clients.matchAll();
-        clients.forEach(client =>
-            client.postMessage({ type: "NEW_VERSION" })
-        );
-
     })());
 });
 
-/* ===============================
-   FETCH
-================================= */
-
+/* FETCH */
 self.addEventListener("fetch", event => {
-
     const request = event.request;
 
-    /* ---------- index.html ----------
-       Network-first so updates appear */
-    if (request.url.endsWith("index.html")) {
-        event.respondWith(
-            fetch(request)
-                .then(response => {
-                    caches.open(CACHE_NAME)
-                        .then(cache => cache.put(request, response.clone()));
-                    return response;
-                })
-                .catch(() => caches.match(request))
-        );
+    // Only handle GET requests.
+    if (request.method !== "GET") return;
+
+    const url = new URL(request.url);
+
+    // Only handle requests belonging to this GitHub Pages site.
+    if (url.origin !== self.location.origin) return;
+
+    /* INDEX.HTML: network first */
+    if (url.pathname.endsWith("/index.html") ||
+        url.pathname === BASE_PATH) {
+
+        event.respondWith((async () => {
+            try {
+                const response = await fetch(request);
+
+                if (response.ok) {
+                    const cache = await caches.open(CACHE_NAME);
+                    await cache.put(request, response.clone());
+                }
+
+                return response;
+            } catch (err) {
+                const cached = await caches.match(request);
+                return cached || caches.match(BASE_PATH + "index.html");
+            }
+        })());
+
         return;
     }
 
-    /* ---------- Navigation fallback (iOS fix) ---------- */
+    /* NAVIGATION: cached game fallback */
     if (request.mode === "navigate") {
-        event.respondWith(
-            caches.match(BASE_PATH + "index.html")
-                .then(response => response || fetch(request))
-        );
+        event.respondWith((async () => {
+            try {
+                return await fetch(request);
+            } catch (err) {
+                return await caches.match(BASE_PATH + "index.html");
+            }
+        })());
+
         return;
     }
 
-    /* ---------- Unity files ----------
-       Cache-first for performance */
-    event.respondWith(
-        caches.match(request)
-            .then(response => response || fetch(request))
-    );
+    /* OTHER GAME FILES: cache first */
+    event.respondWith((async () => {
+        const cached = await caches.match(request);
+
+        if (cached) return cached;
+
+        return fetch(request);
+    })());
 });
