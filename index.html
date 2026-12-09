@@ -81,24 +81,28 @@
             }
         }
 
-        function fatalError(message) {
-            if (recovering) return;
+       function fatalError(message) {
+    if (recovering) return;
 
-            recovering = true;
-            console.error(message);
+    recovering = true;
 
-            stopAudio();
+    console.error("UNITY FATAL ERROR:", message);
 
-            if (unityInstance && unityInstance.Quit) {
-                unityInstance.Quit()
-                    .catch(() => {})
-                    .finally(() => {
-                        location.reload();
-                    });
-            } else {
-                location.reload();
-            }
-        }
+    stopAudio();
+
+    // Stop automatic reloads so errors can be investigated.
+    var warningBanner = document.querySelector("#unity-warning");
+
+    warningBanner.style.display = "block";
+    warningBanner.innerHTML =
+        '<div style="background:#b00020;color:white;padding:15px;">' +
+        '<strong>Game loading failed</strong><br>' +
+        String(message) +
+        '<br><br>Please refresh the page to try again.' +
+        '</div>';
+
+    document.querySelector("#unity-loading-bar").style.display = "none";
+}
 
         var buildUrl = "Build";
         var loaderUrl = buildUrl + "/FunTriviaBuild.loader.js";
