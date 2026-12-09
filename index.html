@@ -1,150 +1,242 @@
+
 <!DOCTYPE html>
 <html lang="en-us">
-  <head>
+<head>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#FFD700">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unity Web Player | Fun trivia</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  </head>
-  <body>
+</head>
+
+<body>
     <div id="unity-container" class="unity-desktop">
-      <div id="unity-fullscreen-container">
         <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
-        <div id="unity-loading-container">
-          <div id="unity-loading-bar">
+
+        <div id="unity-loading-bar">
             <div id="unity-logo"></div>
             <div id="unity-progress-bar-empty">
-              <div id="unity-progress-bar-full"></div>
+                <div id="unity-progress-bar-full"></div>
             </div>
-          </div>
         </div>
-      </div>
-      <div id="unity-warning"> </div>
-      <div id="unity-footer">
-        <div id="unity-logo-title-footer"></div>
-        <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">Fun trivia</div>
-      </div>
+
+        <div id="unity-warning"></div>
+
+        <div id="unity-footer">
+            <div id="unity-logo-title-footer"></div>
+            <div id="unity-fullscreen-button"></div>
+            <div id="unity-build-title">Fun trivia</div>
+        </div>
     </div>
+
     <script>
-      let canvas = document.querySelector("#unity-canvas");
-      let fullscreenContainer = document.querySelector("#unity-fullscreen-container");
+        var canvas = document.querySelector("#unity-canvas");
+        var unityInstance = null;
+        var recovering = false;
+        var unityLoadStarted = false;
 
-      // Shows a temporary message banner/ribbon for a few seconds, or
-      // a permanent error message on top of the canvas if type=='error'.
-      // If type=='warning', a yellow highlight color is used.
-      // Modify or remove this function to customize the visually presented
-      // way that non-critical warnings and error messages are presented to the
-      // user.
-      function unityShowBanner(msg, type) {
-        var warningBanner = document.querySelector("#unity-warning");
-        function updateBannerVisibility() {
-          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
-        }
-        var div = document.createElement('div');
-        div.innerHTML = msg;
-        warningBanner.appendChild(div);
-        if (type == 'error') div.style = 'background: red; padding: 10px;';
-        else {
-          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
-          setTimeout(function() {
-            warningBanner.removeChild(div);
+        function unityShowBanner(msg, type) {
+            var warningBanner = document.querySelector("#unity-warning");
+
+            function updateBannerVisibility() {
+                warningBanner.style.display =
+                    warningBanner.children.length ? "block" : "none";
+            }
+
+            var div = document.createElement("div");
+            div.innerHTML = msg;
+            warningBanner.appendChild(div);
+
+            if (type === "error") {
+                div.style = "background: red; padding: 10px;";
+            } else {
+                if (type === "warning") {
+                    div.style = "background: yellow; padding: 10px;";
+                }
+
+                setTimeout(function () {
+                    if (div.parentNode === warningBanner) {
+                        warningBanner.removeChild(div);
+                    }
+                    updateBannerVisibility();
+                }, 5000);
+            }
+
             updateBannerVisibility();
-          }, 5000);
         }
-        updateBannerVisibility();
-      }
 
-      var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/FunTriviaBuild.loader.js";
-      var config = {
-        arguments: [],
-        dataUrl: buildUrl + "/FunTriviaBuild.data",
-        frameworkUrl: buildUrl + "/FunTriviaBuild.framework.js",
-        codeUrl: buildUrl + "/FunTriviaBuild.wasm",
-        streamingAssetsUrl: "StreamingAssets",
+        function stopAudio() {
+            if (!unityInstance) return;
 
-        // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
-        // you can pass fullscreenElementID: "my-unity-fullscreen-container-id", in this configuration field to
-        // explicitly point to the element tree root that is displayed in fullscreen mode.
-        fullscreenElementID: "unity-fullscreen-container",
+            try {
+                unityInstance.SendMessage("audio", "StopAllAudio");
+            } catch (e) {
+                console.warn(e);
+            }
+        }
 
-        companyName: "DefaultCompany",
-        productName: "Fun trivia",
-        productVersion: "1.0",
-        showBanner: unityShowBanner,
-        // errorHandler: function(err, url, line) {
-        //    alert("error " + err + " occurred at line " + line);
-        //    // Return 'true' if you handled this error and don't want Unity
-        //    // to process it further, 'false' otherwise.
-        //    return true;
-        // },
-      };
+       function fatalError(message) {
+    if (recovering) return;
 
-      // By default, Unity keeps WebGL canvas render target size matched with
-      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
-      // Set this to false if you want to decouple this synchronization from
-      // happening inside the engine, and you would instead like to size up
-      // the canvas DOM size and WebGL render target sizes yourself.
-      // config.matchWebGLToCanvasSize = false;
+    recovering = true;
 
-      // If you would like all file writes inside Unity Application.persistentDataPath
-      // directory to automatically persist so that the contents are remembered when
-      // the user revisits the site the next time, uncomment the following line:
-      // config.autoSyncPersistentDataPath = true;
-      // This autosyncing is currently not the default behavior to avoid regressing
-      // existing user projects that might rely on the earlier manual
-      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
-      // expected to change.
+    console.error("UNITY FATAL ERROR:", message);
 
-      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-        // Mobile device style: fill the whole browser client area with the game canvas:
+    stopAudio();
 
-        var meta = document.createElement('meta');
-        meta.name = 'viewport';
-        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
-        document.getElementsByTagName('head')[0].appendChild(meta);
-        document.querySelector("#unity-container").className = "unity-mobile";
-        canvas.className = "unity-mobile";
+    // Stop automatic reloads so errors can be investigated.
+    var warningBanner = document.querySelector("#unity-warning");
 
-        // To lower canvas resolution on mobile devices to gain some
-        // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+    warningBanner.style.display = "block";
+    warningBanner.innerHTML =
+        '<div style="background:#b00020;color:white;padding:15px;">' +
+        '<strong>Game loading failed</strong><br>' +
+        String(message) +
+        '<br><br>Please refresh the page to try again.' +
+        '</div>';
 
+    document.querySelector("#unity-loading-bar").style.display = "none";
+}
 
-      } else {
-        // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "960px";
-        fullscreenContainer.style.height = "600px";
-      }
+        var buildUrl = "Build";
+        var loaderUrl = buildUrl + "/FunTriviaBuild.loader.js";
 
+        var config = {
+            arguments: [],
+            dataUrl: buildUrl + "/FunTriviaBuild.data",
+            frameworkUrl: buildUrl + "/FunTriviaBuild.framework.js",
+            codeUrl: buildUrl + "/FunTriviaBuild.wasm",
+            streamingAssetsUrl: "StreamingAssets",
+            companyName: "DefaultCompany",
+            productName: "Fun trivia",
+            productVersion: "1.0",
+            showBanner: unityShowBanner,
 
-      var script = document.createElement("script");
-      script.src = loaderUrl;
-      script.onload = () => {
-        const loadingContainer = document.querySelector("#unity-loading-container");
-        const progressBarFull = document.querySelector("#unity-progress-bar-full");
+            errorHandler: function (err, url, line) {
+                console.error(err);
+                return true;
+            }
+        };
 
-        createUnityInstance(canvas, config, (progress) => {
-          if (progress < 1) {
-            loadingContainer.style.display = "block";
-            progressBarFull.style.width = 100 * progress + "%";
-          } else {
-            loadingContainer.style.display = "none";
-          }
-        }).then((unityInstance) => {
-                document.querySelector("#unity-fullscreen-button").onclick = () => {
-                  unityInstance.SetFullscreen(1);
-                };
+        /* MOBILE AND DESKTOP LAYOUT */
 
-              }).catch((message) => {
-                alert(message);
-              });
+        if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+            var meta = document.querySelector('meta[name="viewport"]');
+
+            meta.content =
+                "width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes";
+
+            document.querySelector("#unity-container").className =
+                "unity-mobile";
+
+            canvas.className = "unity-mobile";
+        } else {
+            canvas.style.width = "960px";
+            canvas.style.height = "600px";
+        }
+
+        /* WEBGL CONTEXT */
+
+        canvas.addEventListener("webglcontextlost", function (e) {
+            e.preventDefault();
+            console.warn("WebGL context lost");
+        });
+
+        /* UNITY LOADING */
+
+        document.querySelector("#unity-loading-bar").style.display = "block";
+
+        function loadUnity() {
+            if (unityLoadStarted) return;
+            unityLoadStarted = true;
+
+            var loadTimeout = setTimeout(function () {
+                fatalError("Unity load timed out");
+            }, 60000);
+
+            var script = document.createElement("script");
+            script.src = loaderUrl;
+
+            script.onload = function () {
+                createUnityInstance(
+                    canvas,
+                    config,
+                    function (progress) {
+                        document.querySelector(
+                            "#unity-progress-bar-full"
+                        ).style.width = (100 * progress) + "%";
+                    }
+                ).then(function (instance) {
+                    clearTimeout(loadTimeout);
+
+                    unityInstance = instance;
+
+                    document.querySelector(
+                        "#unity-loading-bar"
+                    ).style.display = "none";
+
+                    document.querySelector(
+                        "#unity-fullscreen-button"
+                    ).onclick = function () {
+                        unityInstance.SetFullscreen(1);
+                    };
+
+                }).catch(function (message) {
+                    clearTimeout(loadTimeout);
+                    fatalError(message);
+                });
             };
 
-      document.body.appendChild(script);
+            script.onerror = function () {
+                clearTimeout(loadTimeout);
+                fatalError("Failed to load Unity loader.");
+            };
+
+            document.body.appendChild(script);
+        }
+
+        /* SERVICE WORKER REGISTRATION */
+
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("./ServiceWorker.js")
+                .then(function (registration) {
+                    console.log(
+                        "Service Worker registered:",
+                        registration.scope
+                    );
+
+                    loadUnity();
+                })
+                .catch(function (err) {
+                    console.warn(
+                        "Service Worker registration failed:",
+                        err
+                    );
+
+                    // The game can still run online without the service worker.
+                    loadUnity();
+                });
+        } else {
+            loadUnity();
+        }
+
+        /* AUDIO HANDLING */
+
+        document.addEventListener("visibilitychange", function () {
+            if (document.hidden) {
+                stopAudio();
+            }
+        });
+
+        window.addEventListener("pagehide", stopAudio);
+        window.addEventListener("blur", stopAudio);
 
     </script>
-  </body>
+</body>
 </html>
