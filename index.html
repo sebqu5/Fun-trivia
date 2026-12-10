@@ -6,7 +6,6 @@
     <meta name="theme-color" content="#FFD700">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="apple-touch-icon" href="icon-192.png">
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -81,28 +80,25 @@
             }
         }
 
-       function fatalError(message) {
-    if (recovering) return;
+        function fatalError(message) {
+            if (recovering) return;
 
-    recovering = true;
+            recovering = true;
+            console.error("UNITY FATAL ERROR:", message);
+            stopAudio();
 
-    console.error("UNITY FATAL ERROR:", message);
+            var warningBanner = document.querySelector("#unity-warning");
 
-    stopAudio();
+            warningBanner.style.display = "block";
+            warningBanner.innerHTML =
+                '<div style="background:#b00020;color:white;padding:15px;">' +
+                '<strong>Game loading failed</strong><br>' +
+                String(message) +
+                '<br><br>Please refresh the page to try again.' +
+                '</div>';
 
-    // Stop automatic reloads so errors can be investigated.
-    var warningBanner = document.querySelector("#unity-warning");
-
-    warningBanner.style.display = "block";
-    warningBanner.innerHTML =
-        '<div style="background:#b00020;color:white;padding:15px;">' +
-        '<strong>Game loading failed</strong><br>' +
-        String(message) +
-        '<br><br>Please refresh the page to try again.' +
-        '</div>';
-
-    document.querySelector("#unity-loading-bar").style.display = "none";
-}
+            document.querySelector("#unity-loading-bar").style.display = "none";
+        }
 
         var buildUrl = "Build";
         var loaderUrl = buildUrl + "/FunTriviaBuild.loader.js";
@@ -174,7 +170,6 @@
                     }
                 ).then(function (instance) {
                     clearTimeout(loadTimeout);
-
                     unityInstance = instance;
 
                     document.querySelector(
@@ -201,30 +196,93 @@
             document.body.appendChild(script);
         }
 
-        /* SERVICE WORKER REGISTRATION */
+        /* SERVICE WORKER UPDATE HANDLING */
 
-        if ("serviceWorker" in navigator) {
-            navigator.serviceWorker.register("./ServiceWorker.js")
-                .then(function (registration) {
-                    console.log(
-                        "Service Worker registered:",
-                        registration.scope
+        async function registerServiceWorker() {
+            if (!("serviceWorker" in navigator)) {
+                loadUnity();
+                return;
+            }
+
+            try {
+                const registration =
+                    await navigator.serviceWorker.register(
+                        "./ServiceWorker.js",
+                        { updateViaCache: "none" }
                     );
 
-                    loadUnity();
-                })
-                .catch(function (err) {
-                    console.warn(
-                        "Service Worker registration failed:",
-                        err
-                    );
+                console.log(
+                    "Service Worker registered:",
+                    registration.scope
+                );
 
-                    // The game can still run online without the service worker.
-                    loadUnity();
-                });
-        } else {
-            loadUnity();
+                /* Ask the browser to check for a newer version. */
+                await registration.update();
+
+                /* Wait for an installing worker to finish. */
+                if (registration.installing) {
+                    await new Promise(function (resolve) {
+                        const worker = registration.installing;
+
+                        if (!worker) {
+                            resolve();
+                            return;
+                        }
+
+                        worker.addEventListener("statechange", function () {
+                            if (
+                                worker.state === "installed" ||
+                                worker.state === "redundant"
+                            ) {
+                                resolve();
+                            }
+                        });
+                    });
+                }
+
+                /*
+                 * If a new worker takes control, reload once
+                 * so the entire page uses the new cache.
+                 */
+                let reloading = false;
+
+                navigator.serviceWorker.addEventListener(
+                    "controllerchange",
+                    function () {
+                        if (reloading) return;
+
+                        reloading = true;
+                        window.location.reload();
+                    }
+                );
+
+                /*
+                 * Wait for the active worker to control this page.
+                 */
+                if (!navigator.serviceWorker.controller) {
+                    await new Promise(function (resolve) {
+                        navigator.serviceWorker.addEventListener(
+                            "controllerchange",
+                            resolve,
+                            { once: true }
+                        );
+                    });
+                }
+
+                loadUnity();
+
+            } catch (error) {
+                console.warn(
+                    "Service Worker update failed:",
+                    error
+                );
+
+                /* Allow the game to run online without it. */
+                loadUnity();
+            }
         }
+
+        registerServiceWorker();
 
         /* AUDIO HANDLING */
 
@@ -236,7 +294,6 @@
 
         window.addEventListener("pagehide", stopAudio);
         window.addEventListener("blur", stopAudio);
-
     </script>
 </body>
 </html>
