@@ -1,17 +1,20 @@
-const CACHE_VERSION = "funtrivia-v4.2.9";
+/* VERSION: Increase this number for every new game release. */
+const CACHE_VERSION = "funtrivia-v4.2.10";
 const CACHE_NAME = CACHE_VERSION;
+const CACHE_PREFIX = "funtrivia-";
 
 const BASE_PATH = "/Fun-trivia/";
 
+/* Essential files required to run the game. */
 const PRECACHE_URLS = [
     BASE_PATH,
     BASE_PATH + "index.html",
+    BASE_PATH + "TemplateData/style.css",
+    BASE_PATH + "TemplateData/favicon.ico",
     BASE_PATH + "Build/FunTriviaBuild.loader.js",
     BASE_PATH + "Build/FunTriviaBuild.framework.js",
     BASE_PATH + "Build/FunTriviaBuild.data",
-    BASE_PATH + "Build/FunTriviaBuild.wasm",
-    BASE_PATH + "icon-192.png",
-    BASE_PATH + "icon-512.png"
+    BASE_PATH + "Build/FunTriviaBuild.wasm"
 ];
 
 /* INSTALL */
@@ -19,23 +22,30 @@ self.addEventListener("install", event => {
     event.waitUntil((async () => {
         const cache = await caches.open(CACHE_NAME);
 
-        for (const url of PRECACHE_URLS) {
-            try {
+        try {
+            for (const url of PRECACHE_URLS) {
                 const response = await fetch(url, {
                     cache: "no-store"
                 });
 
-                if (response.ok) {
-                    await cache.put(url, response);
-                } else {
-                    console.warn("Could not cache:", url, response.status);
+                if (!response.ok) {
+                    throw new Error(
+                        "Failed to download " + url +
+                        " (HTTP " + response.status + ")"
+                    );
                 }
-            } catch (err) {
-                console.warn("Failed to cache:", url, err);
-            }
-        }
 
-        await self.skipWaiting();
+                await cache.put(url, response);
+            }
+
+            /* Activate the new version once all files are ready. */
+            await self.skipWaiting();
+
+        } catch (error) {
+            await caches.delete(CACHE_NAME);
+            console.error("Game update installation failed:", error);
+            throw error;
+        }
     })());
 });
 
@@ -46,9 +56,8 @@ self.addEventListener("activate", event => {
 
         await Promise.all(
             keys.map(key => {
-                // Only delete older caches belonging to this game.
                 if (
-                    key.startsWith("funtrivia-") &&
+                    key.startsWith(CACHE_PREFIX) &&
                     key !== CACHE_NAME
                 ) {
                     return caches.delete(key);
@@ -57,6 +66,8 @@ self.addEventListener("activate", event => {
         );
 
         await self.clients.claim();
+
+        console.log("Fun Trivia cache activated:", CACHE_VERSION);
     })());
 });
 
@@ -64,56 +75,79 @@ self.addEventListener("activate", event => {
 self.addEventListener("fetch", event => {
     const request = event.request;
 
-    // Only handle GET requests.
     if (request.method !== "GET") return;
 
     const url = new URL(request.url);
 
-    // Only handle requests belonging to this GitHub Pages site.
+    /* Only handle this GitHub Pages website. */
     if (url.origin !== self.location.origin) return;
+    if (!url.pathname.startsWith(BASE_PATH)) return;
 
-    /* INDEX.HTML: network first */
-    if (url.pathname.endsWith("/index.html") ||
-        url.pathname === BASE_PATH) {
-
+    /* HTML: network first, cached fallback for offline use. */
+    if (
+        request.mode === "navigate" ||
+        url.pathname.endsWith("/index.html") ||
+        url.pathname === BASE_PATH
+    ) {
         event.respondWith((async () => {
             try {
-                const response = await fetch(request);
+                const response = await fetch(request, {
+                    cache: "no-store"
+                });
 
                 if (response.ok) {
                     const cache = await caches.open(CACHE_NAME);
-                    await cache.put(request, response.clone());
+                    await cache.put(
+                        BASE_PATH + "index.html",
+                        response.clone()
+                    );
                 }
 
                 return response;
-            } catch (err) {
-                const cached = await caches.match(request);
-                return cached || caches.match(BASE_PATH + "index.html");
+
+            } catch (error) {
+                const cache = await caches.open(CACHE_NAME);
+
+                return await cache.match(BASE_PATH + "index.html") ||
+                    new Response(
+                        "Game unavailable. Please reconnect to the internet.",
+                        {
+                            status: 503,
+                            headers: {
+                                "Content-Type": "text/plain"
+                            }
+                        }
+                    );
             }
         })());
 
         return;
     }
 
-    /* NAVIGATION: cached game fallback */
-    if (request.mode === "navigate") {
-        event.respondWith((async () => {
-            try {
-                return await fetch(request);
-            } catch (err) {
-                return await caches.match(BASE_PATH + "index.html");
-            }
-        })());
-
-        return;
-    }
-
-    /* OTHER GAME FILES: cache first */
+    /* Other files: use this version's cache first. */
     event.respondWith((async () => {
-        const cached = await caches.match(request);
+        const cache = await caches.open(CACHE_NAME);
+        const cached = await cache.match(request);
 
         if (cached) return cached;
 
-        return fetch(request);
+        try {
+            const response = await fetch(request);
+
+            if (response.ok) {
+                await cache.put(request, response.clone());
+            }
+
+            return response;
+
+        } catch (error) {
+            return new Response("File unavailable offline.", {
+                status: 503
+            });
+        }
     })());
 });
+
+
+
+2. Our version-numbering rule
