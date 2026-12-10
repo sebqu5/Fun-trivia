@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#FFD700">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unity Web Player | Fun trivia</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
@@ -16,12 +16,15 @@
 
 <body>
     <div id="unity-container" class="unity-desktop">
-        <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
-
-        <div id="unity-loading-bar">
-            <div id="unity-logo"></div>
-            <div id="unity-progress-bar-empty">
-                <div id="unity-progress-bar-full"></div>
+        <div id="unity-fullscreen-container">
+            <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
+            <div id="unity-loading-container">
+                <div id="unity-loading-bar">
+                    <div id="unity-logo"></div>
+                    <div id="unity-progress-bar-empty">
+                        <div id="unity-progress-bar-full"></div>
+                    </div>
+                </div>
             </div>
         </div>
 
@@ -35,10 +38,13 @@
     </div>
 
     <script>
-        var canvas = document.querySelector("#unity-canvas");
-        var unityInstance = null;
-        var recovering = false;
-        var unityLoadStarted = false;
+        let canvas = document.querySelector("#unity-canvas");
+        let fullscreenContainer =
+            document.querySelector("#unity-fullscreen-container");
+
+        let recovering = false;
+        let unityInstance = null;
+        let unityLoadStarted = false;
 
         function unityShowBanner(msg, type) {
             var warningBanner = document.querySelector("#unity-warning");
@@ -52,10 +58,10 @@
             div.innerHTML = msg;
             warningBanner.appendChild(div);
 
-            if (type === "error") {
+            if (type == "error") {
                 div.style = "background: red; padding: 10px;";
             } else {
-                if (type === "warning") {
+                if (type == "warning") {
                     div.style = "background: yellow; padding: 10px;";
                 }
 
@@ -70,34 +76,22 @@
             updateBannerVisibility();
         }
 
-        function stopAudio() {
-            if (!unityInstance) return;
-
-            try {
-                unityInstance.SendMessage("audio", "StopAllAudio");
-            } catch (e) {
-                console.warn(e);
-            }
-        }
-
         function fatalError(message) {
             if (recovering) return;
 
             recovering = true;
-            console.error("UNITY FATAL ERROR:", message);
+            console.error(message);
             stopAudio();
 
-            var warningBanner = document.querySelector("#unity-warning");
-
-            warningBanner.style.display = "block";
-            warningBanner.innerHTML =
-                '<div style="background:#b00020;color:white;padding:15px;">' +
-                '<strong>Game loading failed</strong><br>' +
-                String(message) +
-                '<br><br>Please refresh the page to try again.' +
-                '</div>';
-
-            document.querySelector("#unity-loading-bar").style.display = "none";
+            if (unityInstance && unityInstance.Quit) {
+                unityInstance.Quit()
+                    .catch(() => {})
+                    .finally(() => {
+                        location.reload();
+                    });
+            } else {
+                location.reload();
+            }
         }
 
         var buildUrl = "Build";
@@ -113,20 +107,25 @@
             productName: "Fun trivia",
             productVersion: "1.0",
             showBanner: unityShowBanner,
-
             errorHandler: function (err, url, line) {
                 console.error(err);
                 return true;
             }
         };
 
-        /* MOBILE AND DESKTOP LAYOUT */
+        /*
+         * Keep Unity's normal canvas sizing behaviour.
+         * config.matchWebGLToCanvasSize = false;
+         * config.autoSyncPersistentDataPath = true;
+         */
 
         if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
-            var meta = document.querySelector('meta[name="viewport"]');
-
+            var meta = document.createElement("meta");
+            meta.name = "viewport";
             meta.content =
                 "width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes";
+
+            document.getElementsByTagName("head")[0].appendChild(meta);
 
             document.querySelector("#unity-container").className =
                 "unity-mobile";
@@ -137,14 +136,10 @@
             canvas.style.height = "600px";
         }
 
-        /* WEBGL CONTEXT */
-
         canvas.addEventListener("webglcontextlost", function (e) {
             e.preventDefault();
             console.warn("WebGL context lost");
         });
-
-        /* UNITY LOADING */
 
         document.querySelector("#unity-loading-bar").style.display = "block";
 
@@ -152,23 +147,20 @@
             if (unityLoadStarted) return;
             unityLoadStarted = true;
 
-            var loadTimeout = setTimeout(function () {
+            let loadTimeout = setTimeout(() => {
                 fatalError("Unity load timed out");
             }, 60000);
 
             var script = document.createElement("script");
             script.src = loaderUrl;
 
-            script.onload = function () {
-                createUnityInstance(
-                    canvas,
-                    config,
-                    function (progress) {
-                        document.querySelector(
-                            "#unity-progress-bar-full"
-                        ).style.width = (100 * progress) + "%";
-                    }
-                ).then(function (instance) {
+            script.onload = () => {
+                createUnityInstance(canvas, config, (progress) => {
+                    document.querySelector(
+                        "#unity-progress-bar-full"
+                    ).style.width = 100 * progress + "%";
+
+                }).then((instance) => {
                     clearTimeout(loadTimeout);
                     unityInstance = instance;
 
@@ -178,17 +170,17 @@
 
                     document.querySelector(
                         "#unity-fullscreen-button"
-                    ).onclick = function () {
+                    ).onclick = () => {
                         unityInstance.SetFullscreen(1);
                     };
 
-                }).catch(function (message) {
+                }).catch((message) => {
                     clearTimeout(loadTimeout);
                     fatalError(message);
                 });
             };
 
-            script.onerror = function () {
+            script.onerror = () => {
                 clearTimeout(loadTimeout);
                 fatalError("Failed to load Unity loader.");
             };
@@ -196,13 +188,49 @@
             document.body.appendChild(script);
         }
 
-        /* SERVICE WORKER UPDATE HANDLING */
+        function stopAudio() {
+            if (!unityInstance) return;
+
+            try {
+                unityInstance.SendMessage("audio", "StopAllAudio");
+            } catch (e) {
+                console.warn(e);
+            }
+        }
+
+        /*
+         * SERVICE WORKER UPDATE HANDLING
+         */
 
         async function registerServiceWorker() {
             if (!("serviceWorker" in navigator)) {
                 loadUnity();
                 return;
             }
+
+            const controllerAtStart =
+                navigator.serviceWorker.controller;
+
+            let reloadingForUpdate = false;
+
+            /*
+             * Only reload when an existing page gets a new controller.
+             * The first visit must not trigger an unnecessary reload.
+             */
+            navigator.serviceWorker.addEventListener(
+                "controllerchange",
+                function () {
+                    if (
+                        controllerAtStart &&
+                        navigator.serviceWorker.controller !== controllerAtStart &&
+                        !reloadingForUpdate
+                    ) {
+                        reloadingForUpdate = true;
+                        console.log("New game version activated. Reloading...");
+                        window.location.reload();
+                    }
+                }
+            );
 
             try {
                 const registration =
@@ -216,75 +244,107 @@
                     registration.scope
                 );
 
-                /* Ask the browser to check for a newer version. */
+                /*
+                 * Check GitHub Pages for a newer service worker.
+                 */
                 await registration.update();
 
-                /* Wait for an installing worker to finish. */
-                if (registration.installing) {
-                    await new Promise(function (resolve) {
-                        const worker = registration.installing;
+                /*
+                 * Wait for an installing worker to finish installing
+                 * and activating, or to fail.
+                 */
+                const worker =
+                    registration.installing || registration.waiting;
 
-                        if (!worker) {
-                            resolve();
+                if (worker) {
+                    await new Promise(function (resolve) {
+                        if (
+                            worker.state === "activated" ||
+                            worker.state === "redundant"
+                        ) {
+                            resolve(worker.state);
                             return;
                         }
 
-                        worker.addEventListener("statechange", function () {
+                        function checkState() {
                             if (
-                                worker.state === "installed" ||
+                                worker.state === "activated" ||
                                 worker.state === "redundant"
                             ) {
-                                resolve();
+                                worker.removeEventListener(
+                                    "statechange",
+                                    checkState
+                                );
+
+                                resolve(worker.state);
                             }
-                        });
+                        }
+
+                        worker.addEventListener("statechange", checkState);
                     });
                 }
 
-                /*
-                 * If a new worker takes control, reload once
-                 * so the entire page uses the new cache.
-                 */
-                let reloading = false;
-
-                navigator.serviceWorker.addEventListener(
-                    "controllerchange",
-                    function () {
-                        if (reloading) return;
-
-                        reloading = true;
-                        window.location.reload();
-                    }
-                );
+                if (reloadingForUpdate) return;
 
                 /*
-                 * Wait for the active worker to control this page.
+                 * On a first visit, wait briefly for the new worker
+                 * to take control. Do not wait forever if installation
+                 * or registration fails.
                  */
                 if (!navigator.serviceWorker.controller) {
                     await new Promise(function (resolve) {
+                        const timeout = setTimeout(() => {
+                            navigator.serviceWorker.removeEventListener(
+                                "controllerchange",
+                                onControllerChange
+                            );
+                            resolve();
+                        }, 10000);
+
+                        function onControllerChange() {
+                            clearTimeout(timeout);
+                            resolve();
+                        }
+
                         navigator.serviceWorker.addEventListener(
                             "controllerchange",
-                            resolve,
+                            onControllerChange,
                             { once: true }
                         );
                     });
                 }
 
+                if (reloadingForUpdate) return;
+
                 loadUnity();
 
-            } catch (error) {
-                console.warn(
-                    "Service Worker update failed:",
-                    error
-                );
+            } catch (err) {
+                console.warn("Service Worker update failed:", err);
 
-                /* Allow the game to run online without it. */
-                loadUnity();
+                if (!reloadingForUpdate) {
+                    loadUnity();
+                }
             }
         }
 
         registerServiceWorker();
 
-        /* AUDIO HANDLING */
+        /*
+         * Retain the existing NEW_VERSION message listener
+         * for compatibility with any future update notifications.
+         */
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.addEventListener("message", e => {
+                if (e.data && e.data.type === "NEW_VERSION") {
+                    console.log("New version detected — reloading");
+                    location.reload();
+                }
+            });
+        }
+
+        /*
+         * AUDIO HANDLING
+         */
 
         document.addEventListener("visibilitychange", function () {
             if (document.hidden) {
@@ -292,8 +352,13 @@
             }
         });
 
-        window.addEventListener("pagehide", stopAudio);
-        window.addEventListener("blur", stopAudio);
+        window.addEventListener("pagehide", function () {
+            stopAudio();
+        });
+
+        window.addEventListener("blur", function () {
+            stopAudio();
+        });
     </script>
 </body>
 </html>
