@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which famous medieval bridge in Florence is lined with shops?",
+      "answers": {
+        "A": "Ponte Vecchio",
+        "B": "Rialto Bridge",
+        "C": "Charles Bridge"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is latitude?",
+      "answers": {
+        "A": "Distance east or west of Greenwich",
+        "B": "Angular distance north or south of the Equator",
+        "C": "Distance from the nearest coastline"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country contains the historical city of Timbuktu?",
+      "answers": {
+        "A": "Mauritania",
+        "B": "Senegal",
+        "C": "Mali"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the technique used to preserve biological specimens by replacing water with ice that is subsequently removed under vacuum?",
+      "answers": {
+        "A": "Pasteurisation",
+        "B": "Lyophilisation",
+        "C": "Sterilisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was the Dutch scientist who invented the first practical microscope and became known as the father of microbiology.",
+      "answers": {
+        "A": "Antonie van Leeuwenhoek",
+        "B": "Robert Hooke",
+        "C": "Louis Pasteur"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the boundary between two tectonic plates that move apart?",
+      "answers": {
+        "A": "Divergent boundary",
+        "B": "Convergent boundary",
+        "C": "Transform boundary"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of front often brings a gradual increase in cloud cover followed by steady precipitation?",
+      "answers": {
+        "A": "Cold front",
+        "B": "Warm front",
+        "C": "Dryline only"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Egyptian ruler is known for commissioning the temple complex at Abu Simbel?",
+      "answers": {
+        "A": "Ramses II",
+        "B": "Djoser",
+        "C": "Thutmose III"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which structure in a flower produces pollen?",
+      "answers": {
+        "A": "Stigma",
+        "B": "Ovary",
+        "C": "Anther"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous scientist formulated the uncertainty principle?",
+      "answers": {
+        "A": "Werner Heisenberg",
+        "B": "Max Planck",
+        "C": "Erwin Schrödinger"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was a medieval association of craftsmen in the same trade called?",
+      "answers": {
+        "A": "Guild",
+        "B": "Fief",
+        "C": "Manor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary role of the corpus callosum in the human brain?",
+      "answers": {
+        "A": "Regulating body temperature",
+        "B": "Connecting the two cerebral hemispheres",
+        "C": "Controlling hormone production"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised cells responsible for transmitting electrical impulses in the nervous system?",
+      "answers": {
+        "A": "Neurons",
+        "B": "Osteocytes",
+        "C": "Erythrocytes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language introduced the concept of generics and was developed by Apple?",
+      "answers": {
+        "A": "Swift",
+        "B": "Rust",
+        "C": "Go"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language was spoken by the ancient Romans?",
+      "answers": {
+        "A": "Greek",
+        "B": "Latin",
+        "C": "Etruscan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If you travel from the Prime Meridian eastward to 90 degrees east longitude, which major ocean do you cross?",
+      "answers": {
+        "A": "Atlantic Ocean",
+        "B": "Indian Ocean",
+        "C": "Pacific Ocean"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a field notebook primarily used for?",
+      "answers": {
+        "A": "Recording observations and field data",
+        "B": "Storing archaeological artifacts",
+        "C": "Measuring atmospheric pressure"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a government in which power is constitutionally divided between central and regional authorities?",
+      "answers": {
+        "A": "Federalism",
+        "B": "Absolutism",
+        "C": "Unitarism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country was the first to introduce compulsory universal primary education?",
+      "answers": {
+        "A": "Prussia",
+        "B": "France",
+        "C": "Japan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek device used to calculate the positions of celestial bodies and predict astronomical events?",
+      "answers": {
+        "A": "Gnomon",
+        "B": "Armillary sphere",
+        "C": "Antikythera mechanism"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which empire built the extensive underground city of Derinkuyu in modern-day Turkey?",
+      "answers": {
+        "A": "Byzantine Empire",
+        "B": "Ottoman Empire",
+        "C": "Roman Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary role of the Earth's ozone layer?",
+      "answers": {
+        "A": "Absorbing much of the Sun's harmful ultraviolet radiation",
+        "B": "Producing atmospheric oxygen",
+        "C": "Regulating ocean tides"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In photography, what happens when the aperture number changes from f/4 to f/8, with all other settings unchanged?",
+      "answers": {
+        "A": "The lens admits four times as much light",
+        "B": "The lens admits half as much light",
+        "C": "The lens admits one-quarter as much light"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist is famous for discovering radioactivity in uranium salts?",
+      "answers": {
+        "A": "Ernest Rutherford",
+        "B": "Dmitri Mendeleev",
+        "C": "Henri Becquerel"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which board game was invented by Anthony E. Pratt and originally called Murder!?",
+      "answers": {
+        "A": "Cluedo",
+        "B": "Mastermind",
+        "C": "Scotland Yard"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does traction control primarily help prevent?",
+      "answers": {
+        "A": "Engine overheating",
+        "B": "Excessive wheel spin",
+        "C": "Brake fluid contamination"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary role of albumin in blood plasma?",
+      "answers": {
+        "A": "Carry oxygen inside red blood cells",
+        "B": "Help maintain osmotic pressure",
+        "C": "Form bone tissue"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is particularly associated with the traditional textile technique called ikat?",
+      "answers": {
+        "A": "Indonesia",
+        "B": "Norway",
+        "C": "Ireland"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which modern technology fundamentally differs from traditional Pacific wayfinding because it uses satellite signals to determine geographical position?",
+      "answers": {
+        "A": "Magnetic compass",
+        "B": "Sextant",
+        "C": "Global Positioning System (GPS)"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is an ensemble in theatre?",
+      "answers": {
+        "A": "A type of lighting instrument",
+        "B": "A theatre's ticket office",
+        "C": "A group of performers working together as a unit"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist developed the first practical electric battery?",
+      "answers": {
+        "A": "Alessandro Volta",
+        "B": "Michael Faraday",
+        "C": "Nikola Tesla"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which pharaoh commissioned the Great Pyramid at Giza?",
+      "answers": {
+        "A": "Khufu",
+        "B": "Tutankhamun",
+        "C": "Ramses III"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the principal reason that the Dead Sea is so exceptionally salty?",
+      "answers": {
+        "A": "It receives water from underground volcanoes",
+        "B": "It has no significant outlet and loses water mainly through evaporation",
+        "C": "It is directly connected to the ocean"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous structure was built by the Nabataeans?",
+      "answers": {
+        "A": "Parthenon",
+        "B": "Colosseum",
+        "C": "Petra"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "The term 'aphelion' describes which position of a planet in its orbit?",
+      "answers": {
+        "A": "Its closest point to the Sun",
+        "B": "Its farthest point from the Sun",
+        "C": "The point where it crosses Earth's orbital plane"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sport features the pommel horse?",
+      "answers": {
+        "A": "Equestrian",
+        "B": "Artistic gymnastics",
+        "C": "Fencing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the fear of thunder and lightning called?",
+      "answers": {
+        "A": "Nyctophobia",
+        "B": "Aquaphobia",
+        "C": "Astraphobia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which unusual property makes gallium particularly useful in certain high-temperature thermometers?",
+      "answers": {
+        "A": "It expands uniformly over a wide temperature range",
+        "B": "It becomes magnetic when heated",
+        "C": "It evaporates at room temperature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mountain range separates Europe from Asia in part?",
+      "answers": {
+        "A": "Ural Mountains",
+        "B": "Alps",
+        "C": "Andes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What happens to the boiling point of water as atmospheric pressure decreases?",
+      "answers": {
+        "A": "It always becomes 100°C",
+        "B": "It decreases",
+        "C": "It increases"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the largest living species of snake by weight?",
+      "answers": {
+        "A": "Reticulated python",
+        "B": "King cobra",
+        "C": "Green anaconda"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary ingredient in traditional miso soup?",
+      "answers": {
+        "A": "Coconut milk",
+        "B": "Miso paste",
+        "C": "Tomato puree"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is Yo-Yo Ma famous for playing?",
+      "answers": {
+        "A": "Violin",
+        "B": "Cello",
+        "C": "Flute"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with developing the modern printing press using movable metal type in Europe?",
+      "answers": {
+        "A": "Germany",
+        "B": "Italy",
+        "C": "England"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What type of star is the Sun?",
+      "answers": {
+        "A": "Red giant",
+        "B": "Yellow dwarf",
+        "C": "White dwarf"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is capable of hovering in mid-air by rapidly beating its wings?",
+      "answers": {
+        "A": "Albatross",
+        "B": "Pelican",
+        "C": "Hummingbird"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In aviation, what does a black box flight recorder typically use to preserve recorded data?",
+      "answers": {
+        "A": "Magnetic tape",
+        "B": "Photographic film",
+        "C": "Solid-state memory"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gland regulates metabolism by producing thyroxine?",
+      "answers": {
+        "A": "Adrenal gland",
+        "B": "Pituitary gland",
+        "C": "Thyroid gland"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilization is especially known for building stepped pyramids called ziggurats?",
+      "answers": {
+        "A": "Mesopotamians",
+        "B": "Vikings",
+        "C": "Aztecs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is used to measure the intensity of earthquakes from ground motion recordings?",
+      "answers": {
+        "A": "Barograph",
+        "B": "Geiger counter",
+        "C": "Seismometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which navigation light is normally found on the left wingtip of an aircraft?",
+      "answers": {
+        "A": "Red",
+        "B": "Green",
+        "C": "White"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process plants use to convert sunlight into chemical energy?",
+      "answers": {
+        "A": "Respiration",
+        "B": "Transpiration",
+        "C": "Photosynthesis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In computing, what does the acronym CAPTCHA stand for?",
+      "answers": {
+        "A": "Computer Automated Programmed Challenge Test",
+        "B": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+        "C": "Centralised Authentication Protocol for Technical Human Access"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which stomach cells produce pepsinogen?",
+      "answers": {
+        "A": "Parietal cells",
+        "B": "Chief cells",
+        "C": "Enterocytes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Approximately how old is Earth?",
+      "answers": {
+        "A": "4.54 billion years",
+        "B": "540 million years",
+        "C": "13.8 billion years"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary purpose of the urinary system?",
+      "answers": {
+        "A": "Producing digestive enzymes",
+        "B": "Removing metabolic wastes and regulating fluid and electrolyte balance",
+        "C": "Transporting oxygen to tissues"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is dew point?",
+      "answers": {
+        "A": "The temperature at which air becomes saturated with water vapor",
+        "B": "The highest temperature recorded during a day",
+        "C": "The temperature at which snow always melts"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician introduced the concept of imaginary numbers through the equation involving the square root of negative one?",
+      "answers": {
+        "A": "Gerolamo Cardano",
+        "B": "Rafael Bombelli",
+        "C": "Leonhard Euler"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many keys are there on a standard modern piano?",
+      "answers": {
+        "A": "76",
+        "B": "92",
+        "C": "88"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which international organisation publishes the World Economic Outlook?",
+      "answers": {
+        "A": "World Bank",
+        "B": "International Monetary Fund",
+        "C": "World Trade Organization"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the gland that produces melatonin, helping regulate the sleep-wake cycle?",
+      "answers": {
+        "A": "Pituitary gland",
+        "B": "Pineal gland",
+        "C": "Adrenal gland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What happens during the superior conjunction of Venus?",
+      "answers": {
+        "A": "Venus passes between Earth and the Sun",
+        "B": "Venus passes behind the Sun from Earth's perspective",
+        "C": "Venus moves between Earth and the Moon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician introduced the concept of the Möbius strip, independently discovering it in 1858?",
+      "answers": {
+        "A": "August Ferdinand Möbius",
+        "B": "Carl Friedrich Gauss",
+        "C": "Bernhard Riemann"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who composed the ballet The Rite of Spring, which caused controversy at its 1913 Paris premiere?",
+      "answers": {
+        "A": "Claude Debussy",
+        "B": "Igor Stravinsky",
+        "C": "Sergei Rachmaninoff"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element is essential for the formation of haemoglobin and is found in the centre of its heme groups?",
+      "answers": {
+        "A": "Copper",
+        "B": "Iron",
+        "C": "Zinc"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which explorer reached the South Pole first, arriving in December 1911?",
+      "answers": {
+        "A": "Robert Falcon Scott",
+        "B": "Ernest Shackleton",
+        "C": "Roald Amundsen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which blood vessels are responsible for exchanging nutrients and gases with tissues?",
+      "answers": {
+        "A": "Arteries",
+        "B": "Veins",
+        "C": "Capillaries"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Unlike most mammals, which of these animals lays eggs?",
+      "answers": {
+        "A": "Capybara",
+        "B": "Sloth",
+        "C": "Platypus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main chemical compound responsible for the heat in chilli peppers?",
+      "answers": {
+        "A": "Piperine",
+        "B": "Capsaicin",
+        "C": "Allicin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the gradual change in a biological community over time?",
+      "answers": {
+        "A": "Transpiration",
+        "B": "Pollination",
+        "C": "Ecological succession"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the traditional Japanese garment worn during martial arts practice called?",
+      "answers": {
+        "A": "Kimono",
+        "B": "Yukata",
+        "C": "Keikogi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient Greek healing sanctuary dedicated to the god Asclepius at Epidaurus?",
+      "answers": {
+        "A": "Parthenon",
+        "B": "Delphi",
+        "C": "Asclepieion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a word or phrase formed from the initial letters of other words and pronounced as a word?",
+      "answers": {
+        "A": "Acronym",
+        "B": "Palindrome",
+        "C": "Portmanteau"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "During which century BCE did Roman concrete technology become particularly sophisticated?",
+      "answers": {
+        "A": "5th century BCE",
+        "B": "2nd century CE",
+        "C": "1st century BCE"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What symbol represented zero in Maya numerical notation?",
+      "answers": {
+        "A": "A triangle",
+        "B": "A shell-like glyph",
+        "C": "A horizontal line"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical concept describes the number of ways to arrange a collection of distinct objects?",
+      "answers": {
+        "A": "Integration",
+        "B": "Permutation",
+        "C": "Differentiation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In a standard deck of 52 playing cards, how many hearts are there?",
+      "answers": {
+        "A": "10",
+        "B": "14",
+        "C": "13"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical theorem stating that every non-constant polynomial with complex coefficients has at least one complex root?",
+      "answers": {
+        "A": "Binomial theorem",
+        "B": "Fundamental theorem of algebra",
+        "C": "Fermat's little theorem"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Approximately how long is the main cycle of Earth's axial tilt variation?",
+      "answers": {
+        "A": "5,000 years",
+        "B": "41,000 years",
+        "C": "200,000 years"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country invented the printing technique known as movable type in the eleventh century?",
+      "answers": {
+        "A": "Germany",
+        "B": "China",
+        "C": "Italy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological scale measures mineral hardness using ten reference minerals?",
+      "answers": {
+        "A": "Richter scale",
+        "B": "Mohs scale",
+        "C": "Beaufort scale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is Earth's magnetosphere?",
+      "answers": {
+        "A": "The region around Earth dominated by its magnetic field",
+        "B": "The solid inner core",
+        "C": "The layer of ozone in the atmosphere"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of mycorrhizal fungi in many plant relationships?",
+      "answers": {
+        "A": "Helping roots absorb nutrients",
+        "B": "Producing chlorophyll",
+        "C": "Preventing all plant diseases"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised cells in the Venus flytrap that detect mechanical stimulation from prey?",
+      "answers": {
+        "A": "Guard cells",
+        "B": "Trigger hairs",
+        "C": "Root hairs"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which naturally occurring substance is the principal component of pearls?",
+      "answers": {
+        "A": "Silica",
+        "B": "Calcium sulphate",
+        "C": "Calcium carbonate"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African country was formerly known as Upper Volta?",
+      "answers": {
+        "A": "Mali",
+        "B": "Niger",
+        "C": "Burkina Faso"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic situation in which only a few firms dominate a particular market?",
+      "answers": {
+        "A": "Monopoly",
+        "B": "Perfect competition",
+        "C": "Oligopoly"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical constant is the base of the natural logarithm?",
+      "answers": {
+        "A": "Euler's number",
+        "B": "Pi",
+        "C": "Golden ratio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of map projection preserves local angles and shapes particularly well?",
+      "answers": {
+        "A": "Conformal projection",
+        "B": "Equal-area projection",
+        "C": "Equidistant projection"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which civilization is associated with the city of Mohenjo-daro?",
+      "answers": {
+        "A": "Ancient Egyptian civilization",
+        "B": "Mesopotamian civilization",
+        "C": "Indus Valley civilization"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The imaginary line at 23.5 degrees south latitude is called the ____.",
+      "answers": {
+        "A": "Tropic of Cancer",
+        "B": "Tropic of Capricorn",
+        "C": "Arctic Circle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon in our solar system has lakes and seas made primarily of liquid methane and ethane?",
+      "answers": {
+        "A": "Titan",
+        "B": "Europa",
+        "C": "Enceladus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with the invention of the mechanical calculator known as the Pascaline?",
+      "answers": {
+        "A": "France",
+        "B": "Germany",
+        "C": "Italy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Korean clothing commonly worn during celebrations?",
+      "answers": {
+        "A": "Hanbok",
+        "B": "Kimono",
+        "C": "Ao dai"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the fastest winds measured in the solar system?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Neptune"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed some of the earliest sophisticated techniques for manufacturing artificial pigments?",
+      "answers": {
+        "A": "The Egyptians",
+        "B": "The Vikings",
+        "C": "The Incas"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice comes from the dried stigmas of a crocus flower?",
+      "answers": {
+        "A": "Turmeric",
+        "B": "Saffron",
+        "C": "Cardamom"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which fictional character is the captain of the Nautilus in Twenty Thousand Leagues Under the Sea?",
+      "answers": {
+        "A": "Captain Ahab",
+        "B": "Captain Nemo",
+        "C": "Long John Silver"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher wrote the work Republic, featuring the allegory of the cave?",
+      "answers": {
+        "A": "Plato",
+        "B": "Aristotle",
+        "C": "Socrates"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the pH of a neutral aqueous solution at approximately 25 degrees Celsius?",
+      "answers": {
+        "A": "7",
+        "B": "0",
+        "C": "14"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

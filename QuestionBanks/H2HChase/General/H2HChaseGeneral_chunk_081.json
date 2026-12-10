@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the audible frequency range for a typical healthy young human?",
+      "answers": {
+        "A": "2 to 200 Hz",
+        "B": "200 to 2,000 Hz",
+        "C": "About 20 to 20,000 Hz"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which 1959 international agreement established Antarctica as a continent dedicated to peaceful purposes and scientific cooperation?",
+      "answers": {
+        "A": "The Geneva Convention",
+        "B": "The Antarctic Treaty",
+        "C": "The Montreal Protocol"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which process involves sediments being pressed together by overlying material?",
+      "answers": {
+        "A": "Weathering",
+        "B": "Compaction",
+        "C": "Erosion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which dance style originated in Argentina and Uruguay?",
+      "answers": {
+        "A": "Tango",
+        "B": "Samba",
+        "C": "Waltz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city is famous for the Guggenheim Museum designed by Frank Lloyd Wright?",
+      "answers": {
+        "A": "Chicago",
+        "B": "Los Angeles",
+        "C": "New York"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Indian percussion instrument consisting of two hand-played drums?",
+      "answers": {
+        "A": "Tabla",
+        "B": "Sitar",
+        "C": "Sarangi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the painting The Son of Man, featuring a green apple obscuring a man's face?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "René Magritte",
+        "C": "Max Ernst"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist discovered the first known exoplanet orbiting a Sun-like star in 1995, together with Michel Mayor?",
+      "answers": {
+        "A": "Carl Sagan",
+        "B": "Didier Queloz",
+        "C": "Frank Drake"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which financial term describes a situation where investors sell assets because they expect prices to fall?",
+      "answers": {
+        "A": "Arbitrage",
+        "B": "Bear market",
+        "C": "Bull market"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the scientific study of the origin and development of words called?",
+      "answers": {
+        "A": "Etymology",
+        "B": "Phonetics",
+        "C": "Syntax"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is commonly used in aircraft construction because of its low density and strength-to-weight ratio?",
+      "answers": {
+        "A": "Lead",
+        "B": "Copper",
+        "C": "Aluminium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metal is the main constituent of brass?",
+      "answers": {
+        "A": "Copper",
+        "B": "Iron",
+        "C": "Tin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the famous Fallingwater house, built over a waterfall in Pennsylvania?",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Le Corbusier",
+        "C": "Antoni Gaudí"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of economic market has only one seller?",
+      "answers": {
+        "A": "Oligopoly",
+        "B": "Monopoly",
+        "C": "Monopsony"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many points is a touchdown worth in American football before any extra point?",
+      "answers": {
+        "A": "Three",
+        "B": "Six",
+        "C": "Seven"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of the International Phonetic Alphabet?",
+      "answers": {
+        "A": "To provide symbols for representing speech sounds across languages",
+        "B": "To replace all national alphabets",
+        "C": "To encode historical manuscripts"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which traditional musical instrument has 88 keys in its standard modern form?",
+      "answers": {
+        "A": "Piano",
+        "B": "Harpsichord",
+        "C": "Organ"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the scientific name for the study of ancient human cultures through material remains?",
+      "answers": {
+        "A": "Archaeology",
+        "B": "Anthropometry",
+        "C": "Palaeontology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was a major religious purpose of medieval cathedral stained-glass windows?",
+      "answers": {
+        "A": "To display astronomical measurements",
+        "B": "To communicate biblical stories and religious teachings through imagery",
+        "C": "To identify the architects who designed the building"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which gland is commonly called the master gland because it regulates several other endocrine glands?",
+      "answers": {
+        "A": "Thyroid",
+        "B": "Pituitary",
+        "C": "Adrenal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist painted the famous work The Son of Man, featuring a green apple covering a man's face?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Salvador Dalí",
+        "C": "Max Ernst"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of engine operates using a repeating thermodynamic cycle?",
+      "answers": {
+        "A": "Heat engine",
+        "B": "Electric battery",
+        "C": "Thermometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which typographic innovation is particularly associated with Aldus Manutius?",
+      "answers": {
+        "A": "Blackletter Gothic type",
+        "B": "Italic type",
+        "C": "Braille"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which paper property describes its resistance to the passage of light?",
+      "answers": {
+        "A": "Porosity",
+        "B": "Opacity",
+        "C": "Elasticity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which pigment gives plants their characteristic green colour and absorbs light for photosynthesis?",
+      "answers": {
+        "A": "Melanin",
+        "B": "Chlorophyll",
+        "C": "Carotene"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which color is produced by combining red and green light at equal intensity?",
+      "answers": {
+        "A": "Blue",
+        "B": "Yellow",
+        "C": "Magenta"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the brain regulates body temperature?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hippocampus",
+        "C": "Hypothalamus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a geological phenomenon in which molten rock flows out onto Earth's surface. What am I?",
+      "answers": {
+        "A": "Lava",
+        "B": "Magma",
+        "C": "Basalt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for its ability to mimic human speech and sounds?",
+      "answers": {
+        "A": "African grey parrot",
+        "B": "Flamingo",
+        "C": "Albatross"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country operates the world's first commercial high-speed railway, the Tōkaidō Shinkansen?",
+      "answers": {
+        "A": "France",
+        "B": "Japan",
+        "C": "Germany"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the sequence: 1, 1, 2, 3, 5, 8, ___?",
+      "answers": {
+        "A": "11",
+        "B": "13",
+        "C": "15"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European country has a constitution that recognises the right to happiness as a guiding principle of government?",
+      "answers": {
+        "A": "Bhutan",
+        "B": "Portugal",
+        "C": "Sweden"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the remarkable mechanical device known as the Antikythera mechanism?",
+      "answers": {
+        "A": "Ancient Greeks",
+        "B": "Ancient Egyptians",
+        "C": "Ancient Persians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Egyptian queen who was the last active ruler of the Ptolemaic Kingdom?",
+      "answers": {
+        "A": "Nefertiti",
+        "B": "Cleopatra VII",
+        "C": "Hatshepsut"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher wrote The Republic, a work featuring the famous allegory of the cave?",
+      "answers": {
+        "A": "Plato",
+        "B": "Aristotle",
+        "C": "Epicurus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African country has the largest population?",
+      "answers": {
+        "A": "Egypt",
+        "B": "Nigeria",
+        "C": "South Africa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the primary purpose of the Rosetta Stone in understanding Egyptian hieroglyphs?",
+      "answers": {
+        "A": "It contained the same decree in three scripts",
+        "B": "It illustrated the construction of Egyptian pyramids",
+        "C": "It recorded the complete history of the pharaohs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient city of Bagan, renowned for its thousands of Buddhist temples?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Thailand",
+        "C": "Myanmar"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist created the famous painting 'The Night Watch' in 1642?",
+      "answers": {
+        "A": "Rembrandt",
+        "B": "Johannes Vermeer",
+        "C": "Peter Paul Rubens"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indian system of medicine whose name means 'knowledge of life'?",
+      "answers": {
+        "A": "Unani",
+        "B": "Siddha",
+        "C": "Ayurveda"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet is tilted so dramatically that it rotates almost on its side?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Uranus",
+        "C": "Saturn"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Arctic herbivore has a distinctive thick coat and curved horns and can survive extreme cold?",
+      "answers": {
+        "A": "Musk ox",
+        "B": "Moose",
+        "C": "Bison"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic phenomenon in which prices and wages rise together in a sustained cycle?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Wage-price spiral",
+        "C": "Stagflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a codon?",
+      "answers": {
+        "A": "A sequence of three nucleotides in mRNA",
+        "B": "A type of chromosome",
+        "C": "A DNA-repair enzyme"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which historical figure established the Maurya Empire in ancient India?",
+      "answers": {
+        "A": "Chandragupta Maurya",
+        "B": "Ashoka",
+        "C": "Harsha"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these is a freshwater ecosystem?",
+      "answers": {
+        "A": "Lake",
+        "B": "Coral reef",
+        "C": "Open ocean"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea bordered the western regions of the Persian Empire?",
+      "answers": {
+        "A": "Baltic Sea",
+        "B": "North Sea",
+        "C": "Aegean Sea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which programming language is primarily used to style web pages?",
+      "answers": {
+        "A": "HTML",
+        "B": "JavaScript",
+        "C": "CSS"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a mammal that lays eggs, possesses a duck-like bill and uses electroreception to locate prey. What am I?",
+      "answers": {
+        "A": "Echidna",
+        "B": "Numbat",
+        "C": "Platypus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Spanish dish made primarily from rice and often containing saffron?",
+      "answers": {
+        "A": "Gazpacho",
+        "B": "Paella",
+        "C": "Tortilla española"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which painter created the artwork American Gothic?",
+      "answers": {
+        "A": "Grant Wood",
+        "B": "Edward Hopper",
+        "C": "Andrew Wyeth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the painting The Scream?",
+      "answers": {
+        "A": "Vincent van Gogh",
+        "B": "Edvard Munch",
+        "C": "Paul Cézanne"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature allows traditional Japanese pagodas to withstand earthquakes particularly effectively?",
+      "answers": {
+        "A": "A central wooden pillar called shinbashira",
+        "B": "A solid concrete foundation",
+        "C": "Interlocking iron exterior panels"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the purpose of a kiln shelf?",
+      "answers": {
+        "A": "To mix clay",
+        "B": "To support ceramic pieces during firing",
+        "C": "To measure humidity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Japanese theatre form involving puppets operated by visible performers?",
+      "answers": {
+        "A": "Kabuki",
+        "B": "Noh",
+        "C": "Bunraku"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is famous for building elaborate structures decorated with colourful objects to attract mates?",
+      "answers": {
+        "A": "Lyrebird",
+        "B": "Secretary bird",
+        "C": "Bowerbird"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country introduced the first national park system in Africa?",
+      "answers": {
+        "A": "South Africa",
+        "B": "Kenya",
+        "C": "Tanzania"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these is a proper noun?",
+      "answers": {
+        "A": "London",
+        "B": "City",
+        "C": "River"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is famous for large fields of luminous rectangular color?",
+      "answers": {
+        "A": "Mark Rothko",
+        "B": "Andy Warhol",
+        "C": "Roy Lichtenstein"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is used to measure the viscosity of liquids?",
+      "answers": {
+        "A": "Viscometer",
+        "B": "Calorimeter",
+        "C": "Manometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a spire?",
+      "answers": {
+        "A": "A tall, pointed structure crowning a tower",
+        "B": "A horizontal stone beam",
+        "C": "A circular foundation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird species is famous for its ability to mimic a wide range of sounds, including human speech?",
+      "answers": {
+        "A": "Lyrebird",
+        "B": "Puffin",
+        "C": "Kingfisher"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese art of repairing broken objects using lacquer mixed with precious metals?",
+      "answers": {
+        "A": "Sashiko",
+        "B": "Mokume-gane",
+        "C": "Kintsugi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city-state is traditionally regarded as the birthplace of democracy?",
+      "answers": {
+        "A": "Sparta",
+        "B": "Corinth",
+        "C": "Athens"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chemical element is essential for the formation of haemoglobin in human blood?",
+      "answers": {
+        "A": "Calcium",
+        "B": "Magnesium",
+        "C": "Iron"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the origin of the traditional dance kathak?",
+      "answers": {
+        "A": "India",
+        "B": "Nepal",
+        "C": "Bangladesh"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation constructed the monumental stone heads found at La Venta?",
+      "answers": {
+        "A": "Olmec",
+        "B": "Toltec",
+        "C": "Zapotec"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Mongol ruler launched invasions of Japan in the 13th century?",
+      "answers": {
+        "A": "Kublai Khan",
+        "B": "Genghis Khan",
+        "C": "Ogedei Khan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which branch of science studies the physical and chemical properties of volcanoes and volcanic activity?",
+      "answers": {
+        "A": "Volcanology",
+        "B": "Seismology",
+        "C": "Meteorology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the instrument used to measure the hardness of minerals?",
+      "answers": {
+        "A": "Seismograph",
+        "B": "Calorimeter",
+        "C": "Sclerometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a government system in which power is divided between central and regional authorities?",
+      "answers": {
+        "A": "Unitary system",
+        "B": "Absolute monarchy",
+        "C": "Federalism"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient writing system was used by the Sumerians?",
+      "answers": {
+        "A": "Hieroglyphics",
+        "B": "Linear B",
+        "C": "Cuneiform"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which NASA mission first landed humans on the Moon?",
+      "answers": {
+        "A": "Apollo 10",
+        "B": "Apollo 11",
+        "C": "Apollo 13"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has a transparent eyelid that allows it to see while swimming?",
+      "answers": {
+        "A": "Crocodile",
+        "B": "Dolphin",
+        "C": "Penguin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which playwright wrote the play The House of Bernarda Alba?",
+      "answers": {
+        "A": "Federico García Lorca",
+        "B": "Miguel de Unamuno",
+        "C": "Antonio Buero Vallejo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What term refers to the emotional purging associated with tragedy in Aristotle's theory?",
+      "answers": {
+        "A": "Catharsis",
+        "B": "Hamartia",
+        "C": "Anagnorisis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of a quadrilateral whose diagonals bisect each other at right angles and are equal in length?",
+      "answers": {
+        "A": "Rhombus",
+        "B": "Square",
+        "C": "Kite"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which constellation contains Vega?",
+      "answers": {
+        "A": "Orion",
+        "B": "Cygnus",
+        "C": "Lyra"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of biological evidence can help identify an extinct animal when its fossil bones are too fragmented for reliable visual identification?",
+      "answers": {
+        "A": "Ancient genetic material",
+        "B": "Modern pollen samples",
+        "C": "Contemporary footprints"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature was used in medieval castles to allow defenders to drop objects onto attackers below?",
+      "answers": {
+        "A": "Machicolation",
+        "B": "Flying buttress",
+        "C": "Crenel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does apparent magnitude measure?",
+      "answers": {
+        "A": "How bright an object appears from Earth",
+        "B": "Its physical radius",
+        "C": "Its core temperature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the original London Underground map, introducing its famous simplified diagrammatic style?",
+      "answers": {
+        "A": "Frank Pick",
+        "B": "Harry Beck",
+        "C": "Charles Holden"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical paradox demonstrates that a hotel with infinitely many rooms can accommodate additional guests even when fully occupied?",
+      "answers": {
+        "A": "Zeno's paradox",
+        "B": "Hilbert's hotel paradox",
+        "C": "Banach-Tarski paradox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The international distress signal SOS was first widely adopted in maritime radio communications in ____.",
+      "answers": {
+        "A": "1908",
+        "B": "1912",
+        "C": "1895"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are the keys on a standard computer keyboard arranged in QWERTY order?",
+      "answers": {
+        "A": "To match alphabetical frequency",
+        "B": "To accommodate mechanical typewriter design and typing conventions",
+        "C": "To make all keys equally accessible"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main function of the epiglottis?",
+      "answers": {
+        "A": "Producing digestive enzymes",
+        "B": "Preventing food entering the airway during swallowing",
+        "C": "Regulating vocal cord tension"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the instrument used to measure the acidity or alkalinity of a liquid?",
+      "answers": {
+        "A": "Thermometer",
+        "B": "pH meter",
+        "C": "Barometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which blood vessels have walls only one cell thick, allowing the exchange of oxygen and nutrients with tissues?",
+      "answers": {
+        "A": "Capillaries",
+        "B": "Arteries",
+        "C": "Veins"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the world's oldest continuously operating parliament, established in 930 AD?",
+      "answers": {
+        "A": "Norway",
+        "B": "Iceland",
+        "C": "Denmark"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which metal was historically used to make the first widely adopted coins in ancient Lydia?",
+      "answers": {
+        "A": "Electrum",
+        "B": "Iron",
+        "C": "Tin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the ability of a material to return to its original shape after being deformed?",
+      "answers": {
+        "A": "Elasticity",
+        "B": "Plasticity",
+        "C": "Ductility"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why do professional divers sometimes exhale continuously while ascending from deep water?",
+      "answers": {
+        "A": "To increase oxygen absorption",
+        "B": "To prevent nitrogen from entering the bloodstream",
+        "C": "To avoid lung overexpansion injuries as expanding air escapes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the tissue connecting muscles to bones?",
+      "answers": {
+        "A": "Ligament",
+        "B": "Tendon",
+        "C": "Cartilage"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main purpose of adding iodine to table salt?",
+      "answers": {
+        "A": "To improve its flavour",
+        "B": "To prevent iodine deficiency",
+        "C": "To preserve it indefinitely"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the square of 15?",
+      "answers": {
+        "A": "225",
+        "B": "215",
+        "C": "250"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chemical element was discovered through the analysis of the mineral samarskite and named after a mineralogist?",
+      "answers": {
+        "A": "Samarium",
+        "B": "Scandium",
+        "C": "Ruthenium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why do cats have a reflective layer behind their retinas?",
+      "answers": {
+        "A": "To improve vision in low light",
+        "B": "To detect ultraviolet radiation",
+        "C": "To protect against bright sunlight"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese theatrical tradition characterised by elaborate costumes, stylised movements and dramatic makeup?",
+      "answers": {
+        "A": "Kabuki",
+        "B": "Noh",
+        "C": "Bunraku"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation built the city of Tiahuanaco near Lake Titicaca?",
+      "answers": {
+        "A": "Inca",
+        "B": "Moche",
+        "C": "Tiwanaku"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of a computer's CPU performs arithmetic and logical operations?",
+      "answers": {
+        "A": "Control Unit",
+        "B": "Arithmetic Logic Unit",
+        "C": "Cache"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

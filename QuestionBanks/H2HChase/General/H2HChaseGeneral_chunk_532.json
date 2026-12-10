@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the name of the traditional Chinese philosophy associated with Laozi?",
+      "answers": {
+        "A": "Taoism",
+        "B": "Confucianism",
+        "C": "Legalism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the world's largest moon in the Solar System?",
+      "answers": {
+        "A": "Titan",
+        "B": "Callisto",
+        "C": "Ganymede"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who painted The Last Supper?",
+      "answers": {
+        "A": "Leonardo da Vinci",
+        "B": "Michelangelo",
+        "C": "Raphael"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which geological phenomenon creates a series of underwater mountain ranges?",
+      "answers": {
+        "A": "Subduction",
+        "B": "Seafloor spreading",
+        "C": "Weathering"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which nut is traditionally used in marzipan?",
+      "answers": {
+        "A": "Almond",
+        "B": "Walnut",
+        "C": "Hazelnut"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which edible mushroom is famous for its branching, coral-like appearance?",
+      "answers": {
+        "A": "Shiitake",
+        "B": "Enoki",
+        "C": "Lion's mane"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the writing material commonly used in ancient Egypt?",
+      "answers": {
+        "A": "Parchment",
+        "B": "Papyrus",
+        "C": "Bamboo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a polygon has 12 sides, what is its geometrical name?",
+      "answers": {
+        "A": "Decagon",
+        "B": "Dodecagon",
+        "C": "Tetradecagon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist painted the ceiling of the Sistine Chapel's Last Judgment?",
+      "answers": {
+        "A": "Raphael",
+        "B": "Botticelli",
+        "C": "Michelangelo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which two colours are traditionally associated with the flag of Ukraine?",
+      "answers": {
+        "A": "Blue and yellow",
+        "B": "Red and white",
+        "C": "Green and black"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language is named after the Indonesian island of Java?",
+      "answers": {
+        "A": "Java",
+        "B": "Kotlin",
+        "C": "Scala"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In classical mythology, who was condemned to roll a boulder uphill forever, only for it to roll back down?",
+      "answers": {
+        "A": "Tantalus",
+        "B": "Sisyphus",
+        "C": "Prometheus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which B vitamin is also known as folate?",
+      "answers": {
+        "A": "Vitamin B6",
+        "B": "Vitamin B12",
+        "C": "Vitamin B9"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which bacteria convert atmospheric nitrogen into usable compounds?",
+      "answers": {
+        "A": "Nitrogen fixation",
+        "B": "Photosynthesis",
+        "C": "Fermentation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process in which an organism produces light through a chemical reaction?",
+      "answers": {
+        "A": "Bioluminescence",
+        "B": "Fluorescence",
+        "C": "Phosphorescence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author wrote the historical novel 'Wolf Hall'?",
+      "answers": {
+        "A": "Hilary Mantel",
+        "B": "Philippa Gregory",
+        "C": "Sarah Waters"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is famous for living around hydrothermal vents and hosting chemosynthetic bacteria inside its body?",
+      "answers": {
+        "A": "Blue whale",
+        "B": "Giant tubeworm",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why can freshwater biodiversity be sensitive to pollution?",
+      "answers": {
+        "A": "Many freshwater organisms have specific requirements for water quality and habitat",
+        "B": "Freshwater organisms cannot detect environmental changes",
+        "C": "Pollution only affects terrestrial ecosystems"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice comes from the dried stigmas of Crocus sativus?",
+      "answers": {
+        "A": "Paprika",
+        "B": "Saffron",
+        "C": "Cardamom"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which two major types of mycorrhizal fungi are especially important in terrestrial ecosystems?",
+      "answers": {
+        "A": "Yeasts and moulds",
+        "B": "Arbuscular mycorrhizal and ectomycorrhizal fungi",
+        "C": "Rust fungi and smut fungi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The scientific study of the weather is called ______.",
+      "answers": {
+        "A": "Climatology",
+        "B": "Geology",
+        "C": "Meteorology"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city was the centre of the Renaissance movement in Florence's early development?",
+      "answers": {
+        "A": "Florence",
+        "B": "Venice",
+        "C": "Naples"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What do the Norns primarily govern?",
+      "answers": {
+        "A": "Fate",
+        "B": "Thunder",
+        "C": "The oceans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon is the most geologically active of Jupiter's Galilean moons?",
+      "answers": {
+        "A": "Europa",
+        "B": "Io",
+        "C": "Callisto"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the intensity of earthquakes using ground motion?",
+      "answers": {
+        "A": "Seismometer",
+        "B": "Altimeter",
+        "C": "Hydrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the ancient city of Petra?",
+      "answers": {
+        "A": "Jordan",
+        "B": "Egypt",
+        "C": "Lebanon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known system of positional base-60 mathematics?",
+      "answers": {
+        "A": "Babylonians",
+        "B": "Romans",
+        "C": "Egyptians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which region did the revolutionary technique of glassblowing first develop during the first century BCE?",
+      "answers": {
+        "A": "Northern Europe",
+        "B": "The Syro-Palestinian region",
+        "C": "Central China"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which invention helped spread papermaking technology from China into the Islamic world?",
+      "answers": {
+        "A": "The printing press",
+        "B": "Knowledge transfer following the Battle of Talas",
+        "C": "The steam engine"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The ancient city of Petra was the capital of the ______ kingdom.",
+      "answers": {
+        "A": "Hittite",
+        "B": "Nabataean",
+        "C": "Phoenician"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What type of rock is pumice?",
+      "answers": {
+        "A": "Sedimentary",
+        "B": "Metamorphic",
+        "C": "Igneous"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the smallest independent country in South America by land area?",
+      "answers": {
+        "A": "Suriname",
+        "B": "Uruguay",
+        "C": "Guyana"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which cellular organelle contains enzymes that break down worn-out cell components?",
+      "answers": {
+        "A": "Lysosome",
+        "B": "Ribosome",
+        "C": "Centrosome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer completed the first circumnavigation of the globe expedition, although he died before it was completed?",
+      "answers": {
+        "A": "Francis Drake",
+        "B": "Ferdinand Magellan",
+        "C": "James Cook"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the intensity of earthquakes by detecting ground motion?",
+      "answers": {
+        "A": "Barograph",
+        "B": "Gravimeter",
+        "C": "Seismometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the architectural term for a pointed arch?",
+      "answers": {
+        "A": "Roman arch",
+        "B": "Gothic arch",
+        "C": "Segmental arch"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which city became particularly famous for its glassmaking industry during the medieval and Renaissance periods?",
+      "answers": {
+        "A": "Florence",
+        "B": "Naples",
+        "C": "Venice"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known paper-making process?",
+      "answers": {
+        "A": "Chinese",
+        "B": "Greek",
+        "C": "Persian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a camera controls how long the sensor is exposed to light?",
+      "answers": {
+        "A": "Shutter",
+        "B": "Viewfinder",
+        "C": "Flash"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation built the city of Persepolis as a ceremonial capital?",
+      "answers": {
+        "A": "Achaemenid Persian Empire",
+        "B": "Roman Empire",
+        "C": "Neo-Babylonian Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In economics, what term describes the value of the next-best alternative sacrificed when making a decision?",
+      "answers": {
+        "A": "Opportunity cost",
+        "B": "Marginal utility",
+        "C": "Sunk cost"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the defining property of a perfect number?",
+      "answers": {
+        "A": "It equals the sum of its proper positive divisors",
+        "B": "It has exactly two divisors",
+        "C": "It is always odd"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who painted The Persistence of Memory, featuring melting clocks?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "René Magritte",
+        "C": "Pablo Picasso"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the first book in Homer's epic poem about the Trojan War?",
+      "answers": {
+        "A": "The Iliad",
+        "B": "The Odyssey",
+        "C": "The Aeneid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which technique can be used to inspect rails for internal defects?",
+      "answers": {
+        "A": "Ultrasonic testing",
+        "B": "Painting",
+        "C": "Thermal insulation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author created the fictional detective Inspector Morse?",
+      "answers": {
+        "A": "Ruth Rendell",
+        "B": "Colin Dexter",
+        "C": "P. D. James"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which legal principle means that a person cannot be tried twice for the same offence after acquittal or conviction?",
+      "answers": {
+        "A": "Habeas corpus",
+        "B": "Double jeopardy",
+        "C": "Mens rea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the legal term habeas corpus protect against?",
+      "answers": {
+        "A": "Unfair taxation",
+        "B": "Copyright infringement",
+        "C": "Unlawful detention"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which country did the Bauhaus art and design school originate?",
+      "answers": {
+        "A": "Germany",
+        "B": "Austria",
+        "C": "Switzerland"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The fear of confined or enclosed spaces is called ______.",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Acrophobia",
+        "C": "Claustrophobia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chemical element is the main component of diamonds?",
+      "answers": {
+        "A": "Silicon",
+        "B": "Carbon",
+        "C": "Calcium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was an ancient Greek mathematician who calculated an approximation of Earth's circumference using shadows.",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Eratosthenes",
+        "C": "Euclid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician is famous for a theorem stating that there is no general algebraic solution by radicals for polynomial equations of degree five or higher?",
+      "answers": {
+        "A": "Évariste Galois",
+        "B": "Carl Gauss",
+        "C": "Pierre de Fermat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a habitable zone around a star?",
+      "answers": {
+        "A": "A region where conditions may allow liquid water on a planet's surface",
+        "B": "A region containing only gas giants",
+        "C": "The area where all planets have oxygen-rich atmospheres"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a mathematical constant approximately equal to 2.71828, forming the base of natural logarithms. What am I?",
+      "answers": {
+        "A": "Pi",
+        "B": "Euler's number",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature has a transparent body and a lifespan of approximately one year, despite being biologically immortal under certain conditions?",
+      "answers": {
+        "A": "Turritopsis dohrnii",
+        "B": "Portuguese man o' war",
+        "C": "Moon jellyfish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "If a musical composition is marked 'adagio', how should it be performed?",
+      "answers": {
+        "A": "Quickly and energetically",
+        "B": "Slowly and leisurely",
+        "C": "Loudly and forcefully"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a solid changes directly into a gas without becoming liquid?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Evaporation",
+        "C": "Sublimation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist formulated the theory of continental drift?",
+      "answers": {
+        "A": "Charles Lyell",
+        "B": "Alfred Wegener",
+        "C": "James Hutton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the human ear contains the tiny bones called ossicles?",
+      "answers": {
+        "A": "Inner ear",
+        "B": "Outer ear",
+        "C": "Middle ear"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which three architectural innovations are most closely associated with the structural development of Gothic cathedrals?",
+      "answers": {
+        "A": "Domes, columns and wooden roofs",
+        "B": "Pointed arches, rib vaults and flying buttresses",
+        "C": "Pyramids, barrel vaults and columns"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country invented the game of modern rugby union?",
+      "answers": {
+        "A": "Australia",
+        "B": "Scotland",
+        "C": "England"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why are flamingos naturally pink rather than white?",
+      "answers": {
+        "A": "They accumulate carotenoid pigments from their diet",
+        "B": "Their feathers contain naturally occurring iron oxide",
+        "C": "Sunlight permanently alters their feather proteins"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: A group of owls is traditionally called a ______.",
+      "answers": {
+        "A": "Parliament",
+        "B": "Murder",
+        "C": "Gaggle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which bees transfer pollen from one flower to another?",
+      "answers": {
+        "A": "Pollination",
+        "B": "Germination",
+        "C": "Transpiration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which treaty, signed in 1648, brought an end to the Thirty Years' War?",
+      "answers": {
+        "A": "Treaty of Versailles",
+        "B": "Treaty of Utrecht",
+        "C": "Peace of Westphalia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the process by which liquid water becomes ice?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Sublimation",
+        "C": "Freezing"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist painted The Persistence of Memory, featuring melting clocks?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "Joan Miró",
+        "C": "René Magritte"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal has the longest pregnancy of any living land mammal?",
+      "answers": {
+        "A": "African elephant",
+        "B": "Black rhinoceros",
+        "C": "Giraffe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which receptors detect light?",
+      "answers": {
+        "A": "Nociceptors",
+        "B": "Chemoreceptors",
+        "C": "Photoreceptors"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the Japanese title for a master carpenter who supervises construction and coordinates other craftsmen?",
+      "answers": {
+        "A": "Kannushi",
+        "B": "Toryo",
+        "C": "Daimyo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the composer Edvard Grieg?",
+      "answers": {
+        "A": "Norway",
+        "B": "Sweden",
+        "C": "Denmark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient trade network connecting the Mediterranean with East Africa and India via the Red Sea?",
+      "answers": {
+        "A": "Amber Road",
+        "B": "Royal Road",
+        "C": "Maritime Silk Road"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which microscopic organism can survive extreme radiation, dehydration and temperatures that would kill most other life forms?",
+      "answers": {
+        "A": "Deinococcus radiodurans",
+        "B": "Escherichia coli",
+        "C": "Lactobacillus acidophilus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Japanese art of calligraphy called?",
+      "answers": {
+        "A": "Ikebana",
+        "B": "Shodo",
+        "C": "Origami"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who painted American Gothic?",
+      "answers": {
+        "A": "Grant Wood",
+        "B": "Edward Hopper",
+        "C": "Andrew Wyeth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which playwright is traditionally regarded as the earliest of the three great Athenian tragedians?",
+      "answers": {
+        "A": "Sophocles",
+        "B": "Euripides",
+        "C": "Aeschylus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the technique used to preserve biological specimens by freeze-drying?",
+      "answers": {
+        "A": "Pasteurisation",
+        "B": "Distillation",
+        "C": "Lyophilisation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which medieval ruler commissioned the Domesday Book in 1086?",
+      "answers": {
+        "A": "William the Conqueror",
+        "B": "Henry II",
+        "C": "Edward the Confessor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which number is a Mersenne prime?",
+      "answers": {
+        "A": "9",
+        "B": "7",
+        "C": "15"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What do you call a word or phrase that reads the same forwards and backwards?",
+      "answers": {
+        "A": "Anagram",
+        "B": "Palindrome",
+        "C": "Homophone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the economic situation in which prices generally fall while the purchasing power of money increases?",
+      "answers": {
+        "A": "Inflation",
+        "B": "Deflation",
+        "C": "Stagflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural style is characterised by massive stone walls, rounded arches and barrel vaults?",
+      "answers": {
+        "A": "Gothic",
+        "B": "Renaissance",
+        "C": "Romanesque"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why does cutting an onion often make people's eyes water?",
+      "answers": {
+        "A": "It releases a volatile sulphur-containing irritant",
+        "B": "It releases carbon monoxide",
+        "C": "It increases the air's oxygen concentration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the scientific term for animals that are active during the day?",
+      "answers": {
+        "A": "Nocturnal",
+        "B": "Diurnal",
+        "C": "Crepuscular"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ingredient gives traditional pesto alla Genovese its distinctive herbal flavour?",
+      "answers": {
+        "A": "Parsley",
+        "B": "Basil",
+        "C": "Coriander"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the tiny bone in the middle ear that connects the incus to the inner ear?",
+      "answers": {
+        "A": "Malleus",
+        "B": "Stapes",
+        "C": "Cochlea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the human brain is primarily involved in forming and consolidating new memories?",
+      "answers": {
+        "A": "Hippocampus",
+        "B": "Amygdala",
+        "C": "Medulla oblongata"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the existence of radioactivity in uranium salts in 1896?",
+      "answers": {
+        "A": "Henri Becquerel",
+        "B": "Ernest Rutherford",
+        "C": "Marie Curie"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is the birthplace of the traditional musical genre flamenco?",
+      "answers": {
+        "A": "Portugal",
+        "B": "Spain",
+        "C": "Argentina"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the point on a river where it flows into a larger body of water?",
+      "answers": {
+        "A": "Source",
+        "B": "Mouth",
+        "C": "Watershed"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which the apparent frequency of a wave changes due to relative motion?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek poet traditionally credited with composing the 'Iliad' and the 'Odyssey'?",
+      "answers": {
+        "A": "Homer",
+        "B": "Hesiod",
+        "C": "Sophocles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city is the capital of Kazakhstan?",
+      "answers": {
+        "A": "Almaty",
+        "B": "Astana",
+        "C": "Tashkent"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of the Eustachian tube?",
+      "answers": {
+        "A": "Equalise air pressure between the middle ear and throat",
+        "B": "Transmit sound vibrations to the brain",
+        "C": "Produce earwax"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a total station?",
+      "answers": {
+        "A": "A surveying instrument combining angle and distance measurements",
+        "B": "A satellite launch platform",
+        "C": "A weather monitoring balloon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal has the longest lifespan among land mammals?",
+      "answers": {
+        "A": "Rhinoceros",
+        "B": "Hippopotamus",
+        "C": "Elephant"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where light bends around an obstacle or spreads through a narrow opening?",
+      "answers": {
+        "A": "Refraction",
+        "B": "Polarisation",
+        "C": "Diffraction"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which river is the principal river of Nigeria?",
+      "answers": {
+        "A": "Niger",
+        "B": "Congo",
+        "C": "Limpopo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the process of nuclear fission alongside Otto Hahn's experiments?",
+      "answers": {
+        "A": "Lise Meitner",
+        "B": "Marie Curie",
+        "C": "Irène Joliot-Curie"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

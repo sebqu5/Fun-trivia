@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Who developed the first successful practical telephone?",
+      "answers": {
+        "A": "Alexander Graham Bell",
+        "B": "Thomas Edison",
+        "C": "Guglielmo Marconi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which strait connects the Mediterranean Sea to the Atlantic Ocean?",
+      "answers": {
+        "A": "Strait of Gibraltar",
+        "B": "Bosphorus",
+        "C": "Dardanelles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the largest diameter in the Solar System?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Neptune",
+        "C": "Jupiter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the area of a rectangle with length 8 and width 5?",
+      "answers": {
+        "A": "40",
+        "B": "26",
+        "C": "13"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient writing material was made from the stems of a plant that grew along the Nile?",
+      "answers": {
+        "A": "Papyrus",
+        "B": "Parchment",
+        "C": "Vellum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which navigational hazards were sometimes marked using small dots on portolan charts?",
+      "answers": {
+        "A": "Submerged shoals and reefs",
+        "B": "Underground caves",
+        "C": "Mountain glaciers"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the original purpose of the London Underground's Baker Street station?",
+      "answers": {
+        "A": "It was part of the world's first underground railway",
+        "B": "It was built as a railway freight terminal",
+        "C": "It was designed exclusively for royal transport"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the epic poem 'The Divine Comedy'?",
+      "answers": {
+        "A": "Geoffrey Chaucer",
+        "B": "Dante Alighieri",
+        "C": "John Milton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a compass rose on a portolan chart?",
+      "answers": {
+        "A": "A decorative representation of a sailing ship",
+        "B": "A symbol indicating the location of a major harbour",
+        "C": "A diagram showing cardinal and intermediate directions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient city was famously divided into districts named after different nationalities and trading communities?",
+      "answers": {
+        "A": "Alexandria",
+        "B": "Babylon",
+        "C": "Sparta"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organisation administers the International System of Units through its international metrology framework?",
+      "answers": {
+        "A": "BIPM",
+        "B": "WTO",
+        "C": "WHO"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chemical element is essential to the formation of thyroid hormones?",
+      "answers": {
+        "A": "Iodine",
+        "B": "Fluorine",
+        "C": "Selenium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which international organisation has its headquarters in Geneva and is responsible for coordinating global public health?",
+      "answers": {
+        "A": "UNESCO",
+        "B": "World Trade Organization",
+        "C": "World Health Organization"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What color results from combining red and blue light?",
+      "answers": {
+        "A": "Yellow",
+        "B": "Cyan",
+        "C": "Magenta"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country hosted the 2010 FIFA World Cup?",
+      "answers": {
+        "A": "Brazil",
+        "B": "Germany",
+        "C": "South Africa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country introduced the world's first national carbon tax in 1990?",
+      "answers": {
+        "A": "Finland",
+        "B": "Sweden",
+        "C": "Denmark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Greek mathematician is credited with the method of exhaustion?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Eudoxus of Cnidus",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the mathematical branch that studies properties preserved under continuous deformation?",
+      "answers": {
+        "A": "Number theory",
+        "B": "Combinatorics",
+        "C": "Topology"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has the fastest winds in the solar system?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the branch of mathematics concerned with the study of shapes and spatial relationships?",
+      "answers": {
+        "A": "Algebra",
+        "B": "Geometry",
+        "C": "Statistics"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What color commonly means stop on a railway signal?",
+      "answers": {
+        "A": "Green",
+        "B": "Yellow",
+        "C": "Red"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What phenomenon causes white light to separate into its component colors when passing through a prism?",
+      "answers": {
+        "A": "Dispersion",
+        "B": "Diffraction",
+        "C": "Polarization"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the lowest density of all the planets?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Uranus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument typically plays the highest notes among the standard violin family?",
+      "answers": {
+        "A": "Violin",
+        "B": "Viola",
+        "C": "Cello"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the monumental stone structures at Great Zimbabwe?",
+      "answers": {
+        "A": "Kingdom of Kush",
+        "B": "Kingdom of Zimbabwe",
+        "C": "Aksumite Empire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which company introduced the Macintosh personal computer in 1984?",
+      "answers": {
+        "A": "Apple",
+        "B": "IBM",
+        "C": "Compaq"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is used in traditional thermometers because it expands predictably with temperature?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Iron",
+        "C": "Zinc"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the approximate value of absolute zero on the Kelvin scale?",
+      "answers": {
+        "A": "0 K",
+        "B": "100 K",
+        "C": "273 K"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the Spanish term commonly used for the traditional agricultural terraces found throughout the Andes?",
+      "answers": {
+        "A": "Chullpas",
+        "B": "Andenes",
+        "C": "Intihuatanas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animals are the largest animals known to have existed?",
+      "answers": {
+        "A": "Great white sharks",
+        "B": "Giant squid",
+        "C": "Blue whales"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main ingredient responsible for the pungency of horseradish?",
+      "answers": {
+        "A": "Allyl isothiocyanate",
+        "B": "Capsaicin",
+        "C": "Piperine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which is the largest internal organ of the human body?",
+      "answers": {
+        "A": "Heart",
+        "B": "Lungs",
+        "C": "Liver"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the world's largest inland delta, the Okavango Delta?",
+      "answers": {
+        "A": "Namibia",
+        "B": "Botswana",
+        "C": "Zambia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which two rivers meet at the city of Khartoum in Sudan?",
+      "answers": {
+        "A": "Blue Nile and White Nile",
+        "B": "Nile and Atbara",
+        "C": "Congo and Ubangi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon where a liquid's boiling point increases when atmospheric pressure increases?",
+      "answers": {
+        "A": "Freezing-point depression",
+        "B": "Boiling-point elevation due to pressure",
+        "C": "Thermal expansion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist demonstrated electromagnetic induction in 1831, laying foundations for electric generators?",
+      "answers": {
+        "A": "Michael Faraday",
+        "B": "James Clerk Maxwell",
+        "C": "André-Marie Ampère"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural feature that supports a dome by allowing it to rest on a square room?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Flying buttress",
+        "C": "Cornice"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which designer is credited with creating the iconic little black dress worn by Audrey Hepburn in Breakfast at Tiffany's?",
+      "answers": {
+        "A": "Christian Dior",
+        "B": "Hubert de Givenchy",
+        "C": "Coco Chanel"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which dinosaur group is characterized by long-necked, generally four-legged herbivores?",
+      "answers": {
+        "A": "Sauropods",
+        "B": "Theropods",
+        "C": "Ceratopsians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist painted The Persistence of Memory?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "Claude Monet",
+        "C": "Pablo Picasso"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the gradual increase in the general price level of goods and services?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Inflation",
+        "C": "Depreciation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which medieval West African empire was ruled by Mansa Musa, famous for his extraordinarily wealthy pilgrimage to Mecca?",
+      "answers": {
+        "A": "Songhai Empire",
+        "B": "Mali Empire",
+        "C": "Ghana Empire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which musical instrument produces sound when air is blown across a sharp edge?",
+      "answers": {
+        "A": "Clarinet",
+        "B": "Flute",
+        "C": "Oboe"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organ is primarily responsible for detoxifying many substances in the body?",
+      "answers": {
+        "A": "Heart",
+        "B": "Lungs",
+        "C": "Liver"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which author created the fictional detective Sam Spade?",
+      "answers": {
+        "A": "Dashiell Hammett",
+        "B": "Raymond Chandler",
+        "C": "James M. Cain"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the scientific study of prehistoric life through fossils?",
+      "answers": {
+        "A": "Palaeontology",
+        "B": "Archaeology",
+        "C": "Anthropology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument uses a single reed and is commonly found in jazz and classical music?",
+      "answers": {
+        "A": "Saxophone",
+        "B": "Bass drum",
+        "C": "French horn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the intensity of earthquakes from ground motion recordings?",
+      "answers": {
+        "A": "Seismometer",
+        "B": "Hydrometer",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has a specialised membrane called a patagium that enables it to glide between trees?",
+      "answers": {
+        "A": "Flying fox",
+        "B": "Sugar glider",
+        "C": "Tree kangaroo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the term portolan originally relate to?",
+      "answers": {
+        "A": "Mountain elevation",
+        "B": "Ports and sailing directions",
+        "C": "Astronomical calendars"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Peruvian textile technique involving knots used to record information?",
+      "answers": {
+        "A": "Huaca",
+        "B": "Chakana",
+        "C": "Quipu"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I was the Scottish engineer whose improvements to the steam engine helped power the Industrial Revolution.",
+      "answers": {
+        "A": "George Stephenson",
+        "B": "Thomas Newcomen",
+        "C": "James Watt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which traditional Japanese repair technique uses lacquer mixed with powdered gold to mend broken pottery?",
+      "answers": {
+        "A": "Kintsugi",
+        "B": "Shibori",
+        "C": "Sashiko"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country operates the Trans-Siberian Railway?",
+      "answers": {
+        "A": "China",
+        "B": "Russia",
+        "C": "Mongolia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the mathematical name for a four-dimensional analogue of a cube?",
+      "answers": {
+        "A": "Tesseract",
+        "B": "Dodecahedron",
+        "C": "Icosahedron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which city was the first modern international Red Cross conference held in 1863?",
+      "answers": {
+        "A": "Paris",
+        "B": "Geneva",
+        "C": "Vienna"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the medical term for an abnormally low blood sugar level?",
+      "answers": {
+        "A": "Hyperglycaemia",
+        "B": "Hypoglycaemia",
+        "C": "Hypertension"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country introduced the world's first national lottery in the modern era?",
+      "answers": {
+        "A": "France",
+        "B": "Netherlands",
+        "C": "Spain"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal group possesses a radula, a rasping feeding structure?",
+      "answers": {
+        "A": "Crustaceans",
+        "B": "Echinoderms",
+        "C": "Molluscs"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What connects the Atlantic Ocean to the Mediterranean Sea?",
+      "answers": {
+        "A": "Suez Canal",
+        "B": "Strait of Gibraltar",
+        "C": "Bosporus Strait"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of rock is formed from cooled magma or lava?",
+      "answers": {
+        "A": "Sedimentary",
+        "B": "Metamorphic",
+        "C": "Igneous"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient Egyptian queen commissioned the construction of the temple at Deir el-Bahari?",
+      "answers": {
+        "A": "Nefertiti",
+        "B": "Cleopatra VII",
+        "C": "Hatshepsut"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which element is used in the manufacture of most modern computer chips as a semiconductor?",
+      "answers": {
+        "A": "Silicon",
+        "B": "Lead",
+        "C": "Tin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist introduced the concept of continental drift?",
+      "answers": {
+        "A": "Charles Lyell",
+        "B": "Harry Hess",
+        "C": "Alfred Wegener"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What do shells or coral pebbles typically represent on Marshallese stick charts?",
+      "answers": {
+        "A": "Ocean currents",
+        "B": "Prevailing winds",
+        "C": "Islands"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chemical element is named after the Greek word for the Sun?",
+      "answers": {
+        "A": "Helium",
+        "B": "Selenium",
+        "C": "Tellurium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which a caterpillar forms a protective casing before becoming a moth?",
+      "answers": {
+        "A": "Pupation",
+        "B": "Pollination",
+        "C": "Germination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the fastest swimming fish in the ocean?",
+      "answers": {
+        "A": "Bluefin tuna",
+        "B": "Swordfish",
+        "C": "Sailfish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which moon is the largest of Saturn's moons?",
+      "answers": {
+        "A": "Rhea",
+        "B": "Titan",
+        "C": "Enceladus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a moving object appears to change frequency as it approaches or moves away from an observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which molecule acts as the main energy currency in living cells?",
+      "answers": {
+        "A": "ATP",
+        "B": "DNA",
+        "C": "NADPH"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many players are on the field for one football team during a standard soccer match?",
+      "answers": {
+        "A": "10",
+        "B": "11",
+        "C": "12"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country's flag features a red circle containing a yellow sun?",
+      "answers": {
+        "A": "Kyrgyzstan",
+        "B": "Kazakhstan",
+        "C": "Mongolia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the greatest number of confirmed moons according to the latest widely reported astronomical counts?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Neptune"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal represented the earthly world in a common interpretation of Inca cosmology?",
+      "answers": {
+        "A": "Puma",
+        "B": "Condor",
+        "C": "Serpent"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architect designed the distinctive Guggenheim Museum in Bilbao?",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Frank Gehry",
+        "C": "Zaha Hadid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "At which battle did Caesar decisively defeat Pompey in 48 BCE?",
+      "answers": {
+        "A": "Pharsalus",
+        "B": "Actium",
+        "C": "Thapsus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the city of Mostar and its famous Ottoman-era bridge?",
+      "answers": {
+        "A": "Serbia",
+        "B": "Bosnia and Herzegovina",
+        "C": "Croatia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which of these is classified as a gas giant?",
+      "answers": {
+        "A": "Earth",
+        "B": "Mars",
+        "C": "Jupiter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous mathematician was born with the name Charles Lutwidge Dodgson?",
+      "answers": {
+        "A": "Lewis Carroll",
+        "B": "Bertrand Russell",
+        "C": "Alan Turing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a volcanic plug?",
+      "answers": {
+        "A": "A layer of volcanic ash",
+        "B": "Solidified magma that fills a volcanic vent",
+        "C": "A volcanic gas cloud"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architect designed Fallingwater, a house built above a waterfall?",
+      "answers": {
+        "A": "Le Corbusier",
+        "B": "Frank Lloyd Wright",
+        "C": "Zaha Hadid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of star is formed when a massive star collapses after exhausting its nuclear fuel?",
+      "answers": {
+        "A": "White dwarf",
+        "B": "Neutron star",
+        "C": "Red giant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The ancient Greek physician associated with the oath traditionally taken by doctors was ______.",
+      "answers": {
+        "A": "Galen",
+        "B": "Hippocrates",
+        "C": "Herophilus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why can spacecraft experience extreme temperature differences?",
+      "answers": {
+        "A": "Space contains rapidly changing weather systems",
+        "B": "Direct sunlight and deep shadow can produce very different thermal conditions",
+        "C": "Gravity causes spacecraft to alternate between hot and cold"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main function of myelin sheaths surrounding many nerve fibres?",
+      "answers": {
+        "A": "Produce neurotransmitters",
+        "B": "Speed up electrical signal transmission",
+        "C": "Generate red blood cells"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea is bordered by Jordan, Israel and the Palestinian West Bank?",
+      "answers": {
+        "A": "Red Sea",
+        "B": "Mediterranean Sea",
+        "C": "Dead Sea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which branch of mathematics studies the properties of integers, including prime numbers and divisibility?",
+      "answers": {
+        "A": "Topology",
+        "B": "Trigonometry",
+        "C": "Number theory"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gas is primarily responsible for the distinctive smell released when soil becomes wet after a dry period?",
+      "answers": {
+        "A": "Geosmin",
+        "B": "Methane",
+        "C": "Ozone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who was the Egyptian queen whose death marked the end of the Ptolemaic Kingdom?",
+      "answers": {
+        "A": "Cleopatra VII",
+        "B": "Nefertiti",
+        "C": "Hatshepsut"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the original purpose of the first modern traffic light, installed in London in 1868?",
+      "answers": {
+        "A": "To control horse-drawn traffic and pedestrians near Parliament",
+        "B": "To regulate underground railway trains",
+        "C": "To control motor vehicles at busy intersections"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the process of bacterial transformation through experiments with pneumococcus bacteria?",
+      "answers": {
+        "A": "Frederick Griffith",
+        "B": "Alexander Fleming",
+        "C": "Jonas Salk"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which volcanic gases and ash enter the atmosphere and can temporarily cool Earth's climate?",
+      "answers": {
+        "A": "Greenhouse amplification",
+        "B": "Ocean acidification",
+        "C": "Volcanic winter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the architectural element that transfers the weight of a dome onto supporting walls or piers?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Pendentive",
+        "C": "Pediment"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet is famous for its large system of rings?",
+      "answers": {
+        "A": "Mars",
+        "B": "Uranus",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Approximately how high did atmospheric carbon dioxide concentrations rise during many recent glacial periods?",
+      "answers": {
+        "A": "500–600 parts per million",
+        "B": "350–400 parts per million",
+        "C": "Around 180 parts per million"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the architectural feature that transfers the weight of a dome onto supporting walls or pillars through a circular base?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Lintel",
+        "C": "Pendentive"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mineral is an important ore of iron?",
+      "answers": {
+        "A": "Fluorite",
+        "B": "Galena",
+        "C": "Hematite"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main energy source that drives Earth's weather systems?",
+      "answers": {
+        "A": "The Sun",
+        "B": "The Moon",
+        "C": "Earth's inner core"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas do humans primarily exhale?",
+      "answers": {
+        "A": "Carbon dioxide",
+        "B": "Hydrogen",
+        "C": "Helium"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

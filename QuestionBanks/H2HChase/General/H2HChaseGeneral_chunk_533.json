@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the term for a word that is created by combining parts of two existing words?",
+      "answers": {
+        "A": "Palindrome",
+        "B": "Portmanteau",
+        "C": "Anagram"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which phenomenon produces a rainbow after sunlight passes through water droplets?",
+      "answers": {
+        "A": "Refraction, reflection, and dispersion",
+        "B": "Magnetism only",
+        "C": "Evaporation only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is tempering commonly used to do to steel?",
+      "answers": {
+        "A": "Turn it into copper",
+        "B": "Remove all carbon",
+        "C": "Adjust its hardness and toughness after hardening"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the specialised immune cells that mature in the thymus?",
+      "answers": {
+        "A": "B lymphocytes",
+        "B": "T lymphocytes",
+        "C": "Red blood cells"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature allows a Gothic cathedral to support taller walls and larger windows?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Doric column",
+        "C": "Corbel arch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature distributes the weight of a dome onto a square supporting structure?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Flying buttress",
+        "C": "Entablature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a computer stores firmware and retains its contents without electrical power?",
+      "answers": {
+        "A": "ROM",
+        "B": "RAM",
+        "C": "Cache"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a situation where a country's imports exceed its exports?",
+      "answers": {
+        "A": "Trade surplus",
+        "B": "Trade deficit",
+        "C": "Fiscal surplus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element is responsible for the green colour of many copper statues as they weather?",
+      "answers": {
+        "A": "Copper",
+        "B": "Zinc",
+        "C": "Nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which natural phenomenon is measured using the Fujita scale?",
+      "answers": {
+        "A": "Earthquakes",
+        "B": "Hurricanes",
+        "C": "Tornadoes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country contains the ancient city of Merv, once a major centre along the Silk Road?",
+      "answers": {
+        "A": "Uzbekistan",
+        "B": "Turkmenistan",
+        "C": "Afghanistan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which plants convert atmospheric nitrogen into organic compounds through symbiotic bacteria?",
+      "answers": {
+        "A": "Biological nitrogen fixation",
+        "B": "Photorespiration",
+        "C": "Translocation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the geographical region known as Cappadocia?",
+      "answers": {
+        "A": "Armenia",
+        "B": "Georgia",
+        "C": "Turkey"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon in which certain animals use Earth's magnetic field to navigate?",
+      "answers": {
+        "A": "Magnetoreception",
+        "B": "Echolocation",
+        "C": "Phototropism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does tire pressure refer to?",
+      "answers": {
+        "A": "The pressure of air inside the tire",
+        "B": "The pressure applied by the brake pedal",
+        "C": "The pressure inside the fuel injector"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient city of Kyoto's predecessor, Nara?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "South Korea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the gradual decrease in sound intensity as sound waves travel away from their source?",
+      "answers": {
+        "A": "Attenuation",
+        "B": "Resonance",
+        "C": "Interference"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist established the uncertainty principle in quantum mechanics?",
+      "answers": {
+        "A": "Max Planck",
+        "B": "Werner Heisenberg",
+        "C": "Erwin Schrödinger"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the literary technique in which an author hints at future events?",
+      "answers": {
+        "A": "Flashback",
+        "B": "Foreshadowing",
+        "C": "Stream of consciousness"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where certain animals enter a prolonged state of reduced metabolic activity during winter?",
+      "answers": {
+        "A": "Hibernation",
+        "B": "Migration",
+        "C": "Moulting"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the famous astronomical calendar system associated with the city of Chichén Itzá?",
+      "answers": {
+        "A": "Inca",
+        "B": "Maya",
+        "C": "Aztec"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation built the monumental stone heads at La Venta?",
+      "answers": {
+        "A": "Olmec",
+        "B": "Inca",
+        "C": "Hittite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the world's largest natural freshwater island, Manitoulin Island?",
+      "answers": {
+        "A": "Canada",
+        "B": "Australia",
+        "C": "Finland"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What process allows insects to shed their old exoskeleton?",
+      "answers": {
+        "A": "Metamorphosis",
+        "B": "Ecdysis",
+        "C": "Pollination"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was a Roman centurion responsible for commanding?",
+      "answers": {
+        "A": "A province",
+        "B": "A senate committee",
+        "C": "A unit of soldiers"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The boundary between Earth's crust and mantle is called the ______ discontinuity.",
+      "answers": {
+        "A": "Mohorovičić",
+        "B": "Gutenberg",
+        "C": "Lehmann"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Identify the architectural feature: A structure projecting from a building wall, commonly supported by brackets, is called a ____.",
+      "answers": {
+        "A": "Balcony",
+        "B": "Flying buttress",
+        "C": "Cornice"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure stands in Paris?",
+      "answers": {
+        "A": "Eiffel Tower",
+        "B": "Leaning Tower of Pisa",
+        "C": "Colosseum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country invented the printing technique known as movable type using ceramic characters around the 11th century?",
+      "answers": {
+        "A": "China",
+        "B": "Germany",
+        "C": "Italy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In photography, what does a camera's aperture primarily control?",
+      "answers": {
+        "A": "The amount of light entering through the lens",
+        "B": "The colour temperature of the image",
+        "C": "The storage capacity of the camera"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the only surviving wonder of the ancient world's Seven Wonders?",
+      "answers": {
+        "A": "Temple of Artemis",
+        "B": "Great Pyramid of Giza",
+        "C": "Colossus of Rhodes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The instrument used to measure the density of liquids is called a ____.",
+      "answers": {
+        "A": "Hydrometer",
+        "B": "Calorimeter",
+        "C": "Manometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is credited with inventing the modern zipper?",
+      "answers": {
+        "A": "Gideon Sundback",
+        "B": "Elias Howe",
+        "C": "Levi Strauss"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary scientific goal of studying exoplanet atmospheres?",
+      "answers": {
+        "A": "To determine whether every exoplanet has intelligent life",
+        "B": "To investigate atmospheric composition, climate, and potential habitability",
+        "C": "To calculate the number of asteroids in the Milky Way"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the primary language of ancient Rome?",
+      "answers": {
+        "A": "Greek",
+        "B": "Latin",
+        "C": "Aramaic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's largest known geothermal power capacity?",
+      "answers": {
+        "A": "United States",
+        "B": "Iceland",
+        "C": "New Zealand"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "If a triangle has three equal sides, what is the size of each interior angle?",
+      "answers": {
+        "A": "45 degrees",
+        "B": "60 degrees",
+        "C": "90 degrees"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which an animal sheds its outer skin or exoskeleton to grow?",
+      "answers": {
+        "A": "Moulting",
+        "B": "Budding",
+        "C": "Germination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the process by which liquid water becomes water vapour?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient writing system was used by the Sumerians in Mesopotamia?",
+      "answers": {
+        "A": "Cuneiform",
+        "B": "Hieroglyphics",
+        "C": "Linear A"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the world's largest cave chamber by volume, the Great Cave of Sơn Đoòng?",
+      "answers": {
+        "A": "Laos",
+        "B": "Vietnam",
+        "C": "Thailand"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who formulated the laws of motion?",
+      "answers": {
+        "A": "Albert Einstein",
+        "B": "Galileo Galilei",
+        "C": "Isaac Newton"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African animal is known for having a tongue that can reach approximately 45 centimetres in length?",
+      "answers": {
+        "A": "Giraffe",
+        "B": "Hippopotamus",
+        "C": "Zebra"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which molecule provides the primary energy currency for cellular processes?",
+      "answers": {
+        "A": "DNA",
+        "B": "Glucose",
+        "C": "ATP"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The longest river entirely within France is the _____?",
+      "answers": {
+        "A": "Seine",
+        "B": "Rhône",
+        "C": "Loire"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which element is essential for the formation of haemoglobin in human blood?",
+      "answers": {
+        "A": "Calcium",
+        "B": "Iron",
+        "C": "Potassium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the smallest independent country in mainland Africa by land area?",
+      "answers": {
+        "A": "The Gambia",
+        "B": "Eswatini",
+        "C": "Djibouti"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vegetable is traditionally used to make sauerkraut?",
+      "answers": {
+        "A": "Carrot",
+        "B": "Potato",
+        "C": "Cabbage"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mountain is the highest in South America?",
+      "answers": {
+        "A": "Aconcagua",
+        "B": "Ojos del Salado",
+        "C": "Mount Chimborazo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which certain bacteria convert atmospheric nitrogen into compounds usable by plants?",
+      "answers": {
+        "A": "Nitrification",
+        "B": "Denitrification",
+        "C": "Nitrogen fixation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scale is commonly used to categorize hurricanes by their sustained wind speeds?",
+      "answers": {
+        "A": "Richter scale",
+        "B": "Fujita scale",
+        "C": "Saffir-Simpson scale"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city was traditionally believed to have been destroyed during the Trojan War?",
+      "answers": {
+        "A": "Troy",
+        "B": "Corinth",
+        "C": "Memphis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the primary purpose of the medieval European astrolabe?",
+      "answers": {
+        "A": "Measuring the positions of celestial objects and determining time or latitude",
+        "B": "Predicting earthquakes",
+        "C": "Calculating the weight of ships"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the financial measure representing the difference between a company's current assets and current liabilities?",
+      "answers": {
+        "A": "Gross profit",
+        "B": "Working capital",
+        "C": "Market capitalisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the official language of Ethiopia?",
+      "answers": {
+        "A": "Somali",
+        "B": "Amharic",
+        "C": "Swahili"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known positional base-60 number system?",
+      "answers": {
+        "A": "Romans",
+        "B": "Ancient Egyptians",
+        "C": "Babylonians"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does standard deviation measure?",
+      "answers": {
+        "A": "The spread of values around the mean",
+        "B": "The most frequent value",
+        "C": "The middle value"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The scientific name for the collarbone is the ____.",
+      "answers": {
+        "A": "Scapula",
+        "B": "Sternum",
+        "C": "Clavicle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Before modern radio communication, which signalling system used two handheld flags positioned at different angles?",
+      "answers": {
+        "A": "Morse code",
+        "B": "Semaphore",
+        "C": "Braille"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is felt typically made by doing what to fibers?",
+      "answers": {
+        "A": "Polishing them",
+        "B": "Matting them together",
+        "C": "Burning them"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the scale used to classify the relative acidity or alkalinity of a substance?",
+      "answers": {
+        "A": "Mohs scale",
+        "B": "pH scale",
+        "C": "Richter scale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the fear of Friday the 13th?",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Paraskevidekatriaphobia",
+        "C": "Triskaidekaphobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main function of mycorrhizal fungi in many plant root systems?",
+      "answers": {
+        "A": "Improve nutrient and water absorption",
+        "B": "Produce chlorophyll",
+        "C": "Prevent all bacterial infections"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which term describes the total area of land that drains water into a particular river or stream?",
+      "answers": {
+        "A": "Floodplain",
+        "B": "Drainage basin",
+        "C": "Delta"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which board game would you encounter the pieces called a general, chariot and elephant?",
+      "answers": {
+        "A": "Shogi",
+        "B": "Go",
+        "C": "Xiangqi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does the legal doctrine of habeas corpus protect against?",
+      "answers": {
+        "A": "Unlawful detention",
+        "B": "Unfair taxation",
+        "C": "Copyright infringement"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary cause of seasons on Mars, Earth, and the other tilted planets?",
+      "answers": {
+        "A": "Changes in their distance from the Sun alone",
+        "B": "Their axial tilt",
+        "C": "Changes in the Sun's size"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the human brain plays a major role in balance and coordination?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hypothalamus",
+        "C": "Hippocampus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chess piece can move diagonally any number of unobstructed squares?",
+      "answers": {
+        "A": "Bishop",
+        "B": "Rook",
+        "C": "Knight"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is used to measure the moisture content of wood?",
+      "answers": {
+        "A": "Hygrometer",
+        "B": "Wood moisture meter",
+        "C": "Caliper"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the common name for the scapula?",
+      "answers": {
+        "A": "Breastbone",
+        "B": "Shoulder blade",
+        "C": "Collarbone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a railway turnout?",
+      "answers": {
+        "A": "A station departure",
+        "B": "An arrangement that allows a train to move from one track to another",
+        "C": "A train reversing at a terminal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal can rotate its head up to approximately 270 degrees?",
+      "answers": {
+        "A": "Eagle",
+        "B": "Parrot",
+        "C": "Owl"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In the human eye, which structure changes shape to help focus light from objects at different distances?",
+      "answers": {
+        "A": "Cornea",
+        "B": "Retina",
+        "C": "Lens"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the technique in which an artist creates an image by carving away material from a surface?",
+      "answers": {
+        "A": "Relief printing",
+        "B": "Fresco",
+        "C": "Mosaic"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which language was the Gutenberg Bible printed?",
+      "answers": {
+        "A": "Ancient Greek",
+        "B": "Latin",
+        "C": "German"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which fungus is commonly associated with blue cheese production?",
+      "answers": {
+        "A": "Saccharomyces cerevisiae",
+        "B": "Agaricus bisporus",
+        "C": "Penicillium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country invented the first known system of movable metal type printing?",
+      "answers": {
+        "A": "Germany",
+        "B": "Korea",
+        "C": "China"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Roman concrete ingredient that helped some structures repair cracks?",
+      "answers": {
+        "A": "Volcanic glass",
+        "B": "Quicklime",
+        "C": "Gypsum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the main purpose of Minoan seal stones?",
+      "answers": {
+        "A": "Authenticating documents and marking ownership of goods",
+        "B": "Measuring astronomical distances",
+        "C": "Producing fire for religious ceremonies"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indian mathematical concept represented by the symbol 0?",
+      "answers": {
+        "A": "Zero",
+        "B": "Infinity",
+        "C": "Negative one"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the Saros cycle used to predict?",
+      "answers": {
+        "A": "The appearance of comets",
+        "B": "The recurrence of similar solar and lunar eclipses",
+        "C": "The exact dates of meteor showers every year"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the first book in J.R.R. Tolkien's The Lord of the Rings trilogy?",
+      "answers": {
+        "A": "The Two Towers",
+        "B": "The Return of the King",
+        "C": "The Fellowship of the Ring"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which traditional navigational principle involves imagining that reference islands move beneath the stars as a canoe travels?",
+      "answers": {
+        "A": "Etak",
+        "B": "Astrolabe",
+        "C": "Gnomonics"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which country would you find the ancient city of Machu Picchu?",
+      "answers": {
+        "A": "Mexico",
+        "B": "Peru",
+        "C": "Chile"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary role of the xylem in vascular plants?",
+      "answers": {
+        "A": "Transport sugars",
+        "B": "Produce reproductive cells",
+        "C": "Transport water and dissolved minerals"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which astronomical planet has a rotation period longer than its orbital period around the Sun?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Mars",
+        "C": "Venus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which treaty ended the War of the Spanish Succession in 1713?",
+      "answers": {
+        "A": "Treaty of Utrecht",
+        "B": "Treaty of Paris",
+        "C": "Treaty of Westphalia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which plant hormone promotes cell elongation and is commonly involved in phototropism?",
+      "answers": {
+        "A": "Auxin",
+        "B": "Ethylene",
+        "C": "Abscisic acid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which river flows through Rome?",
+      "answers": {
+        "A": "Po",
+        "B": "Tiber",
+        "C": "Arno"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am a scale used to measure the hardness of minerals by their ability to scratch one another. What am I called?",
+      "answers": {
+        "A": "Beaufort scale",
+        "B": "Mohs scale",
+        "C": "Fujita scale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The only mammal capable of true sustained flight is the ____.",
+      "answers": {
+        "A": "Flying squirrel",
+        "B": "Colugo",
+        "C": "Bat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which herb is commonly used in a classic French dish of chicken cooked with wine and mushrooms?",
+      "answers": {
+        "A": "Thyme",
+        "B": "Mint",
+        "C": "Cilantro"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a polygon with nine sides called?",
+      "answers": {
+        "A": "Decagon",
+        "B": "Octagon",
+        "C": "Nonagon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a government policy of protecting domestic industries through tariffs and import restrictions?",
+      "answers": {
+        "A": "Protectionism",
+        "B": "Liberalisation",
+        "C": "Privatisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a facade?",
+      "answers": {
+        "A": "A hidden underground room",
+        "B": "The interior surface of a floor",
+        "C": "The exterior face of a building"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical concept describes a shape that can be divided into two identical halves by a line?",
+      "answers": {
+        "A": "Rotational symmetry",
+        "B": "Reflectional symmetry",
+        "C": "Translation symmetry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which physicist is credited with discovering the uncertainty principle?",
+      "answers": {
+        "A": "Werner Heisenberg",
+        "B": "Niels Bohr",
+        "C": "Erwin Schrödinger"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the famous Barcelona pavilion completed in 1929?",
+      "answers": {
+        "A": "Ludwig Mies van der Rohe",
+        "B": "Antoni Gaudí",
+        "C": "Le Corbusier"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient device often described as the world's first analogue computer?",
+      "answers": {
+        "A": "Baghdad Battery",
+        "B": "Antikythera mechanism",
+        "C": "Archimedes' sphere"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

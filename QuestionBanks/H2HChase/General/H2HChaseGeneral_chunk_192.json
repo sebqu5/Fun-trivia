@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which ancient civilisation developed the earliest known system of positional numerals using a base of 60?",
+      "answers": {
+        "A": "Babylonians",
+        "B": "Egyptians",
+        "C": "Romans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the world's largest continuous area of mangrove forest, the Sundarbans?",
+      "answers": {
+        "A": "Bangladesh and India",
+        "B": "Indonesia and Malaysia",
+        "C": "Thailand and Myanmar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea mammal uses echolocation to navigate and locate prey?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Manatee",
+        "C": "Sea otter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous bridge in San Francisco opened in 1937?",
+      "answers": {
+        "A": "Golden Gate Bridge",
+        "B": "Brooklyn Bridge",
+        "C": "Tower Bridge"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The boundary between Earth's crust and mantle is called the ____.",
+      "answers": {
+        "A": "Mohorovičić discontinuity",
+        "B": "Gutenberg discontinuity",
+        "C": "Lehmann discontinuity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the largest island in the world that is not considered a continent?",
+      "answers": {
+        "A": "Greenland",
+        "B": "Borneo",
+        "C": "Madagascar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary purpose of a catalytic converter in a car?",
+      "answers": {
+        "A": "Reduce harmful exhaust emissions",
+        "B": "Improve tyre traction",
+        "C": "Increase fuel tank capacity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is classical conditioning?",
+      "answers": {
+        "A": "Learning in which an association forms between stimuli",
+        "B": "Learning that occurs only through imitation",
+        "C": "Behavior that is entirely genetically predetermined"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the human ear converts sound vibrations into electrical signals?",
+      "answers": {
+        "A": "Semicircular canals",
+        "B": "Cochlea",
+        "C": "Eardrum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the economic condition characterised by simultaneously high inflation and high unemployment?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Stagflation",
+        "C": "Recessionary boom"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the boundary beyond which a star's gravity prevents even light from escaping a black hole?",
+      "answers": {
+        "A": "Singularity",
+        "B": "Accretion disc",
+        "C": "Event horizon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the birthplace of capoeira?",
+      "answers": {
+        "A": "Portugal",
+        "B": "Cuba",
+        "C": "Brazil"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the Antikythera Mechanism best described as?",
+      "answers": {
+        "A": "An ancient Greek mechanical astronomical calculator",
+        "B": "A Roman navigation compass",
+        "C": "A medieval astronomical telescope"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist formulated the laws of inheritance?",
+      "answers": {
+        "A": "Charles Darwin",
+        "B": "Louis Pasteur",
+        "C": "Gregor Mendel"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which a liquid turns into a gas below its boiling point?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Freezing",
+        "C": "Condensation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country operates the world's first commercial high-speed rail service, the Tōkaidō Shinkansen?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "France"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which enzyme joins fragments of DNA together during replication?",
+      "answers": {
+        "A": "DNA ligase",
+        "B": "DNA helicase",
+        "C": "RNA polymerase"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which seismic waves travel fastest through Earth?",
+      "answers": {
+        "A": "S-waves",
+        "B": "Surface waves",
+        "C": "P-waves"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal possesses three hearts?",
+      "answers": {
+        "A": "Octopus",
+        "B": "Sea turtle",
+        "C": "Penguin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the jack-o'-lantern mushroom is particularly known for glowing?",
+      "answers": {
+        "A": "The gills",
+        "B": "The roots of nearby trees",
+        "C": "The outer surface of its spores"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is capable of changing its skin colour to communicate and camouflage?",
+      "answers": {
+        "A": "Chameleon",
+        "B": "Koala",
+        "C": "Meerkat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which habitat is formed by reef-building corals in warm, shallow marine waters?",
+      "answers": {
+        "A": "Coral reef",
+        "B": "Temperate grassland",
+        "C": "Peat bog"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the deepest ocean trench in the world?",
+      "answers": {
+        "A": "Tonga Trench",
+        "B": "Java Trench",
+        "C": "Mariana Trench"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the tiny opening on a leaf through which gases enter and leave?",
+      "answers": {
+        "A": "Stoma",
+        "B": "Xylem",
+        "C": "Phloem"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous archaeological site in Turkey contains monumental stone structures dating to approximately 9600 BCE?",
+      "answers": {
+        "A": "Ephesus",
+        "B": "Göbekli Tepe",
+        "C": "Troy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who designed the famous Guggenheim Museum building in Bilbao, Spain?",
+      "answers": {
+        "A": "Zaha Hadid",
+        "B": "Frank Gehry",
+        "C": "Norman Foster"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mineral is a common source of copper?",
+      "answers": {
+        "A": "Chalcopyrite",
+        "B": "Gypsum",
+        "C": "Quartz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which large island country lies southeast of India?",
+      "answers": {
+        "A": "Sri Lanka",
+        "B": "Madagascar",
+        "C": "Taiwan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The ancient Roman numeral system represents 900 as ____.",
+      "answers": {
+        "A": "CM",
+        "B": "XM",
+        "C": "DM"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which microorganism is used in the production of traditional sourdough bread?",
+      "answers": {
+        "A": "Wild yeast",
+        "B": "Mould",
+        "C": "Algae"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Japanese art form involves the cultivation of miniature trees in containers?",
+      "answers": {
+        "A": "Bonsai",
+        "B": "Ikebana",
+        "C": "Origami"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic phenomenon where prices and unemployment rise simultaneously?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Stagflation",
+        "C": "Disinflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is tapestry?",
+      "answers": {
+        "A": "A type of spinning wheel",
+        "B": "A method of bleaching cotton",
+        "C": "A woven textile often featuring decorative imagery"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the fear of long words?",
+      "answers": {
+        "A": "Hippopotomonstrosesquipedaliophobia",
+        "B": "Arachibutyrophobia",
+        "C": "Pogonophobia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In heraldry, what is the name of the term for a shield-shaped emblem bearing a family's or institution's distinctive symbols?",
+      "answers": {
+        "A": "Crest",
+        "B": "Coat of arms",
+        "C": "Motto"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist first proposed the existence of the neutrino as a theoretical particle?",
+      "answers": {
+        "A": "Enrico Fermi",
+        "B": "Wolfgang Pauli",
+        "C": "Niels Bohr"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the ancient trade route connecting China with regions of Central Asia and Europe?",
+      "answers": {
+        "A": "Amber Road",
+        "B": "Silk Road",
+        "C": "Royal Road"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the SI unit of luminous intensity?",
+      "answers": {
+        "A": "Lumen",
+        "B": "Candela",
+        "C": "Lux"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a mattang stick chart?",
+      "answers": {
+        "A": "A detailed map showing every individual Pacific island",
+        "B": "A chart used exclusively to measure wind speed",
+        "C": "A teaching model illustrating general ocean swell patterns"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bone is the thinner, outer bone of the lower leg?",
+      "answers": {
+        "A": "Fibula",
+        "B": "Tibia",
+        "C": "Femur"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What material is most commonly used in conventional photovoltaic solar cells?",
+      "answers": {
+        "A": "Silicon",
+        "B": "Copper",
+        "C": "Iron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which 1988 animated film was directed by Hayao Miyazaki and features Totoro?",
+      "answers": {
+        "A": "My Neighbor Totoro",
+        "B": "Princess Mononoke",
+        "C": "Kiki's Delivery Service"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the liquid component of blood called?",
+      "answers": {
+        "A": "Plasma",
+        "B": "Lymph",
+        "C": "Serum albumin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure that transfers the weight of a dome or circular roof onto square supports?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Lintel"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation built the monumental city of Baalbek?",
+      "answers": {
+        "A": "Romans",
+        "B": "Persians",
+        "C": "Minoans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a cell is primarily responsible for packaging and distributing proteins?",
+      "answers": {
+        "A": "Golgi apparatus",
+        "B": "Ribosome",
+        "C": "Lysosome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon where a liquid turns into vapour at temperatures below its boiling point?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Evaporation",
+        "C": "Freezing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the fear of confined or enclosed spaces?",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Claustrophobia",
+        "C": "Acrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal uses a specialised tongue covered in tiny backward-facing spines to capture ants and termites?",
+      "answers": {
+        "A": "Pangolin",
+        "B": "Armadillo",
+        "C": "Wombat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical symbol represents an angle of 90 degrees?",
+      "answers": {
+        "A": "Acute angle",
+        "B": "Obtuse angle",
+        "C": "Right angle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which moon of Jupiter has a subsurface ocean beneath its icy crust?",
+      "answers": {
+        "A": "Europa",
+        "B": "Io",
+        "C": "Callisto"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a device that converts mechanical energy into electrical energy through electromagnetic induction. What am I?",
+      "answers": {
+        "A": "Transformer",
+        "B": "Capacitor",
+        "C": "Generator"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is the largest member of the standard violin family?",
+      "answers": {
+        "A": "Viola",
+        "B": "Cello",
+        "C": "Double bass"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which of these processes converts atmospheric nitrogen into compounds that plants can use?",
+      "answers": {
+        "A": "Denitrification",
+        "B": "Nitrogen fixation",
+        "C": "Transpiration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main reason that commercial aircraft fly in the stratosphere rather than the lower troposphere?",
+      "answers": {
+        "A": "The stratosphere contains more oxygen",
+        "B": "Gravity is significantly weaker there",
+        "C": "The air is generally more stable, with less weather-related turbulence"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "A substance that resists changes in its pH when small amounts of acid or alkali are added is called what?",
+      "answers": {
+        "A": "Catalyst",
+        "B": "Buffer",
+        "C": "Solvent"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is transcription?",
+      "answers": {
+        "A": "The synthesis of RNA from a DNA template",
+        "B": "The synthesis of DNA from protein",
+        "C": "The breakdown of glucose"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main purpose of a motherboard?",
+      "answers": {
+        "A": "To connect and allow communication among major computer components",
+        "B": "To display images on the screen",
+        "C": "To store files permanently"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek mechanism discovered in a shipwreck that was used to predict astronomical positions and eclipses?",
+      "answers": {
+        "A": "Antikythera mechanism",
+        "B": "Astrolabe of Hipparchus",
+        "C": "Ptolemaic calculator"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year did the first commercial passenger flight take place?",
+      "answers": {
+        "A": "1927",
+        "B": "1914",
+        "C": "1935"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the device used to measure the depth of water using sound waves?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Echosounder",
+        "C": "Theodolite"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which Shakespeare play does the character Shylock demand a pound of flesh?",
+      "answers": {
+        "A": "Othello",
+        "B": "The Merchant of Venice",
+        "C": "Much Ado About Nothing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the line separating the illuminated and dark halves of a celestial body?",
+      "answers": {
+        "A": "Ecliptic",
+        "B": "Celestial equator",
+        "C": "Terminator"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which maritime explorer was the first European to reach India by sailing around the Cape of Good Hope?",
+      "answers": {
+        "A": "Vasco da Gama",
+        "B": "Ferdinand Magellan",
+        "C": "Bartolomeu Dias"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organ produces bile to help digest dietary fats?",
+      "answers": {
+        "A": "Liver",
+        "B": "Pancreas",
+        "C": "Spleen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea lies between the Korean Peninsula and Japan?",
+      "answers": {
+        "A": "Yellow Sea",
+        "B": "East China Sea",
+        "C": "Sea of Japan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What are the intersecting networks of directional lines covering portolan charts called?",
+      "answers": {
+        "A": "Latitude circles",
+        "B": "Contour lines",
+        "C": "Rhumb lines"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which geological feature forms when magma reaches Earth's surface?",
+      "answers": {
+        "A": "Volcano",
+        "B": "Fjord",
+        "C": "Sinkhole"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice is a key ingredient in the traditional Moroccan spice blend ras el hanout?",
+      "answers": {
+        "A": "Cumin",
+        "B": "Vanilla",
+        "C": "Dill"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many vertebrae are normally present in the human cervical spine?",
+      "answers": {
+        "A": "Five",
+        "B": "Eight",
+        "C": "Seven"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chess piece can jump over other pieces?",
+      "answers": {
+        "A": "Knight",
+        "B": "Queen",
+        "C": "Bishop"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which layer of the Earth is primarily made of liquid iron and nickel?",
+      "answers": {
+        "A": "Mantle",
+        "B": "Outer core",
+        "C": "Crust"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the fluid that surrounds and protects the brain and spinal cord?",
+      "answers": {
+        "A": "Synovial fluid",
+        "B": "Lymph",
+        "C": "Cerebrospinal fluid"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main purpose of a checksum in data transmission?",
+      "answers": {
+        "A": "To detect accidental data corruption",
+        "B": "To increase internet bandwidth",
+        "C": "To encrypt the transmitted message"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element has the atomic number 47?",
+      "answers": {
+        "A": "Silver",
+        "B": "Gold",
+        "C": "Platinum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main astronomical cycle underlying a lunar calendar?",
+      "answers": {
+        "A": "Earth's rotation",
+        "B": "The Moon's phases",
+        "C": "Earth's axial tilt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a plant's root system is primarily responsible for absorbing water and minerals?",
+      "answers": {
+        "A": "Root hairs",
+        "B": "Root cap",
+        "C": "Lateral buds"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main ingredient in traditional tabbouleh?",
+      "answers": {
+        "A": "Parsley",
+        "B": "Couscous",
+        "C": "Lentils"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the international organisation established in 1945 to promote global peace and cooperation?",
+      "answers": {
+        "A": "NATO",
+        "B": "United Nations",
+        "C": "World Trade Organization"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which two rivers converge at Khartoum to form the main Nile River?",
+      "answers": {
+        "A": "Congo and Niger",
+        "B": "White Nile and Blue Nile",
+        "C": "Zambezi and Limpopo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am the world's largest desert by total area, but I am covered in ice rather than sand. What am I?",
+      "answers": {
+        "A": "Antarctic Desert",
+        "B": "Sahara Desert",
+        "C": "Gobi Desert"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with originating the sport of sumo wrestling?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "South Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a sound wave changes frequency because of the relative movement between its source and observer?",
+      "answers": {
+        "A": "Resonance",
+        "B": "Doppler effect",
+        "C": "Diffraction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What can happen when excessive algal growth occurs during eutrophication?",
+      "answers": {
+        "A": "Water becomes permanently salt-free",
+        "B": "All aquatic plants immediately increase in diversity",
+        "C": "Decomposition can reduce dissolved oxygen in the water"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many players from each team are on the court in a standard basketball game?",
+      "answers": {
+        "A": "Six",
+        "B": "Five",
+        "C": "Seven"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is one major threat associated with potential deep-sea mining around hydrothermal vent fields?",
+      "answers": {
+        "A": "Destruction of mineral-rich habitats and disturbance of specialised ecosystems",
+        "B": "Increased sunlight reaching the seafloor",
+        "C": "Elimination of ocean tides"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architect designed the famous Fallingwater house in Pennsylvania, built partly over a waterfall?",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Antoni Gaudí",
+        "C": "Walter Gropius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which sound is produced by vibrating vocal folds?",
+      "answers": {
+        "A": "Phonation",
+        "B": "Articulation",
+        "C": "Resonance"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architect-engineer designed the original Eiffel Tower, alongside Maurice Koechlin and Émile Nouguier?",
+      "answers": {
+        "A": "Gustave Eiffel",
+        "B": "Antoni Gaudí",
+        "C": "Auguste Perret"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure that supports a dome using a triangular curved section between arches?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Cornice",
+        "C": "Pilaster"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the cell contains most of its genetic material in humans?",
+      "answers": {
+        "A": "Cytoplasm",
+        "B": "Nucleus",
+        "C": "Cell membrane"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure uses a central opening called an oculus?",
+      "answers": {
+        "A": "The Pantheon in Rome",
+        "B": "The Parthenon in Athens",
+        "C": "The Colosseum in Rome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the legal document that formally establishes the fundamental laws of a state?",
+      "answers": {
+        "A": "Constitution",
+        "B": "Treaty",
+        "C": "Ordinance"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The first successful human heart transplant was performed by Christiaan Barnard in ____.",
+      "answers": {
+        "A": "1957",
+        "B": "1975",
+        "C": "1967"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which direction is English normally written?",
+      "answers": {
+        "A": "Right to left",
+        "B": "Top to bottom",
+        "C": "Left to right"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Spanish rice dish originating in Valencia?",
+      "answers": {
+        "A": "Paella",
+        "B": "Gazpacho",
+        "C": "Tortilla española"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is used as the active material in many rechargeable lithium-ion batteries?",
+      "answers": {
+        "A": "Lithium",
+        "B": "Sodium",
+        "C": "Calcium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African country has the ancient rock-hewn monolithic church of Saint George in Lalibela?",
+      "answers": {
+        "A": "Kenya",
+        "B": "Tanzania",
+        "C": "Ethiopia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the birthplace of the ancient sport of sumo wrestling?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "Mongolia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many bones are there in the adult human skull, including the auditory ossicles?",
+      "answers": {
+        "A": "29",
+        "B": "22",
+        "C": "31"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

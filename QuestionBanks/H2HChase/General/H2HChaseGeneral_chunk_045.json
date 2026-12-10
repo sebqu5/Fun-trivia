@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which element has the highest atomic number among naturally occurring elements?",
+      "answers": {
+        "A": "Uranium",
+        "B": "Plutonium",
+        "C": "Thorium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A ship's direction is measured clockwise from which geographical reference point?",
+      "answers": {
+        "A": "True north",
+        "B": "Magnetic south",
+        "C": "The equator"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the imaginary line around a rotating object where rotational speed is zero?",
+      "answers": {
+        "A": "Equator",
+        "B": "Axis of rotation",
+        "C": "Tangent"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: A polygon with twelve sides is called a ______.",
+      "answers": {
+        "A": "Dodecagon",
+        "B": "Decagon",
+        "C": "Dodecahedron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does photogrammetry use to create measurements or 3D models?",
+      "answers": {
+        "A": "Tree rings",
+        "B": "Overlapping photographs",
+        "C": "Pollen samples"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main purpose of a central bank's open market operations?",
+      "answers": {
+        "A": "Set income tax rates",
+        "B": "Influence money supply and interest rates",
+        "C": "Determine international trade tariffs"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which 1970s spacecraft carried the Golden Record containing sounds and images intended for extraterrestrial intelligence?",
+      "answers": {
+        "A": "Voyager 1 and Voyager 2",
+        "B": "Pioneer 10 and Pioneer 11",
+        "C": "Viking 1 and Viking 2"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What part of a disc brake rotates with the wheel?",
+      "answers": {
+        "A": "Brake caliper",
+        "B": "Brake disc",
+        "C": "Brake fluid reservoir"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which fuel powered many early steam locomotives?",
+      "answers": {
+        "A": "Petroleum",
+        "B": "Coal",
+        "C": "Natural gas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who developed the first widely recognised periodic table of chemical elements?",
+      "answers": {
+        "A": "Dmitri Mendeleev",
+        "B": "Antoine Lavoisier",
+        "C": "John Dalton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the term 'perigee' describe?",
+      "answers": {
+        "A": "The point in an orbit closest to Earth",
+        "B": "The point in an orbit farthest from Earth",
+        "C": "The point where two planetary orbits cross"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which insect is known for walking on water using surface tension?",
+      "answers": {
+        "A": "Water strider",
+        "B": "Dung beetle",
+        "C": "Weevil"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which material is commonly used to make the cores of modern high-performance golf balls?",
+      "answers": {
+        "A": "Synthetic rubber",
+        "B": "Cork",
+        "C": "Aluminium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which god is known for possessing a magical hammer that always returns to his hand?",
+      "answers": {
+        "A": "Odin",
+        "B": "Thor",
+        "C": "Tyr"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Indian flatbread cooked in a tandoor?",
+      "answers": {
+        "A": "Dosa",
+        "B": "Chapati",
+        "C": "Naan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the extensive qanat underground water-management system?",
+      "answers": {
+        "A": "Persians",
+        "B": "Romans",
+        "C": "Etruscans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist is credited with discovering the circulation of blood through the human body?",
+      "answers": {
+        "A": "William Harvey",
+        "B": "Andreas Vesalius",
+        "C": "Hippocrates"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which colour pigment was historically made from the semiprecious stone lapis lazuli?",
+      "answers": {
+        "A": "Vermilion",
+        "B": "Ultramarine",
+        "C": "Malachite green"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the chemical bond formed when atoms share pairs of electrons?",
+      "answers": {
+        "A": "Ionic bond",
+        "B": "Covalent bond",
+        "C": "Metallic bond"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does a map legend explain?",
+      "answers": {
+        "A": "The map's publication date",
+        "B": "The meaning of symbols and colors used on the map",
+        "C": "The exact curvature of Earth"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which noble gas is commonly used in illuminated advertising signs because it produces a distinctive reddish-orange glow?",
+      "answers": {
+        "A": "Neon",
+        "B": "Helium",
+        "C": "Krypton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical structure consists of elements and an operation satisfying closure, associativity, an identity element and inverses?",
+      "answers": {
+        "A": "Group",
+        "B": "Matrix",
+        "C": "Vector"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure uses a series of arches to carry an elevated water channel over long distances?",
+      "answers": {
+        "A": "Aqueduct",
+        "B": "Minaret",
+        "C": "Obelisk"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organ is primarily responsible for detoxification and processing many substances in the blood?",
+      "answers": {
+        "A": "Spleen",
+        "B": "Liver",
+        "C": "Thyroid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the mathematical paradox involving a race between Achilles and a tortoise?",
+      "answers": {
+        "A": "Russell's paradox",
+        "B": "Zeno's paradox",
+        "C": "Simpson's paradox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The mathematical sequence in which each number is the sum of the two preceding numbers is called the ____ sequence.",
+      "answers": {
+        "A": "Fibonacci",
+        "B": "Pascal",
+        "C": "Harmonic"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the enclosed negative space inside letters such as 'o' and 'e' called?",
+      "answers": {
+        "A": "Stem",
+        "B": "Counter",
+        "C": "Bowl"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which plants release water vapour through microscopic leaf openings?",
+      "answers": {
+        "A": "Photosynthesis",
+        "B": "Transpiration",
+        "C": "Respiration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which conflict arose from disputes between Rome and its Italian allies?",
+      "answers": {
+        "A": "Servile War",
+        "B": "Social War",
+        "C": "Punic War"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural style is characterised by extensive geometric ornamentation and pointed horseshoe arches in historic Islamic buildings?",
+      "answers": {
+        "A": "Brutalism",
+        "B": "Moorish architecture",
+        "C": "Neoclassicism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which musical interval spans exactly six semitones in standard Western equal temperament?",
+      "answers": {
+        "A": "Tritone",
+        "B": "Perfect fifth",
+        "C": "Major third"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous explorer led the first expedition to circumnavigate the Earth?",
+      "answers": {
+        "A": "Ferdinand Magellan",
+        "B": "James Cook",
+        "C": "Francis Drake"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who invented the modern electric washing machine?",
+      "answers": {
+        "A": "Alva J. Fisher",
+        "B": "Josephine Cochrane",
+        "C": "Willis Carrier"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The traditional Japanese art of repairing broken pottery with lacquer mixed with powdered gold is called ______.",
+      "answers": {
+        "A": "Origami",
+        "B": "Ikebana",
+        "C": "Kintsugi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country introduced the first modern public railway using steam locomotives in 1825?",
+      "answers": {
+        "A": "United States",
+        "B": "United Kingdom",
+        "C": "Germany"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which island is home to the Komodo dragon in the wild?",
+      "answers": {
+        "A": "Madagascar",
+        "B": "Komodo",
+        "C": "Borneo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the sea passage separating the North Island and South Island of New Zealand?",
+      "answers": {
+        "A": "Cook Strait",
+        "B": "Bass Strait",
+        "C": "Torres Strait"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who sculpted the marble statue David, housed in Florence's Galleria dell'Accademia?",
+      "answers": {
+        "A": "Donatello",
+        "B": "Bernini",
+        "C": "Michelangelo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is known to use echolocation clicks to navigate underwater despite having no external ears?",
+      "answers": {
+        "A": "Sperm whale",
+        "B": "Sea otter",
+        "C": "Walrus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main function of the human diaphragm?",
+      "answers": {
+        "A": "Pumping blood",
+        "B": "Assisting breathing",
+        "C": "Filtering waste"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation is associated with the ancient city of Knossos on Crete?",
+      "answers": {
+        "A": "Mycenaean",
+        "B": "Phoenician",
+        "C": "Minoan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which material is traditionally used to make the strings of a grand piano?",
+      "answers": {
+        "A": "Steel",
+        "B": "Copper",
+        "C": "Aluminium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation is associated with the development of the earliest known urban drainage systems at Mohenjo-daro?",
+      "answers": {
+        "A": "Indus Valley Civilisation",
+        "B": "Minoan Civilisation",
+        "C": "Olmec Civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous cathedral dominates the skyline of Florence?",
+      "answers": {
+        "A": "Florence Cathedral",
+        "B": "Canterbury Cathedral",
+        "C": "Chartres Cathedral"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which law states that the entropy of an isolated system tends to increase?",
+      "answers": {
+        "A": "Zeroth law",
+        "B": "First law",
+        "C": "Second law"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Scandinavian wooden instrument resembling a keyed fiddle?",
+      "answers": {
+        "A": "Nyckelharpa",
+        "B": "Balalaika",
+        "C": "Dulcimer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In chess, what is the only move in which two pieces move simultaneously?",
+      "answers": {
+        "A": "Castling",
+        "B": "En passant",
+        "C": "Promotion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is used as the liquid conductor in traditional mercury thermometers?",
+      "answers": {
+        "A": "Gallium",
+        "B": "Mercury",
+        "C": "Bismuth"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the spacecraft that carried the first humans to land on the Moon?",
+      "answers": {
+        "A": "Apollo 10",
+        "B": "Apollo 11",
+        "C": "Apollo 13"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a stellar remnant?",
+      "answers": {
+        "A": "A planet forming around a star",
+        "B": "The compact object left after a star's evolutionary endpoint",
+        "C": "A cloud containing only hydrogen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is famous for the traditional dance called the tango?",
+      "answers": {
+        "A": "Argentina",
+        "B": "Spain",
+        "C": "Mexico"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the expression: In typography, the small decorative strokes at the ends of certain letterforms are called ____.",
+      "answers": {
+        "A": "Kerning",
+        "B": "Leading",
+        "C": "Serifs"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the world's deepest freshwater lake, located in Siberia?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Superior",
+        "C": "Lake Baikal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous treaty formally ended the state of war between Germany and the Allied Powers after the First World War?",
+      "answers": {
+        "A": "Treaty of Utrecht",
+        "B": "Treaty of Versailles",
+        "C": "Treaty of Tordesillas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is derived from the seed of the nutmeg tree?",
+      "answers": {
+        "A": "Clove",
+        "B": "Mace",
+        "C": "Saffron"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bread is traditionally associated with Jewish New Year celebrations and is often round?",
+      "answers": {
+        "A": "Round challah",
+        "B": "Naan",
+        "C": "Soda bread"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure was originally constructed as a mausoleum for the Mughal emperor Humayun?",
+      "answers": {
+        "A": "Humayun's Tomb",
+        "B": "Agra Fort",
+        "C": "Fatehpur Sikri"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African lake is the world's second-deepest freshwater lake, after Lake Baikal?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Malawi",
+        "C": "Lake Victoria"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral is the main component of table salt?",
+      "answers": {
+        "A": "Halite",
+        "B": "Gypsum",
+        "C": "Calcite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What molecule is the primary energy currency of cells?",
+      "answers": {
+        "A": "DNA",
+        "B": "ATP",
+        "C": "Cellulose"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous ancient amphitheatre in Verona?",
+      "answers": {
+        "A": "Pantheon",
+        "B": "Circus Maximus",
+        "C": "Verona Arena"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the astronomical instrument used to measure the angular distance between celestial objects?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Spectrometer",
+        "C": "Barometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of joint allows rotation around a single axis?",
+      "answers": {
+        "A": "Pivot joint",
+        "B": "Hinge joint",
+        "C": "Saddle joint"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Egyptian structure is traditionally associated with Imhotep?",
+      "answers": {
+        "A": "The Step Pyramid of Djoser",
+        "B": "The Great Pyramid of Giza",
+        "C": "The Temple of Karnak"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Macedonian ruler created a vast empire extending into parts of Asia?",
+      "answers": {
+        "A": "Philip II",
+        "B": "Alexander the Great",
+        "C": "Pericles"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which layer of the Sun is visible as its main surface?",
+      "answers": {
+        "A": "Corona",
+        "B": "Chromosphere",
+        "C": "Photosphere"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the capital of Estonia?",
+      "answers": {
+        "A": "Riga",
+        "B": "Tallinn",
+        "C": "Vilnius"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which functional group is represented by -O- connecting two carbon groups?",
+      "answers": {
+        "A": "Ether",
+        "B": "Ketone",
+        "C": "Aldehyde"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mountain is the tallest in the world above sea level?",
+      "answers": {
+        "A": "K2",
+        "B": "Mount Everest",
+        "C": "Kilimanjaro"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of a spectroscope?",
+      "answers": {
+        "A": "To analyse the wavelengths of light",
+        "B": "To measure electrical resistance",
+        "C": "To detect seismic waves"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which insect communicates the location of food sources through a characteristic waggle dance?",
+      "answers": {
+        "A": "Honeybee",
+        "B": "Ant",
+        "C": "Dragonfly"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with developing the modern form of the game of basketball?",
+      "answers": {
+        "A": "United States",
+        "B": "Canada",
+        "C": "United Kingdom"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer is credited with reaching the North Pole in 1909, although his claim has been historically disputed?",
+      "answers": {
+        "A": "Roald Amundsen",
+        "B": "Robert Peary",
+        "C": "Fridtjof Nansen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is molten rock called when it is beneath Earth's surface?",
+      "answers": {
+        "A": "Lava",
+        "B": "Magma",
+        "C": "Basalt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a mutation?",
+      "answers": {
+        "A": "A normal cellular organelle",
+        "B": "A change in a DNA sequence",
+        "C": "A type of protein"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the gradual loss of soil fertility through the removal of nutrients and organic matter?",
+      "answers": {
+        "A": "Soil degradation",
+        "B": "Aquifer recharge",
+        "C": "Sedimentation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is also known as niacin?",
+      "answers": {
+        "A": "Vitamin B2",
+        "B": "Vitamin B6",
+        "C": "Vitamin B3"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the birthplace of the waltz dance?",
+      "answers": {
+        "A": "France",
+        "B": "Austria",
+        "C": "Spain"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation constructed the observatory known as Chankillo, famous for its thirteen towers?",
+      "answers": {
+        "A": "The Maya",
+        "B": "The Casma civilisation of ancient Peru",
+        "C": "The ancient Egyptians"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is commonly used in pumpkin pie spice blends?",
+      "answers": {
+        "A": "Cinnamon",
+        "B": "Coriander",
+        "C": "Sumac"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who learned traditional wayfinding from Mau Piailug and became a leading figure in its Hawaiian revival?",
+      "answers": {
+        "A": "Thor Heyerdahl",
+        "B": "Nainoa Thompson",
+        "C": "Ernest Shackleton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal is capable of changing its sex during its lifetime?",
+      "answers": {
+        "A": "Great white shark",
+        "B": "Clownfish",
+        "C": "Blue whale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The boundary between the illuminated and dark halves of a planet or moon is called the ____.",
+      "answers": {
+        "A": "Terminator",
+        "B": "Ecliptic",
+        "C": "Zenith"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which invention made it possible to construct smaller portable mechanical clocks during the Renaissance?",
+      "answers": {
+        "A": "The electric motor",
+        "B": "The mainspring",
+        "C": "The quartz oscillator"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician developed the first practical logarithm tables in the early seventeenth century?",
+      "answers": {
+        "A": "John Napier",
+        "B": "Blaise Pascal",
+        "C": "Pierre de Fermat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ingredient gives traditional Indian biryani its distinctive yellow colour?",
+      "answers": {
+        "A": "Paprika",
+        "B": "Turmeric",
+        "C": "Cinnamon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the archaeological site of Angkor Wat?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Myanmar",
+        "C": "Vietnam"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the largest species of turtle?",
+      "answers": {
+        "A": "Green sea turtle",
+        "B": "Loggerhead turtle",
+        "C": "Leatherback sea turtle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why does a metal spoon feel colder than a wooden spoon when both are at the same room temperature?",
+      "answers": {
+        "A": "Metal has a lower temperature",
+        "B": "Metal conducts heat away from your hand more quickly",
+        "C": "Wood produces heat when touched"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where an animal resembles another organism to avoid predators?",
+      "answers": {
+        "A": "Mimicry",
+        "B": "Migration",
+        "C": "Camouflage"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Japanese art of miniature tree cultivation?",
+      "answers": {
+        "A": "Bonsai",
+        "B": "Origami",
+        "C": "Ikebana"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a deceptive signal?",
+      "answers": {
+        "A": "A signal that always provides completely accurate information",
+        "B": "A signal that may cause another animal to respond in a way that benefits the signaler",
+        "C": "A signal produced only by plants"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the extended cold period between approximately 115,000 and 11,700 years ago?",
+      "answers": {
+        "A": "The Last Glacial Period",
+        "B": "The Holocene",
+        "C": "The Eocene"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which is the oldest surviving book printed using movable metal type?",
+      "answers": {
+        "A": "The Diamond Sutra",
+        "B": "Jikji",
+        "C": "The Gutenberg Bible"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What term describes fish that migrate from freshwater to the sea to reproduce?",
+      "answers": {
+        "A": "Catadromous",
+        "B": "Anadromous",
+        "C": "Amphidromous"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a plant is primarily responsible for transporting sugars produced during photosynthesis?",
+      "answers": {
+        "A": "Xylem",
+        "B": "Stomata",
+        "C": "Phloem"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is famous for using tools to crack open shellfish?",
+      "answers": {
+        "A": "Red panda",
+        "B": "Sea otter",
+        "C": "Manatee"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main function of a sensory neuron?",
+      "answers": {
+        "A": "Carry information toward the central nervous system",
+        "B": "Produce hormones",
+        "C": "Contract skeletal muscles directly"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the chemical reaction in which an acid and a base react to form salt and water?",
+      "answers": {
+        "A": "Oxidation",
+        "B": "Polymerisation",
+        "C": "Neutralisation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chemical element was named after the Swedish village of Ytterby?",
+      "answers": {
+        "A": "Neon",
+        "B": "Cobalt",
+        "C": "Yttrium"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

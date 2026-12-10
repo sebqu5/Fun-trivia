@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which animal has the ability to survive being frozen for extended periods by producing glucose that protects its cells?",
+      "answers": {
+        "A": "Arctic fox",
+        "B": "Emperor penguin",
+        "C": "Wood frog"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which European capital is divided into two historic districts called Buda and Pest by the River Danube?",
+      "answers": {
+        "A": "Prague",
+        "B": "Budapest",
+        "C": "Vienna"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous library was established in ancient Egypt during the Ptolemaic period?",
+      "answers": {
+        "A": "Library of Alexandria",
+        "B": "Library of Pergamum",
+        "C": "House of Wisdom"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the first artificial satellite launched by the United States?",
+      "answers": {
+        "A": "Sputnik 1",
+        "B": "Explorer 1",
+        "C": "Vanguard 1"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature allows a Gothic cathedral to distribute the outward thrust of its vaulted roof away from its walls?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Corinthian column",
+        "C": "Doric entablature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the painting Nighthawks?",
+      "answers": {
+        "A": "Andrew Wyeth",
+        "B": "Georgia O'Keeffe",
+        "C": "Edward Hopper"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of tissue is specialized for contraction and movement?",
+      "answers": {
+        "A": "Connective tissue",
+        "B": "Muscle tissue",
+        "C": "Epithelial tissue"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a massive star collapses and creates a rapidly rotating neutron star?",
+      "answers": {
+        "A": "Core-collapse supernova",
+        "B": "Solar eclipse",
+        "C": "Planetary transit"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why was drainage particularly important at Machu Picchu?",
+      "answers": {
+        "A": "The site experienced frequent volcanic ash storms",
+        "B": "The settlement was located below sea level",
+        "C": "The site received substantial rainfall and occupied steep, landslide-prone terrain"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is used to measure the hardness of minerals?",
+      "answers": {
+        "A": "Barometer",
+        "B": "Calorimeter",
+        "C": "Sclerometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the device used to measure the salinity of a liquid?",
+      "answers": {
+        "A": "Salinometer",
+        "B": "Calorimeter",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which layer of the Earth is located directly beneath the crust?",
+      "answers": {
+        "A": "Mantle",
+        "B": "Outer core",
+        "C": "Inner core"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which invention allowed people to record and reproduce sound using a rotating cylinder in its early form?",
+      "answers": {
+        "A": "Telegraph",
+        "B": "Phonograph",
+        "C": "Television"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country operates the world's only fleet of nuclear-powered icebreakers?",
+      "answers": {
+        "A": "Canada",
+        "B": "Norway",
+        "C": "Russia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who created the fictional character Peter Rabbit?",
+      "answers": {
+        "A": "A.A. Milne",
+        "B": "Lewis Carroll",
+        "C": "Beatrix Potter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country developed the traditional paper-folding art known as origami into its best-known modern form?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "South Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek device is often described as an early mechanical analogue computer?",
+      "answers": {
+        "A": "Antikythera mechanism",
+        "B": "Archimedes' screw",
+        "C": "Odometer of Vitruvius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What mineral pigment traditionally produces the characteristic blue decoration on many Chinese blue-and-white porcelains?",
+      "answers": {
+        "A": "Hematite",
+        "B": "Malachite",
+        "C": "Cobalt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is used to observe very small objects?",
+      "answers": {
+        "A": "Microscope",
+        "B": "Telescope",
+        "C": "Periscope"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Roman road connected Rome with the southern Italian port of Brindisi?",
+      "answers": {
+        "A": "Via Appia",
+        "B": "Via Aurelia",
+        "C": "Via Flaminia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral nutrient is a central component of chlorophyll?",
+      "answers": {
+        "A": "Calcium",
+        "B": "Magnesium",
+        "C": "Sodium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosophical school taught that happiness comes from living in accordance with nature and reason?",
+      "answers": {
+        "A": "Stoicism",
+        "B": "Epicureanism",
+        "C": "Cynicism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure used to collect rainwater from a roof?",
+      "answers": {
+        "A": "Gutter",
+        "B": "Lintel",
+        "C": "Cornice"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the Carthaginian general who famously crossed the Alps with elephants during the Second Punic War.",
+      "answers": {
+        "A": "Scipio Africanus",
+        "B": "Hannibal Barca",
+        "C": "Hamilcar Barca"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which rock is commonly associated with evaporite deposits?",
+      "answers": {
+        "A": "Granite",
+        "B": "Gneiss",
+        "C": "Rock salt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which goddess was associated with the harvest and agriculture?",
+      "answers": {
+        "A": "Hestia",
+        "B": "Demeter",
+        "C": "Athena"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for animals that are active during the night?",
+      "answers": {
+        "A": "Diurnal",
+        "B": "Nocturnal",
+        "C": "Crepuscular"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which blood components help form clots to reduce bleeding?",
+      "answers": {
+        "A": "Platelets",
+        "B": "Red blood cells",
+        "C": "Plasma proteins only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient city of Bukhara, an important Silk Road trading centre?",
+      "answers": {
+        "A": "Uzbekistan",
+        "B": "Afghanistan",
+        "C": "Tajikistan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the deepest known oceanic trench?",
+      "answers": {
+        "A": "Tonga Trench",
+        "B": "Java Trench",
+        "C": "Mariana Trench"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which board game was originally marketed in the United States as The Landlord's Game before becoming associated with a different commercial name?",
+      "answers": {
+        "A": "Cluedo",
+        "B": "Monopoly",
+        "C": "Scrabble"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal uses its tongue to detect chemical particles in the air?",
+      "answers": {
+        "A": "Giraffe",
+        "B": "Snake",
+        "C": "Penguin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which alphabet is used for modern Russian?",
+      "answers": {
+        "A": "Latin",
+        "B": "Cyrillic",
+        "C": "Greek"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the mathematical name for a number that cannot be expressed as a ratio of two integers?",
+      "answers": {
+        "A": "Rational number",
+        "B": "Irrational number",
+        "C": "Composite number"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the culinary term 'al dente' mean?",
+      "answers": {
+        "A": "Cooked until very soft",
+        "B": "Firm to the bite",
+        "C": "Cooked without salt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of a railway timetable?",
+      "answers": {
+        "A": "To plan and communicate train movements and scheduled times",
+        "B": "To determine rail steel composition",
+        "C": "To calculate wheel flange thickness"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am an ancient writing system consisting of wedge-shaped marks pressed into clay tablets. What am I?",
+      "answers": {
+        "A": "Cuneiform",
+        "B": "Hieroglyphics",
+        "C": "Linear B"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Roman god was associated with the sea?",
+      "answers": {
+        "A": "Janus",
+        "B": "Pluto",
+        "C": "Neptune"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient Chinese philosophical text traditionally associated with Laozi?",
+      "answers": {
+        "A": "The Analects",
+        "B": "Tao Te Ching",
+        "C": "The Art of War"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which number is the smallest composite integer?",
+      "answers": {
+        "A": "1",
+        "B": "4",
+        "C": "3"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is famous for undertaking one of the longest annual migrations, travelling between the Arctic and Antarctic?",
+      "answers": {
+        "A": "Arctic tern",
+        "B": "Albatross",
+        "C": "Snow goose"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process through which a cell divides its cytoplasm following nuclear division?",
+      "answers": {
+        "A": "Meiosis",
+        "B": "Cytokinesis",
+        "C": "Mitosis"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which is an example of an automatic stabilizer?",
+      "answers": {
+        "A": "A central bank interest-rate decision",
+        "B": "Unemployment benefits that rise as more people qualify",
+        "C": "A manually announced infrastructure program"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek device often described as the world's first analogue computer?",
+      "answers": {
+        "A": "Antikythera mechanism",
+        "B": "Archimedes' screw",
+        "C": "Odometer of Vitruvius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the Dutch painter who created The Night Watch in 1642.",
+      "answers": {
+        "A": "Johannes Vermeer",
+        "B": "Vincent van Gogh",
+        "C": "Rembrandt van Rijn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which programming language was designed specifically for statistical computing and graphics?",
+      "answers": {
+        "A": "R",
+        "B": "Swift",
+        "C": "Kotlin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the position of an organism within a food chain called?",
+      "answers": {
+        "A": "Biomass",
+        "B": "Habitat",
+        "C": "Trophic level"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature transfers the weight of a dome or roof down onto supporting columns?",
+      "answers": {
+        "A": "Squinch",
+        "B": "Cornice",
+        "C": "Frieze"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which three animals are often associated with important symbolic roles in Inca cosmology?",
+      "answers": {
+        "A": "Condor, puma, and serpent",
+        "B": "Eagle, wolf, and bear",
+        "C": "Jaguar, crocodile, and turtle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a computer's processor temporarily stores frequently accessed data to speed up operations?",
+      "answers": {
+        "A": "Hard drive",
+        "B": "Cache",
+        "C": "Power supply"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of a number that is divisible only by itself and one?",
+      "answers": {
+        "A": "Prime number",
+        "B": "Composite number",
+        "C": "Perfect number"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style is associated with the use of flying buttresses and pointed arches?",
+      "answers": {
+        "A": "Gothic",
+        "B": "Neoclassical",
+        "C": "Romanesque"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation used a sophisticated calendar system known as the Long Count?",
+      "answers": {
+        "A": "Aztec",
+        "B": "Maya",
+        "C": "Inca"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist formulated the principle of buoyancy after observing water displacement in a bath?",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Euclid",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the line that separates the illuminated and dark halves of a celestial body?",
+      "answers": {
+        "A": "Ecliptic",
+        "B": "Terminator",
+        "C": "Celestial equator"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known to use tools by placing stones on top of eggs to help crack them?",
+      "answers": {
+        "A": "Sea otter",
+        "B": "Egyptian vulture",
+        "C": "Raccoon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has a specialised transparent eyelid that protects its eyes while swimming?",
+      "answers": {
+        "A": "Penguin",
+        "B": "Otter",
+        "C": "Shark"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which language was used in the original surviving texts of the Epic of Beowulf?",
+      "answers": {
+        "A": "Old English",
+        "B": "Old Norse",
+        "C": "Middle English"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which optical phenomenon causes a rainbow to display different colours?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Polarisation",
+        "C": "Dispersion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is known for its ability to hover while flying backwards?",
+      "answers": {
+        "A": "Hummingbird",
+        "B": "Kingfisher",
+        "C": "Swift"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon of Jupiter is famous for its icy surface and possible subsurface ocean?",
+      "answers": {
+        "A": "Europa",
+        "B": "Io",
+        "C": "Ganymede"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which civilisation developed the first known alphabetic writing system, influencing later Greek and Latin alphabets?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Phoenicians",
+        "C": "Assyrians"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is famous for burying acorns and helping regenerate oak forests?",
+      "answers": {
+        "A": "Peregrine falcon",
+        "B": "Eurasian jay",
+        "C": "Barn owl"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the first spacecraft to photograph the far side of the Moon?",
+      "answers": {
+        "A": "Luna 3",
+        "B": "Luna 2",
+        "C": "Ranger 7"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country was formerly called the Gold Coast before gaining independence in 1957?",
+      "answers": {
+        "A": "Ghana",
+        "B": "Nigeria",
+        "C": "Sierra Leone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the Great Dark Spot, a giant atmospheric storm observed by Voyager 2?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Mars",
+        "C": "Uranus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the device that measures the speed of wind?",
+      "answers": {
+        "A": "Hydrometer",
+        "B": "Anemometer",
+        "C": "Altimeter"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are leaves generally darker green on their upper surfaces than their undersides?",
+      "answers": {
+        "A": "They usually contain more chlorophyll in the upper layers",
+        "B": "They absorb more sunlight through the lower surface",
+        "C": "Their upper surfaces contain less water"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the Latin term for a Roman household headed by a male family authority?",
+      "answers": {
+        "A": "Paterfamilias",
+        "B": "Pontifex",
+        "C": "Censor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What causes most lunar craters?",
+      "answers": {
+        "A": "Volcanic eruptions",
+        "B": "Tidal forces",
+        "C": "Impacts from meteoroids and other bodies"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is known to have the longest migration of any mammal?",
+      "answers": {
+        "A": "Humpback whale",
+        "B": "African elephant",
+        "C": "Caribou"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the sophisticated city of Çatalhöyük?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Neolithic communities of Anatolia",
+        "C": "Minoans"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African empire was ruled by Mansa Musa, famous for his extraordinarily wealthy pilgrimage to Mecca in 1324?",
+      "answers": {
+        "A": "Songhai Empire",
+        "B": "Mali Empire",
+        "C": "Ghana Empire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the value of the mathematical constant pi to two decimal places?",
+      "answers": {
+        "A": "3.12",
+        "B": "3.41",
+        "C": "3.14"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the enormous Korean Buddhist woodblock collection preserved at Haeinsa Temple?",
+      "answers": {
+        "A": "Tripitaka Koreana",
+        "B": "Analects of Confucius",
+        "C": "Samguk Sagi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year was the first successful human kidney transplant performed?",
+      "answers": {
+        "A": "1948",
+        "B": "1954",
+        "C": "1961"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical sequence is generated by repeatedly adding the two preceding numbers, starting with 0 and 1?",
+      "answers": {
+        "A": "Fibonacci sequence",
+        "B": "Lucas sequence",
+        "C": "Harmonic sequence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the acronym USB stand for?",
+      "answers": {
+        "A": "Universal System Board",
+        "B": "Unified Serial Bridge",
+        "C": "Universal Serial Bus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What kind of habitat contains most echinoderm species?",
+      "answers": {
+        "A": "Freshwater lakes",
+        "B": "Marine environments",
+        "C": "Terrestrial forests"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist pioneered the use of pointillism alongside Georges Seurat?",
+      "answers": {
+        "A": "Paul Signac",
+        "B": "Édouard Manet",
+        "C": "Henri Matisse"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the term: The study of fossils is called ______.",
+      "answers": {
+        "A": "Palaeontology",
+        "B": "Archaeology",
+        "C": "Anthropology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style is associated with the use of large stained-glass windows and pointed arches?",
+      "answers": {
+        "A": "Neoclassical",
+        "B": "Gothic",
+        "C": "Art Deco"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process through which a caterpillar obtains energy by consuming leaves?",
+      "answers": {
+        "A": "Photosynthesis",
+        "B": "Chemosynthesis",
+        "C": "Heterotrophic nutrition"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is famous for the ancient city of Machu Picchu?",
+      "answers": {
+        "A": "Chile",
+        "B": "Peru",
+        "C": "Bolivia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical structure consists of a set of vertices connected by edges?",
+      "answers": {
+        "A": "Graph",
+        "B": "Matrix",
+        "C": "Vector space"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a seamount?",
+      "answers": {
+        "A": "A submerged mountain that does not reach the ocean surface",
+        "B": "A deep underwater canyon",
+        "C": "A floating island"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which English monarch established the Church of England's separation from papal authority during the Reformation?",
+      "answers": {
+        "A": "Henry VIII",
+        "B": "Edward VI",
+        "C": "James I"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Axum, an important centre of the Aksumite Empire?",
+      "answers": {
+        "A": "Ethiopia",
+        "B": "Sudan",
+        "C": "Somalia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style is associated with Antoni Gaudí's Casa Batlló?",
+      "answers": {
+        "A": "Neoclassical",
+        "B": "Brutalist",
+        "C": "Modernisme"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mineral is commonly used as a gemstone and can be yellow, blue, or pink?",
+      "answers": {
+        "A": "Topaz",
+        "B": "Halite",
+        "C": "Magnetite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional West African storytelling tradition performed by hereditary oral historians and musicians?",
+      "answers": {
+        "A": "Griot tradition",
+        "B": "Kabuki tradition",
+        "C": "Bardic tradition"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a bird known for storing food in tree bark and remembering thousands of hiding places. What am I?",
+      "answers": {
+        "A": "Clark's nutcracker",
+        "B": "Peregrine falcon",
+        "C": "Common swift"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language is known for the package manager Cargo?",
+      "answers": {
+        "A": "Rust",
+        "B": "Go",
+        "C": "Dart"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the historic city of Mostar?",
+      "answers": {
+        "A": "Serbia",
+        "B": "Croatia",
+        "C": "Bosnia and Herzegovina"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which law states that current through a resistor is proportional to voltage across it, assuming constant resistance?",
+      "answers": {
+        "A": "Ohm's law",
+        "B": "Faraday's law",
+        "C": "Newton's law"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal is capable of flying backwards?",
+      "answers": {
+        "A": "Flying fox",
+        "B": "Sugar glider",
+        "C": "Hummingbird bat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the derivative of x squared with respect to x?",
+      "answers": {
+        "A": "x",
+        "B": "2x",
+        "C": "2"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which international agreement established the framework for regulating international trade in endangered species?",
+      "answers": {
+        "A": "CITES",
+        "B": "Kyoto Protocol",
+        "C": "Montreal Protocol"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the largest moon of Neptune?",
+      "answers": {
+        "A": "Nereid",
+        "B": "Triton",
+        "C": "Proteus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation used a sophisticated system of roads and relay stations known as the Royal Road?",
+      "answers": {
+        "A": "Roman Empire",
+        "B": "Achaemenid Persian Empire",
+        "C": "Mongol Empire"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the capital of the Canadian territory of Nunavut?",
+      "answers": {
+        "A": "Yellowknife",
+        "B": "Iqaluit",
+        "C": "Whitehorse"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilization developed along the Yellow River and Yangtze River regions?",
+      "answers": {
+        "A": "Sumerian",
+        "B": "Etruscan",
+        "C": "Chinese"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician is associated with the invention of the mathematical notation for infinity?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "Isaac Newton",
+        "C": "John Wallis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the Great Red Spot?",
+      "answers": {
+        "A": "A giant volcanic crater",
+        "B": "A persistent atmospheric storm",
+        "C": "A large impact crater"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is electrolysis?",
+      "answers": {
+        "A": "Spontaneous decomposition without electricity",
+        "B": "Use of electrical energy to drive a nonspontaneous chemical reaction",
+        "C": "Conversion of heat directly into mass"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is pedestrian survey?",
+      "answers": {
+        "A": "Surveying sites exclusively with drones",
+        "B": "Systematically walking across an area to observe and record archaeological evidence",
+        "C": "Excavating only ancient roads"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek historian wrote The History of the Peloponnesian War?",
+      "answers": {
+        "A": "Herodotus",
+        "B": "Thucydides",
+        "C": "Xenophon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which cells divide to produce two genetically identical daughter cells?",
+      "answers": {
+        "A": "Mitosis",
+        "B": "Meiosis",
+        "C": "Fertilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main source of energy driving transpiration pull?",
+      "answers": {
+        "A": "Gravity alone",
+        "B": "Heat from roots",
+        "C": "Evaporation of water from leaves"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of the brain is particularly important for forming new long-term memories?",
+      "answers": {
+        "A": "Hippocampus",
+        "B": "Medulla oblongata",
+        "C": "Cerebellum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese theatrical tradition featuring elaborate costumes, stylised movement and male performers playing female roles?",
+      "answers": {
+        "A": "Noh",
+        "B": "Bunraku",
+        "C": "Kabuki"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the specialised structure that allows certain desert beetles to collect water from fog?",
+      "answers": {
+        "A": "Hydrophilic shell",
+        "B": "Water-collecting elytra",
+        "C": "Respiratory siphon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spacecraft carried the first humans to land on the Moon?",
+      "answers": {
+        "A": "Apollo 8",
+        "B": "Apollo 11",
+        "C": "Apollo 13"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure is designed to collect and channel rainwater from a roof?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Gutter",
+        "C": "Parapet"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with inventing the modern sandwich, named after an eighteenth-century aristocrat?",
+      "answers": {
+        "A": "England",
+        "B": "France",
+        "C": "Germany"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language has the largest number of native speakers in Africa?",
+      "answers": {
+        "A": "Hausa",
+        "B": "Arabic",
+        "C": "Swahili"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician proved Fermat's Last Theorem in the 1990s?",
+      "answers": {
+        "A": "Andrew Wiles",
+        "B": "Terence Tao",
+        "C": "Grigori Perelman"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist painted The Night Watch in 1642?",
+      "answers": {
+        "A": "Rembrandt van Rijn",
+        "B": "Johannes Vermeer",
+        "C": "Frans Hals"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In photography, what does a longer focal length generally produce?",
+      "answers": {
+        "A": "A wider field of view",
+        "B": "A narrower field of view",
+        "C": "A faster shutter speed automatically"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the phrase: The legal principle 'habeas corpus' protects against ____ detention.",
+      "answers": {
+        "A": "International",
+        "B": "Unlawful",
+        "C": "Military"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature is a projecting stone support commonly used beneath balconies?",
+      "answers": {
+        "A": "Architrave",
+        "B": "Corbel",
+        "C": "Pilaster"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist demonstrated that bacteria could cause anthrax and developed postulates linking microorganisms to disease?",
+      "answers": {
+        "A": "Louis Pasteur",
+        "B": "Joseph Lister",
+        "C": "Robert Koch"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which marine animal has a body made up of a colony of genetically identical individuals called zooids?",
+      "answers": {
+        "A": "Sea cucumber",
+        "B": "Nautilus",
+        "C": "Portuguese man o' war"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which vitamin is essential for healthy vision, particularly in dim light?",
+      "answers": {
+        "A": "Vitamin B6",
+        "B": "Vitamin E",
+        "C": "Vitamin A"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which compound is an example of an aldehyde?",
+      "answers": {
+        "A": "Ethanoic acid",
+        "B": "Ethanol",
+        "C": "Ethanal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary purpose of chlorination in drinking-water treatment?",
+      "answers": {
+        "A": "To remove all dissolved minerals",
+        "B": "To increase water hardness",
+        "C": "To disinfect water by killing or inactivating many harmful microorganisms"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the legal document that establishes the rules governing a company's internal management?",
+      "answers": {
+        "A": "Prospectus",
+        "B": "Memorandum of understanding",
+        "C": "Articles of association"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is famous for the ancient rock-hewn churches of Göreme?",
+      "answers": {
+        "A": "Greece",
+        "B": "Turkey",
+        "C": "Armenia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many bones are typically found in the adult human skull, excluding the auditory ossicles?",
+      "answers": {
+        "A": "24",
+        "B": "28",
+        "C": "22"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metal is used as the filament in traditional incandescent light bulbs?",
+      "answers": {
+        "A": "Copper",
+        "B": "Nickel",
+        "C": "Tungsten"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which exoplanet detection technique uses the gravitational bending of light from a distant background star?",
+      "answers": {
+        "A": "Transit photometry",
+        "B": "Radial velocity",
+        "C": "Gravitational microlensing"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is geocaching?",
+      "answers": {
+        "A": "An outdoor activity involving finding hidden containers using geographic coordinates",
+        "B": "A technique for measuring ocean depth",
+        "C": "A method of creating digital maps"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What phenomenon causes a liquid drop to tend toward a spherical shape?",
+      "answers": {
+        "A": "Surface tension",
+        "B": "Viscous diffusion",
+        "C": "Compressibility"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city hosted the signing of the Treaty of Westphalia in 1648?",
+      "answers": {
+        "A": "Munster and Osnabrück",
+        "B": "Vienna and Prague",
+        "C": "Paris and Versailles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the scientific statement: The process by which plants lose water vapour through their leaves is called ____.",
+      "answers": {
+        "A": "Respiration",
+        "B": "Translocation",
+        "C": "Transpiration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary function of myelin sheaths surrounding certain nerve fibres?",
+      "answers": {
+        "A": "To increase the speed of nerve impulse transmission",
+        "B": "To produce neurotransmitters",
+        "C": "To prevent blood from entering the brain"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the tiny bones found inside the middle ear that transmit sound vibrations?",
+      "answers": {
+        "A": "Ossicles",
+        "B": "Alveoli",
+        "C": "Canaliculi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country hosted the 2020 Summer Olympics, held in 2021?",
+      "answers": {
+        "A": "Brazil",
+        "B": "China",
+        "C": "Japan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of democracy in Athens' political system?",
+      "answers": {
+        "A": "Ancient Greeks",
+        "B": "Ancient Romans",
+        "C": "Ancient Egyptians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which graph is commonly used to show the relationship between two numerical variables?",
+      "answers": {
+        "A": "Bar chart",
+        "B": "Pie chart",
+        "C": "Scatter plot"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who invented the phonograph?",
+      "answers": {
+        "A": "Thomas Edison",
+        "B": "Nikola Tesla",
+        "C": "James Watt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blood type is the universal red blood cell donor when Rh compatibility is considered?",
+      "answers": {
+        "A": "AB positive",
+        "B": "A negative",
+        "C": "O negative"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a musical instrument consisting of a series of wooden bars struck with mallets. What am I?",
+      "answers": {
+        "A": "Marimba",
+        "B": "Oboe",
+        "C": "Harpsichord"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer led the first expedition to circumnavigate the Earth?",
+      "answers": {
+        "A": "Ferdinand Magellan",
+        "B": "Christopher Columbus",
+        "C": "James Cook"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which civilisation created the ancient city of Mohenjo-daro?",
+      "answers": {
+        "A": "Indus Valley Civilisation",
+        "B": "Mesopotamian Civilisation",
+        "C": "Minoan Civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In the human body, which structure connects the calf muscles to the heel bone?",
+      "answers": {
+        "A": "Patellar tendon",
+        "B": "Iliotibial band",
+        "C": "Achilles tendon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the instrument used to measure atmospheric temperature?",
+      "answers": {
+        "A": "Thermometer",
+        "B": "Barometer",
+        "C": "Anemometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the hardest naturally occurring mineral?",
+      "answers": {
+        "A": "Diamond",
+        "B": "Quartz",
+        "C": "Corundum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which silent-film comedian created the character known as the Little Tramp?",
+      "answers": {
+        "A": "Harold Lloyd",
+        "B": "Charlie Chaplin",
+        "C": "Buster Keaton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Japanese tea ceremony?",
+      "answers": {
+        "A": "Chanoyu",
+        "B": "Ikebana",
+        "C": "Shodo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is the birthplace of the traditional martial art taekwondo?",
+      "answers": {
+        "A": "Japan",
+        "B": "South Korea",
+        "C": "China"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological process creates metamorphic rocks through heat and pressure without completely melting the original rock?",
+      "answers": {
+        "A": "Weathering",
+        "B": "Sedimentation",
+        "C": "Metamorphism"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is commonly associated with Scottish traditional music?",
+      "answers": {
+        "A": "Bagpipes",
+        "B": "Marimba",
+        "C": "Oboe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Around which year did Gutenberg's major printing innovations emerge?",
+      "answers": {
+        "A": "1200",
+        "B": "1600",
+        "C": "1450"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation constructed the famous stone heads of Easter Island?",
+      "answers": {
+        "A": "Rapa Nui people",
+        "B": "Maya people",
+        "C": "Inca people"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which unit is used to measure electrical capacitance?",
+      "answers": {
+        "A": "Farad",
+        "B": "Tesla",
+        "C": "Ohm"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which the apparent frequency of a wave changes due to relative motion between its source and observer?",
+      "answers": {
+        "A": "Photoelectric effect",
+        "B": "Resonance",
+        "C": "Doppler effect"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "According to legend, who was Romulus's twin brother?",
+      "answers": {
+        "A": "Numa",
+        "B": "Remus",
+        "C": "Tarquin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where certain animals enter a state of greatly reduced metabolic activity during hot, dry conditions?",
+      "answers": {
+        "A": "Aestivation",
+        "B": "Hibernation",
+        "C": "Migration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the force that causes a moving object to follow a curved path when viewed from a rotating reference frame?",
+      "answers": {
+        "A": "Coriolis force",
+        "B": "Nuclear force",
+        "C": "Electrostatic force"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of star is left behind when a Sun-like star exhausts its nuclear fuel and sheds its outer layers?",
+      "answers": {
+        "A": "White dwarf",
+        "B": "Neutron star",
+        "C": "Red giant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the horizon?",
+      "answers": {
+        "A": "The point directly above an observer",
+        "B": "The point directly below an observer",
+        "C": "The apparent boundary between Earth and sky"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which movement is characterized by small dots of pure color placed close together?",
+      "answers": {
+        "A": "Pointillism",
+        "B": "Baroque",
+        "C": "Rococo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician was born in Königsberg and is associated with the seven bridges problem?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Carl Gauss",
+        "C": "Blaise Pascal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "At what frequency does a typical quartz watch crystal oscillate?",
+      "answers": {
+        "A": "32,768 Hz",
+        "B": "1,000 Hz",
+        "C": "100,000 Hz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which cells divide into two identical daughter cells?",
+      "answers": {
+        "A": "Mitosis",
+        "B": "Meiosis",
+        "C": "Fertilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the molecule that carries genetic instructions in living organisms?",
+      "answers": {
+        "A": "ATP",
+        "B": "RNA",
+        "C": "DNA"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the boundary between Earth's inner core and outer core?",
+      "answers": {
+        "A": "Mohorovičić discontinuity",
+        "B": "Gutenberg discontinuity",
+        "C": "Lehmann discontinuity"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mineral is commonly used as the standard for hardness level 10 on the Mohs scale?",
+      "answers": {
+        "A": "Diamond",
+        "B": "Corundum",
+        "C": "Topaz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was a castle's curtain wall primarily intended to protect?",
+      "answers": {
+        "A": "The surrounding countryside",
+        "B": "Only the castle chapel",
+        "C": "The enclosed castle grounds and buildings"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic system where the government owns or controls major industries?",
+      "answers": {
+        "A": "Socialism",
+        "B": "Mercantilism",
+        "C": "Laissez-faire capitalism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which creature is said to gnaw at the roots of Yggdrasil?",
+      "answers": {
+        "A": "Nidhogg",
+        "B": "Fenrir",
+        "C": "Jormungandr"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What writing material was especially associated with ancient Egypt?",
+      "answers": {
+        "A": "Papyrus",
+        "B": "Bamboo",
+        "C": "Clay"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the 1818 novel Frankenstein, subtitled The Modern Prometheus?",
+      "answers": {
+        "A": "Mary Shelley",
+        "B": "Jane Austen",
+        "C": "Emily Brontë"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of a number that cannot be expressed as a ratio of two integers?",
+      "answers": {
+        "A": "Rational number",
+        "B": "Irrational number",
+        "C": "Integer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does ECDIS stand for?",
+      "answers": {
+        "A": "Electronic Coastal Direction and Information System",
+        "B": "Electronic Chart Display and Information System",
+        "C": "Emergency Chart Data Identification Service"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the scientific term: The boundary between Earth's crust and mantle is called the ______ discontinuity.",
+      "answers": {
+        "A": "Mohorovičić",
+        "B": "Gutenberg",
+        "C": "Lehmann"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a reference to another work, person, or event in literature called?",
+      "answers": {
+        "A": "Oxymoron",
+        "B": "Allusion",
+        "C": "Paradox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the apparent change in frequency of a wave due to relative motion between its source and observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ancient structure is located in Athens?",
+      "answers": {
+        "A": "Colosseum",
+        "B": "Pantheon",
+        "C": "Parthenon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which phenomenon causes a star's light to dim periodically when an orbiting planet passes in front of it?",
+      "answers": {
+        "A": "Gravitational lensing",
+        "B": "The transit method",
+        "C": "Solar flaring"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a substance that speeds up a chemical reaction without being permanently consumed?",
+      "answers": {
+        "A": "Catalyst",
+        "B": "Solvent",
+        "C": "Reactant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical branch concerned with the study of networks and connections?",
+      "answers": {
+        "A": "Graph theory",
+        "B": "Calculus",
+        "C": "Set theory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chess player became the youngest undisputed World Chess Champion in 1985?",
+      "answers": {
+        "A": "Garry Kasparov",
+        "B": "Bobby Fischer",
+        "C": "Anatoly Karpov"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Arrange these inventions in chronological order, earliest first: printing press, steam locomotive, telephone.",
+      "answers": {
+        "A": "Printing press, steam locomotive, telephone",
+        "B": "Steam locomotive, printing press, telephone",
+        "C": "Telephone, printing press, steam locomotive"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sport is played at the famous tournament called The Masters?",
+      "answers": {
+        "A": "Golf",
+        "B": "Tennis",
+        "C": "Snooker"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the highest average density in the Solar System?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Venus",
+        "C": "Earth"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the archaeological site of Göbekli Tepe, one of the world's oldest known monumental temple complexes?",
+      "answers": {
+        "A": "Iraq",
+        "B": "Turkey",
+        "C": "Syria"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spacecraft was the first to land successfully on the surface of Mars?",
+      "answers": {
+        "A": "Viking 2",
+        "B": "Viking 1",
+        "C": "Mars Pathfinder"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country won the first UEFA European Championship in 1960?",
+      "answers": {
+        "A": "Soviet Union",
+        "B": "Spain",
+        "C": "West Germany"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical method is used to calculate the area under a curve?",
+      "answers": {
+        "A": "Differentiation",
+        "B": "Integration",
+        "C": "Factorisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which movement is associated with Monet, Renoir, and Degas?",
+      "answers": {
+        "A": "Impressionism",
+        "B": "Surrealism",
+        "C": "Neoclassicism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the instrument used to measure the intensity of earthquakes from recorded ground motion?",
+      "answers": {
+        "A": "Seismometer",
+        "B": "Barometer",
+        "C": "Gravimeter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician and computer scientist was born in London in 1912 and played a major role in breaking the Enigma code?",
+      "answers": {
+        "A": "Claude Shannon",
+        "B": "John von Neumann",
+        "C": "Alan Turing"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a gatehouse?",
+      "answers": {
+        "A": "A fortified structure controlling access through a castle entrance",
+        "B": "A residence for farm workers",
+        "C": "A tower used only for storing grain"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the sequence of metric prefixes: milli, micro, nano, ____.",
+      "answers": {
+        "A": "Pico",
+        "B": "Mega",
+        "C": "Kilo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which microorganism is used in the production of traditional blue cheese?",
+      "answers": {
+        "A": "Penicillium roqueforti",
+        "B": "Aspergillus niger",
+        "C": "Rhizopus stolonifer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blood component is primarily responsible for clot formation?",
+      "answers": {
+        "A": "Platelets",
+        "B": "Red blood cells",
+        "C": "Lymphocytes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which storage device uses spinning magnetic disks?",
+      "answers": {
+        "A": "SSD",
+        "B": "HDD",
+        "C": "USB flash drive"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet rotates on its axis with an extreme axial tilt of approximately 98 degrees?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

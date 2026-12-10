@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which board game includes the character Colonel Mustard?",
+      "answers": {
+        "A": "Risk",
+        "B": "Cluedo",
+        "C": "Monopoly"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation created the ancient astronomical observatory known as El Caracol at Chichén Itzá?",
+      "answers": {
+        "A": "Maya",
+        "B": "Inca",
+        "C": "Zapotec"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In Norse mythology, what is the name of the enormous tree connecting the nine worlds?",
+      "answers": {
+        "A": "Yggdrasil",
+        "B": "Bifröst",
+        "C": "Valhalla"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which form of cryptobiosis is associated with freezing temperatures?",
+      "answers": {
+        "A": "Anoxybiosis",
+        "B": "Cryobiosis",
+        "C": "Osmobiosis"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What geological process causes seawater to become heated beneath the ocean floor?",
+      "answers": {
+        "A": "Contact with underground magma",
+        "B": "Friction from ocean currents",
+        "C": "Solar radiation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Arrange these inventions in chronological order, from earliest to latest: the printing press, the telephone and the radio.",
+      "answers": {
+        "A": "Telephone, printing press, radio",
+        "B": "Radio, telephone, printing press",
+        "C": "Printing press, telephone, radio"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which European capital was historically known as Christiania between 1624 and 1925?",
+      "answers": {
+        "A": "Stockholm",
+        "B": "Oslo",
+        "C": "Copenhagen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which strait separates Tasmania from mainland Australia?",
+      "answers": {
+        "A": "Cook Strait",
+        "B": "Bass Strait",
+        "C": "Torres Strait"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the modern Olympic movement?",
+      "answers": {
+        "A": "Greece",
+        "B": "France",
+        "C": "Italy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is famous for having a symbiotic relationship with algae living inside its tissues?",
+      "answers": {
+        "A": "Great white shark",
+        "B": "Blue whale",
+        "C": "Coral polyp"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which vegetable is the main ingredient in traditional sauerkraut?",
+      "answers": {
+        "A": "Carrot",
+        "B": "Cabbage",
+        "C": "Beetroot"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient wonder was located in Alexandria, Egypt?",
+      "answers": {
+        "A": "Lighthouse of Alexandria",
+        "B": "Colossus of Rhodes",
+        "C": "Temple of Artemis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Ephesus, famous for the remains of the Temple of Artemis?",
+      "answers": {
+        "A": "Greece",
+        "B": "Italy",
+        "C": "Turkey"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of the 60-based number system?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Romans",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which musical term indicates that a piece should be played gradually louder?",
+      "answers": {
+        "A": "Crescendo",
+        "B": "Diminuendo",
+        "C": "Staccato"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the Inca Trail?",
+      "answers": {
+        "A": "A network of ancient roads and paths",
+        "B": "A river used for transporting stone",
+        "C": "A defensive wall around Cusco"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the accounting method that records revenue when earned rather than when cash is received?",
+      "answers": {
+        "A": "Cash accounting",
+        "B": "Accrual accounting",
+        "C": "Single-entry accounting"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with developing the first successful printing press using movable metal type in Europe?",
+      "answers": {
+        "A": "Germany",
+        "B": "Italy",
+        "C": "France"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the first artificial material used extensively in the manufacture of photographic film, developed from cellulose?",
+      "answers": {
+        "A": "Celluloid",
+        "B": "Bakelite",
+        "C": "Vulcanite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the painting The Son of Man, featuring a man whose face is obscured by a green apple?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Salvador Dalí",
+        "C": "Edvard Munch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the world's largest coral reef system, the Great Barrier Reef?",
+      "answers": {
+        "A": "Indonesia",
+        "B": "Philippines",
+        "C": "Australia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical constant is represented by the ratio of a circle's area to the square of its radius?",
+      "answers": {
+        "A": "Pi",
+        "B": "Euler's number",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A substance that changes directly from a solid into a gas undergoes which process?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Sublimation",
+        "C": "Deposition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Scottish instrument made from a series of wooden pipes and a bag?",
+      "answers": {
+        "A": "Bagpipes",
+        "B": "Shawm",
+        "C": "Hurdy-gurdy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was a crenellated parapet intended to provide?",
+      "answers": {
+        "A": "Decorative lighting",
+        "B": "Drainage for rainwater",
+        "C": "Protection for defenders along the top of a wall"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country developed the earliest known metal movable type printing technology?",
+      "answers": {
+        "A": "Korea",
+        "B": "Portugal",
+        "C": "Egypt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does homozygous mean?",
+      "answers": {
+        "A": "Having two different alleles at a locus",
+        "B": "Having two identical alleles at a locus",
+        "C": "Having no alleles at a locus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is an epiphyte?",
+      "answers": {
+        "A": "A plant that grows on another plant without necessarily being parasitic",
+        "B": "A fungus that decomposes wood",
+        "C": "An animal that eats tree roots"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist created the bronze sculpture commonly known as The Thinker?",
+      "answers": {
+        "A": "Auguste Rodin",
+        "B": "Donatello",
+        "C": "Michelangelo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal group contains species that possess a radula for feeding?",
+      "answers": {
+        "A": "Molluscs",
+        "B": "Crustaceans",
+        "C": "Amphibians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the technique used to determine the age of organic archaeological remains using carbon-14?",
+      "answers": {
+        "A": "Dendrochronology",
+        "B": "Radiocarbon dating",
+        "C": "Thermoluminescence dating"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the origin of the traditional fermented Korean side dish kimchi?",
+      "answers": {
+        "A": "Japan",
+        "B": "South Korea",
+        "C": "Vietnam"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the instrument used to measure the intensity of earthquakes?",
+      "answers": {
+        "A": "Seismograph",
+        "B": "Barometer",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the process of a liquid changing into a gas below its boiling point called?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Freezing",
+        "C": "Evaporation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which musical period is generally associated with composers such as Chopin and Liszt?",
+      "answers": {
+        "A": "Romantic",
+        "B": "Renaissance",
+        "C": "Baroque"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fictional detective is associated with the phrase 'Elementary, my dear Watson'?",
+      "answers": {
+        "A": "Hercule Poirot",
+        "B": "Sherlock Holmes",
+        "C": "Inspector Morse"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What writing material was commonly made from a plant growing along the Nile?",
+      "answers": {
+        "A": "Papyrus",
+        "B": "Parchment",
+        "C": "Silk"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Chinese philosophy that emphasises living in harmony with the Tao?",
+      "answers": {
+        "A": "Confucianism",
+        "B": "Daoism",
+        "C": "Legalism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is particularly famous for producing cube-shaped faeces?",
+      "answers": {
+        "A": "Koala",
+        "B": "Wombat",
+        "C": "Capybara"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ECG component primarily represents ventricular depolarization?",
+      "answers": {
+        "A": "QRS complex",
+        "B": "P wave",
+        "C": "T wave"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What property describes a metal's ability to be drawn into wire?",
+      "answers": {
+        "A": "Brittleness",
+        "B": "Hardness",
+        "C": "Ductility"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of cloud is associated with thunderstorms?",
+      "answers": {
+        "A": "Cirrus",
+        "B": "Stratus",
+        "C": "Cumulonimbus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the functional group of an ether?",
+      "answers": {
+        "A": "-COOH",
+        "B": "-NH2",
+        "C": "-O-"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What type of insect development involves nymphs resembling smaller versions of adults?",
+      "answers": {
+        "A": "Incomplete metamorphosis",
+        "B": "Complete metamorphosis",
+        "C": "Larval metamorphosis only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who produced an important early surviving daguerreotype photograph of the Moon in 1840?",
+      "answers": {
+        "A": "John William Draper",
+        "B": "Henry Draper",
+        "C": "Andrew Ainslie Common"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which river passes through the city of Lyon before joining the Rhône?",
+      "answers": {
+        "A": "Saône",
+        "B": "Loire",
+        "C": "Garonne"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which character is an example of a letter with a diacritic?",
+      "answers": {
+        "A": "é",
+        "B": "B",
+        "C": "K"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which a cell engulfs large particles?",
+      "answers": {
+        "A": "Phagocytosis",
+        "B": "Osmosis",
+        "C": "Exocytosis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical concept describes the number of edges meeting at each vertex of a regular polyhedron?",
+      "answers": {
+        "A": "Vertex configuration",
+        "B": "Euler characteristic",
+        "C": "Surface integral"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which is the largest country in the world by land area?",
+      "answers": {
+        "A": "Russia",
+        "B": "Canada",
+        "C": "China"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the largest species of living cat by average body mass?",
+      "answers": {
+        "A": "African lion",
+        "B": "Tiger",
+        "C": "Jaguar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Arrange these inventions from earliest to latest: the printing press, the steam locomotive, the aeroplane.",
+      "answers": {
+        "A": "Printing press, steam locomotive, aeroplane",
+        "B": "Steam locomotive, printing press, aeroplane",
+        "C": "Aeroplane, printing press, steam locomotive"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which naturally occurring mineral was historically used to produce the brilliant blue pigment ultramarine?",
+      "answers": {
+        "A": "Lapis lazuli",
+        "B": "Quartz",
+        "C": "Hematite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The deepest known point in Earth's oceans is the ______.",
+      "answers": {
+        "A": "Java Trench",
+        "B": "Challenger Deep",
+        "C": "Puerto Rico Trench"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In Greek mythology, who was condemned to roll a boulder uphill repeatedly, only for it to roll back down?",
+      "answers": {
+        "A": "Tantalus",
+        "B": "Atlas",
+        "C": "Sisyphus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which European river flows through Budapest?",
+      "answers": {
+        "A": "Rhine",
+        "B": "Danube",
+        "C": "Seine"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous Polynesian voyaging canoe launched in 1975 to revive traditional navigation?",
+      "answers": {
+        "A": "Endeavour",
+        "B": "Bounty",
+        "C": "Hōkūleʻa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a word borrowed from another language and incorporated into everyday use?",
+      "answers": {
+        "A": "Loanword",
+        "B": "Neologism",
+        "C": "Acronym"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the ability to detect Earth's magnetic field and use it for navigation?",
+      "answers": {
+        "A": "Koala",
+        "B": "Giant panda",
+        "C": "Migratory pigeon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is the primary pollinator of vanilla orchids?",
+      "answers": {
+        "A": "Melipona bee",
+        "B": "Honeybee",
+        "C": "Bumblebee"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which food is traditionally used to make the Japanese dish natto?",
+      "answers": {
+        "A": "Fermented soybeans",
+        "B": "Fermented rice",
+        "C": "Fermented cabbage"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Peruvian instrument made from a series of bamboo or cane pipes?",
+      "answers": {
+        "A": "Sitar",
+        "B": "Pan flute",
+        "C": "Balalaika"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Saturn has a subsurface ocean and active water-ice plumes?",
+      "answers": {
+        "A": "Mimas",
+        "B": "Enceladus",
+        "C": "Iapetus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of electromagnetic radiation has more energy than visible light?",
+      "answers": {
+        "A": "Ultraviolet",
+        "B": "Microwaves",
+        "C": "Radio waves"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who developed the first widely used polio vaccine administered by injection?",
+      "answers": {
+        "A": "Albert Sabin",
+        "B": "Jonas Salk",
+        "C": "Maurice Hilleman"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the pigment responsible for the red colour in tomatoes?",
+      "answers": {
+        "A": "Chlorophyll",
+        "B": "Lycopene",
+        "C": "Melanin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animation company was founded in 1986 after being acquired by Steve Jobs and later became Pixar?",
+      "answers": {
+        "A": "Lucasfilm's Computer Graphics Division",
+        "B": "Industrial Light & Magic",
+        "C": "Hanna-Barbera"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient city of Mtskheta?",
+      "answers": {
+        "A": "Armenia",
+        "B": "Georgia",
+        "C": "Azerbaijan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What structure surrounds the glomerulus?",
+      "answers": {
+        "A": "Bowman's capsule",
+        "B": "Ureter",
+        "C": "Renal pelvis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European river passes through the greatest number of national capitals?",
+      "answers": {
+        "A": "Rhine",
+        "B": "Danube",
+        "C": "Seine"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who wrote the novel The Count of Monte Cristo?",
+      "answers": {
+        "A": "Victor Hugo",
+        "B": "Alexandre Dumas",
+        "C": "Émile Zola"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the principal purpose of taking multiple astronomical exposures and stacking them together?",
+      "answers": {
+        "A": "To increase the apparent speed of celestial objects",
+        "B": "To change the physical distance to a target",
+        "C": "To improve signal-to-noise ratio and reveal faint astronomical details"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is famous for the traditional dish called ceviche?",
+      "answers": {
+        "A": "Peru",
+        "B": "Germany",
+        "C": "Japan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many players are on a standard basketball team on court?",
+      "answers": {
+        "A": "Six",
+        "B": "Five",
+        "C": "Seven"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The Treaty of Tordesillas in 1494 divided newly claimed lands outside Europe between which two powers?",
+      "answers": {
+        "A": "England and France",
+        "B": "Spain and Portugal",
+        "C": "Netherlands and Spain"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist developed the technique known as frottage, involving rubbing over textured surfaces?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Max Ernst",
+        "C": "Salvador Dalí"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which medieval clockmaker and astronomer constructed the famous Astrarium, completed around 1365?",
+      "answers": {
+        "A": "John Harrison",
+        "B": "Christiaan Huygens",
+        "C": "Giovanni Dondi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a population in statistics?",
+      "answers": {
+        "A": "Only the individuals selected for a survey",
+        "B": "A probability calculation",
+        "C": "The entire group of interest"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the architectural feature formed by the intersection of two barrel vaults?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Groin vault",
+        "C": "Dome"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which pigment helps plants absorb light for photosynthesis?",
+      "answers": {
+        "A": "Haemoglobin",
+        "B": "Chlorophyll",
+        "C": "Melanin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Where do the chemosynthetic bacteria live inside giant tube worms?",
+      "answers": {
+        "A": "Inside their gills",
+        "B": "In a specialised organ called the trophosome",
+        "C": "Inside their reproductive organs"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a legal principle requiring lower courts to follow relevant decisions of higher courts?",
+      "answers": {
+        "A": "Habeas corpus",
+        "B": "Mens rea",
+        "C": "Stare decisis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the capital of Chile?",
+      "answers": {
+        "A": "Santiago",
+        "B": "Quito",
+        "C": "Bogota"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country operates the world's oldest continuously functioning parliament, the Alþingi?",
+      "answers": {
+        "A": "Norway",
+        "B": "Iceland",
+        "C": "Denmark"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a mold?",
+      "answers": {
+        "A": "A type of plant seed",
+        "B": "A mineral deposit",
+        "C": "A fungus that typically grows as multicellular filaments"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the standard gauge used by many railways worldwide?",
+      "answers": {
+        "A": "1,000 mm",
+        "B": "1,435 mm",
+        "C": "1,600 mm"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which adaptation helps some seeds disperse by wind?",
+      "answers": {
+        "A": "Thick underground roots",
+        "B": "Lightweight structures such as wings or hairs",
+        "C": "Brightly colored petals"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which vitamin is produced by the skin in response to sunlight?",
+      "answers": {
+        "A": "Vitamin D",
+        "B": "Vitamin C",
+        "C": "Vitamin B12"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why did portolan chartmakers generally include far more detail along coastlines than in the interiors of continents?",
+      "answers": {
+        "A": "They were designed primarily for astronomical observations",
+        "B": "Medieval artists were prohibited from depicting inland geography",
+        "C": "Their principal purpose was maritime navigation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which natural phenomenon causes the Moon to appear reddish during a total lunar eclipse?",
+      "answers": {
+        "A": "Reflection from Earth's oceans",
+        "B": "Absorption of blue light by lunar dust",
+        "C": "Earth's atmosphere scattering shorter wavelengths and refracting red light"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which major environmental threat could directly damage hydrothermal vent ecosystems through disturbance of their mineral-rich seafloor habitats?",
+      "answers": {
+        "A": "Deep-sea mining",
+        "B": "Desertification",
+        "C": "Urban traffic pollution"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with developing the modern game of rugby union?",
+      "answers": {
+        "A": "Scotland",
+        "B": "England",
+        "C": "Ireland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main disadvantage of the Mercator projection for world maps?",
+      "answers": {
+        "A": "It cannot show oceans",
+        "B": "It greatly exaggerates the size of areas toward the poles",
+        "C": "It cannot represent longitude"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the purpose of an air filter in an internal combustion engine?",
+      "answers": {
+        "A": "Cool the brake discs",
+        "B": "Store fuel",
+        "C": "Remove particles from air entering the engine"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main function of mycorrhizal fungi in many plant ecosystems?",
+      "answers": {
+        "A": "Producing oxygen through photosynthesis",
+        "B": "Helping plant roots absorb nutrients and water",
+        "C": "Preventing all bacterial growth in soil"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the approximate date of the Ebers Papyrus?",
+      "answers": {
+        "A": "1550 BCE",
+        "B": "200 BCE",
+        "C": "500 CE"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist developed the first widely accepted model of the atom containing a small, dense nucleus?",
+      "answers": {
+        "A": "John Dalton",
+        "B": "J. J. Thomson",
+        "C": "Ernest Rutherford"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous landmark is located in Agra?",
+      "answers": {
+        "A": "Qutub Minar",
+        "B": "Taj Mahal",
+        "C": "Charminar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is associated with the traditional musical instrument called the erhu?",
+      "answers": {
+        "A": "Mongolia",
+        "B": "Vietnam",
+        "C": "China"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for the study of the distribution of plants across geographical areas?",
+      "answers": {
+        "A": "Ethnobotany",
+        "B": "Dendrology",
+        "C": "Phytogeography"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

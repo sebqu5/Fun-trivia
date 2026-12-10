@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which mathematician introduced the concept of the Turing machine?",
+      "answers": {
+        "A": "John von Neumann",
+        "B": "Alan Turing",
+        "C": "Claude Shannon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process through which bees transfer pollen between flowers?",
+      "answers": {
+        "A": "Germination",
+        "B": "Pollination",
+        "C": "Photosynthesis"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which year were deep-sea hydrothermal vents first discovered by scientists?",
+      "answers": {
+        "A": "1962",
+        "B": "1977",
+        "C": "1989"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Arrange these discoveries in chronological order: discovery of X-rays, discovery of radioactivity and discovery of the electron.",
+      "answers": {
+        "A": "X-rays, radioactivity, electron",
+        "B": "Radioactivity, electron, X-rays",
+        "C": "Electron, X-rays, radioactivity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is associated with the noodle dish pad thai?",
+      "answers": {
+        "A": "Vietnam",
+        "B": "Thailand",
+        "C": "Malaysia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist has conducted influential research into the exceptional durability of ancient Roman marine concrete?",
+      "answers": {
+        "A": "Marie Curie",
+        "B": "Jane Goodall",
+        "C": "Marie Jackson"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which feature was particularly common in Romanesque architecture?",
+      "answers": {
+        "A": "Extensive glass curtain walls",
+        "B": "Steel-framed roofs",
+        "C": "Thick walls and rounded arches"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea creature has a hard internal shell called a cuttlebone?",
+      "answers": {
+        "A": "Cuttlefish",
+        "B": "Nautilus",
+        "C": "Squid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a curved structure that spans an opening and supports weight above it?",
+      "answers": {
+        "A": "Arch",
+        "B": "Column",
+        "C": "Frieze"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a plant cell contains the structures responsible for photosynthesis?",
+      "answers": {
+        "A": "Mitochondria",
+        "B": "Chloroplasts",
+        "C": "Ribosomes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which hormone is primarily responsible for triggering ovulation?",
+      "answers": {
+        "A": "Luteinising hormone",
+        "B": "Insulin",
+        "C": "Cortisol"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is commonly used in fire extinguishers to displace oxygen around a fire?",
+      "answers": {
+        "A": "Carbon dioxide",
+        "B": "Helium",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these is a foliated metamorphic rock?",
+      "answers": {
+        "A": "Obsidian",
+        "B": "Schist",
+        "C": "Limestone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why is directly imaging an exoplanet particularly difficult?",
+      "answers": {
+        "A": "Exoplanets have no gravitational fields",
+        "B": "Their host stars are enormously brighter than they are",
+        "C": "All exoplanets are located inside black holes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is used to detect and record earthquakes?",
+      "answers": {
+        "A": "Seismograph",
+        "B": "Altimeter",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a liquid becomes superheated above its normal boiling point without boiling?",
+      "answers": {
+        "A": "Supercooling",
+        "B": "Superheating",
+        "C": "Sublimation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which empire was ruled by the emperor Ashoka during the third century BCE?",
+      "answers": {
+        "A": "Gupta Empire",
+        "B": "Kushan Empire",
+        "C": "Maurya Empire"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country uses the currency called the ngultrum?",
+      "answers": {
+        "A": "Bhutan",
+        "B": "Nepal",
+        "C": "Myanmar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year was the first email sent, by computer engineer Ray Tomlinson?",
+      "answers": {
+        "A": "1971",
+        "B": "1983",
+        "C": "1965"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous explorer completed the first circumnavigation of the globe after his death, with the expedition returning to Spain in 1522?",
+      "answers": {
+        "A": "Francis Drake",
+        "B": "Vasco da Gama",
+        "C": "Ferdinand Magellan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is home to the ancient temple complex of Karnak?",
+      "answers": {
+        "A": "Sudan",
+        "B": "Egypt",
+        "C": "Libya"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with developing the first commercially successful mechanical refrigerator?",
+      "answers": {
+        "A": "United States",
+        "B": "Germany",
+        "C": "Australia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient empire famously built a large network of roads, aqueducts, and bridges across its territories?",
+      "answers": {
+        "A": "The Roman Empire",
+        "B": "The Maya civilization",
+        "C": "The Minoan civilization"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous bridge was originally painted with a red-lead primer before receiving its distinctive international orange colour?",
+      "answers": {
+        "A": "Tower Bridge",
+        "B": "Brooklyn Bridge",
+        "C": "Golden Gate Bridge"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is the fastest animal in the world when diving?",
+      "answers": {
+        "A": "Golden eagle",
+        "B": "Peregrine falcon",
+        "C": "Common swift"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the symphonic poem The Moldau?",
+      "answers": {
+        "A": "Bedřich Smetana",
+        "B": "Antonín Dvořák",
+        "C": "Leo Janáček"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the medieval manuscript famous for its undeciphered writing and unusual illustrations?",
+      "answers": {
+        "A": "Codex Gigas",
+        "B": "Voynich Manuscript",
+        "C": "Lindisfarne Gospels"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which microscopic organisms are major primary producers in many freshwater systems?",
+      "answers": {
+        "A": "Phytoplankton",
+        "B": "Zooplankton",
+        "C": "Fungi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African lake is the second-largest freshwater lake in the world by surface area?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Malawi",
+        "C": "Lake Victoria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist painted the famous work Las Meninas?",
+      "answers": {
+        "A": "Francisco Goya",
+        "B": "El Greco",
+        "C": "Diego Velázquez"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature is a small projecting structure supported by brackets or corbels?",
+      "answers": {
+        "A": "Pediment",
+        "B": "Oriel window",
+        "C": "Entablature"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary reason a mirage appears on a hot road?",
+      "answers": {
+        "A": "Light refracts through layers of air at different temperatures",
+        "B": "Water vapour reflects sunlight",
+        "C": "The road surface emits visible light"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which Italian city was an early printing press established in 1469?",
+      "answers": {
+        "A": "Venice",
+        "B": "Naples",
+        "C": "Florence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which an animal resembles another, more dangerous species to avoid predators?",
+      "answers": {
+        "A": "Camouflage",
+        "B": "Batesian mimicry",
+        "C": "Hibernation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the sequence of geological periods: Triassic, Jurassic, _____?",
+      "answers": {
+        "A": "Permian",
+        "B": "Devonian",
+        "C": "Cretaceous"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a mountain's elevation measured relative to?",
+      "answers": {
+        "A": "Its nearest valley",
+        "B": "Sea level",
+        "C": "Its tree line"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which dating method is commonly used to estimate the age of relatively young organic remains?",
+      "answers": {
+        "A": "Carbon-14 dating",
+        "B": "Seismic dating",
+        "C": "Magnetic compass dating"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of mycorrhizal fungi in many plant-root relationships?",
+      "answers": {
+        "A": "Producing chlorophyll",
+        "B": "Helping plants absorb nutrients and water",
+        "C": "Preventing all bacterial infections"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The 1954 Brown v. Board of Education ruling in the United States primarily addressed which issue?",
+      "answers": {
+        "A": "Voting rights",
+        "B": "Racial segregation in public schools",
+        "C": "Freedom of the press"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mineral commonly forms six-sided prismatic crystals?",
+      "answers": {
+        "A": "Quartz",
+        "B": "Pyrite",
+        "C": "Halite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which hormone is released by the adrenal glands during the fight-or-flight response?",
+      "answers": {
+        "A": "Adrenaline",
+        "B": "Insulin",
+        "C": "Thyroxine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is the birthplace of the ancient sport of sepak takraw?",
+      "answers": {
+        "A": "Japan",
+        "B": "Southeast Asia",
+        "C": "Brazil"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which year did the Byzantine Empire finally fall when Constantinople was captured by the Ottoman Turks?",
+      "answers": {
+        "A": "1204",
+        "B": "1453",
+        "C": "1492"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The first successful human heart transplant was performed in 1967 in ______.",
+      "answers": {
+        "A": "London",
+        "B": "Cape Town",
+        "C": "Houston"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: In music, an interval spanning eight diatonic notes is called an ____.",
+      "answers": {
+        "A": "Octave",
+        "B": "Fifth",
+        "C": "Arpeggio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is known for having a specialised stomach with four compartments?",
+      "answers": {
+        "A": "Horse",
+        "B": "Cow",
+        "C": "Pig"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is the only known mammal capable of laying eggs, alongside echidnas?",
+      "answers": {
+        "A": "Platypus",
+        "B": "Armadillo",
+        "C": "Sloth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist established the periodic law that forms the basis of the modern periodic table?",
+      "answers": {
+        "A": "Dmitri Mendeleev",
+        "B": "Antoine Lavoisier",
+        "C": "John Dalton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which synthetic fiber was developed by researchers at DuPont and introduced commercially in the 1930s?",
+      "answers": {
+        "A": "Nylon",
+        "B": "Rayon",
+        "C": "Spandex"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which international treaty established the principle that countries must reduce ozone-depleting substances?",
+      "answers": {
+        "A": "Montreal Protocol",
+        "B": "Kyoto Protocol",
+        "C": "Paris Agreement"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Fresnel lens order is generally the smallest among the traditional six standard lighthouse orders?",
+      "answers": {
+        "A": "Sixth order",
+        "B": "First order",
+        "C": "Second order"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which substance in saliva begins the digestion of starch?",
+      "answers": {
+        "A": "Pepsin",
+        "B": "Amylase",
+        "C": "Bile"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In the rule of thirds, where are important subjects often positioned?",
+      "answers": {
+        "A": "Only in the exact center",
+        "B": "Along grid lines or their intersections",
+        "C": "Only at the bottom edge"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which white blood cells engulf and digest foreign particles?",
+      "answers": {
+        "A": "Osmosis",
+        "B": "Apoptosis",
+        "C": "Phagocytosis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the phrase: The economic term describing a general and sustained increase in prices is ____.",
+      "answers": {
+        "A": "Deflation",
+        "B": "Stagnation",
+        "C": "Inflation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process by which certain bacteria convert atmospheric nitrogen into compounds plants can use?",
+      "answers": {
+        "A": "Nitrogen fixation",
+        "B": "Denitrification",
+        "C": "Fermentation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a stellar nursery?",
+      "answers": {
+        "A": "A cluster of dead stars",
+        "B": "A region where new stars form",
+        "C": "The atmosphere of a red giant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the study of ancient writing systems and inscriptions?",
+      "answers": {
+        "A": "Epigraphy",
+        "B": "Numismatics",
+        "C": "Heraldry"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician proved the famous theorem stating that every polynomial equation of degree five or higher cannot generally be solved using radicals?",
+      "answers": {
+        "A": "Carl Friedrich Gauss",
+        "B": "Évariste Galois",
+        "C": "Leonhard Euler"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural style flourished in Europe during the Renaissance and emphasized symmetry and classical proportions?",
+      "answers": {
+        "A": "Renaissance architecture",
+        "B": "Brutalism",
+        "C": "Gothic Revival"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous writer created the character Don Quixote?",
+      "answers": {
+        "A": "Miguel de Cervantes",
+        "B": "Federico García Lorca",
+        "C": "Lope de Vega"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which astronomical object was discovered in 1967 by Jocelyn Bell Burnell and was initially nicknamed LGM-1?",
+      "answers": {
+        "A": "Pulsar",
+        "B": "Quasar",
+        "C": "Magnetar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician developed the concept of game theory alongside John von Neumann?",
+      "answers": {
+        "A": "John Nash",
+        "B": "Oskar Morgenstern",
+        "C": "Claude Shannon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is an impact breccia?",
+      "answers": {
+        "A": "A rock made of fragments consolidated during an impact event",
+        "B": "A pure metal formed in a meteorite",
+        "C": "A type of volcanic gas"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What happens to lithium ions during discharge in a typical lithium-ion battery?",
+      "answers": {
+        "A": "They are destroyed",
+        "B": "They become electrons",
+        "C": "They move between the electrodes through the electrolyte"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural term describes a circular window often found in Gothic churches?",
+      "answers": {
+        "A": "Rose window",
+        "B": "Clerestory",
+        "C": "Oculus dome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style originated in the United States and is characterised by massive concrete forms and minimal decoration?",
+      "answers": {
+        "A": "Rococo",
+        "B": "Art Nouveau",
+        "C": "Brutalism"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a major ecological benefit that mycorrhizal fungi can provide to plants experiencing drought?",
+      "answers": {
+        "A": "Improved access to soil water and potentially enhanced stress tolerance",
+        "B": "Complete elimination of water loss through leaves",
+        "C": "Conversion of sunlight directly into groundwater"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal possesses a specialised third eyelid called a nictitating membrane?",
+      "answers": {
+        "A": "Camel",
+        "B": "Elephant",
+        "C": "Crocodile"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician proved the incompleteness theorems that transformed the foundations of mathematics?",
+      "answers": {
+        "A": "David Hilbert",
+        "B": "Kurt Gödel",
+        "C": "Bertrand Russell"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation constructed the palace of Knossos on Crete?",
+      "answers": {
+        "A": "Minoan civilisation",
+        "B": "Mycenaean civilisation",
+        "C": "Etruscan civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which novelist wrote Frankenstein, first published anonymously in 1818?",
+      "answers": {
+        "A": "Mary Shelley",
+        "B": "Jane Austen",
+        "C": "Emily Brontë"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language is the primary liturgical language of the Ethiopian Orthodox Tewahedo Church?",
+      "answers": {
+        "A": "Amharic",
+        "B": "Ge'ez",
+        "C": "Tigrinya"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient supercontinent that existed before the continents separated into their present arrangement?",
+      "answers": {
+        "A": "Laurasia",
+        "B": "Pangaea",
+        "C": "Gondwana"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Indian bread cooked in a tandoor?",
+      "answers": {
+        "A": "Puri",
+        "B": "Naan",
+        "C": "Idli"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist designed the iconic Cloud Gate sculpture in Chicago?",
+      "answers": {
+        "A": "Jeff Koons",
+        "B": "Anish Kapoor",
+        "C": "Richard Serra"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous author created the character Captain Ahab?",
+      "answers": {
+        "A": "Mark Twain",
+        "B": "Herman Melville",
+        "C": "Jack London"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised cells that enable electric eels to produce electrical discharges?",
+      "answers": {
+        "A": "Electrocytes",
+        "B": "Photocytes",
+        "C": "Osteocytes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which painter created the work The Garden of Earthly Delights?",
+      "answers": {
+        "A": "Hieronymus Bosch",
+        "B": "Pieter Bruegel the Elder",
+        "C": "Jan van Eyck"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mountain range traditionally forms part of the geographical boundary between Europe and Asia?",
+      "answers": {
+        "A": "Alps",
+        "B": "Caucasus Mountains",
+        "C": "Ural Mountains"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where a material emits light after absorbing radiation?",
+      "answers": {
+        "A": "Refraction",
+        "B": "Diffusion",
+        "C": "Photoluminescence"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilization used papyrus as a writing material?",
+      "answers": {
+        "A": "Carthaginian",
+        "B": "Minoan",
+        "C": "Egyptian"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient Greek mathematician is associated with the theorem concerning right-angled triangles?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Archimedes",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the first woman to win an Olympic gold medal in athletics?",
+      "answers": {
+        "A": "Charlotte Cooper",
+        "B": "Betty Robinson",
+        "C": "Fanny Blankers-Koen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: A word or phrase that imitates a natural sound, such as 'buzz' or 'hiss', is an example of ______.",
+      "answers": {
+        "A": "Onomatopoeia",
+        "B": "Alliteration",
+        "C": "Metaphor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician is known for the Fibonacci sequence?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "Leonardo of Pisa",
+        "C": "Blaise Pascal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which river flows through central Africa and crosses the equator twice?",
+      "answers": {
+        "A": "Congo",
+        "B": "Nile",
+        "C": "Orange"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main ingredient in traditional Indian paneer?",
+      "answers": {
+        "A": "Soy milk",
+        "B": "Cow or buffalo milk",
+        "C": "Coconut milk"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical branch studies properties that remain unchanged under continuous deformation?",
+      "answers": {
+        "A": "Linear algebra",
+        "B": "Topology",
+        "C": "Trigonometry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the symphony known as From the New World?",
+      "answers": {
+        "A": "Antonín Dvořák",
+        "B": "Gustav Mahler",
+        "C": "Johannes Brahms"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a series of projecting stones or beams that support a structure above?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Corbel",
+        "C": "Pediment"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are leap years necessary in the Gregorian calendar?",
+      "answers": {
+        "A": "The Moon completes an extra orbit every four years",
+        "B": "A tropical year is approximately 365.2422 days",
+        "C": "Earth's rotation slows by exactly one day every four years"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mammal is capable of using echolocation to navigate and locate prey?",
+      "answers": {
+        "A": "Bat",
+        "B": "Red fox",
+        "C": "Sloth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the instrument used to measure wind direction?",
+      "answers": {
+        "A": "Anemometer",
+        "B": "Wind vane",
+        "C": "Barometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which invention made handwritten documents easier to reproduce mechanically in large numbers?",
+      "answers": {
+        "A": "Printing press",
+        "B": "Compass",
+        "C": "Microscope"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the eventual remnant of a Sun-like star after it sheds its outer layers?",
+      "answers": {
+        "A": "White dwarf",
+        "B": "Black hole",
+        "C": "Neutron star"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist designed the distinctive stained-glass windows of Sainte-Chapelle in Paris?",
+      "answers": {
+        "A": "The windows were created by medieval craftsmen whose individual identities are not established",
+        "B": "Marc Chagall",
+        "C": "Henri Matisse"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Hawaiian greeting involving the sharing of breath?",
+      "answers": {
+        "A": "Hula",
+        "B": "Honi",
+        "C": "Lei"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which nutrient is particularly important in the exchange between mycorrhizal fungi and plants?",
+      "answers": {
+        "A": "Phosphorus",
+        "B": "Mercury",
+        "C": "Lead"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of Saturn's moon that has a prominent icy surface and subsurface ocean?",
+      "answers": {
+        "A": "Enceladus",
+        "B": "Phobos",
+        "C": "Triton"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

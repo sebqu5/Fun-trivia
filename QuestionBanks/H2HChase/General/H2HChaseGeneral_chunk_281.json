@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which instrument was traditionally used to measure the angular distance between celestial objects and the horizon during navigation?",
+      "answers": {
+        "A": "Theodolite",
+        "B": "Sextant",
+        "C": "Gyroscope"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature has a radula, a specialised rasping feeding structure?",
+      "answers": {
+        "A": "Snail",
+        "B": "Jellyfish",
+        "C": "Starfish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal was historically used to make the first standard kilogram prototype, stored in France?",
+      "answers": {
+        "A": "Platinum-iridium alloy",
+        "B": "Pure tungsten",
+        "C": "Nickel-copper alloy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Lake Taupo occupies the caldera of which type of geological feature?",
+      "answers": {
+        "A": "Shield volcano",
+        "B": "Mid-ocean ridge",
+        "C": "Supervolcano"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea connected many trading communities of ancient Greece and Rome?",
+      "answers": {
+        "A": "Mediterranean Sea",
+        "B": "Baltic Sea",
+        "C": "North Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European capital city is situated on the River Ljubljanica?",
+      "answers": {
+        "A": "Zagreb",
+        "B": "Ljubljana",
+        "C": "Sarajevo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised cells that produce melanin in human skin?",
+      "answers": {
+        "A": "Fibroblasts",
+        "B": "Keratinocytes",
+        "C": "Melanocytes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the optical phenomenon responsible for the blue appearance of a clear daytime sky?",
+      "answers": {
+        "A": "Refraction",
+        "B": "Rayleigh scattering",
+        "C": "Diffraction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does BIOS stand for in computing?",
+      "answers": {
+        "A": "Basic Internet Operating System",
+        "B": "Basic Input/Output System",
+        "C": "Binary Integrated Operating Software"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a portolan's relationship to traditional written sailing directions?",
+      "answers": {
+        "A": "It is a mathematical description of planetary movements",
+        "B": "It provides a graphical representation of navigational information traditionally recorded in sailing directions",
+        "C": "It is a list of shipbuilding materials"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which agreement established the World Trade Organization in 1995?",
+      "answers": {
+        "A": "Marrakesh Agreement",
+        "B": "Bretton Woods Agreement",
+        "C": "Schengen Agreement"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek device used to measure time by the controlled flow of water?",
+      "answers": {
+        "A": "Clepsydra",
+        "B": "Astrolabe",
+        "C": "Odometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ingredient gives traditional pesto its nutty flavour?",
+      "answers": {
+        "A": "Cashews",
+        "B": "Pine nuts",
+        "C": "Peanuts"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the perimeter of a rectangle measuring 3 cm by 8 cm?",
+      "answers": {
+        "A": "22 cm",
+        "B": "24 cm",
+        "C": "11 cm"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which material is commonly used as a semiconductor?",
+      "answers": {
+        "A": "Silicon",
+        "B": "Wood",
+        "C": "Rubber"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which plants make their own food using sunlight?",
+      "answers": {
+        "A": "Respiration",
+        "B": "Fermentation",
+        "C": "Photosynthesis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country was formerly known as Ceylon?",
+      "answers": {
+        "A": "Myanmar",
+        "B": "Sri Lanka",
+        "C": "Bangladesh"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which filmmaker directed the Japanese film Tokyo Story?",
+      "answers": {
+        "A": "Akira Kurosawa",
+        "B": "Yasujirō Ozu",
+        "C": "Kenji Mizoguchi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known to use tools by placing stones on shellfish to crack them open?",
+      "answers": {
+        "A": "Sea otter",
+        "B": "Harbour seal",
+        "C": "Manatee"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What material is traditionally used as the printing surface in a woodcut?",
+      "answers": {
+        "A": "Wood",
+        "B": "Copper",
+        "C": "Stone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a computer's CPU performs arithmetic calculations and logical comparisons?",
+      "answers": {
+        "A": "Control unit",
+        "B": "Arithmetic Logic Unit",
+        "C": "Cache memory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the effect in which the frequency of a wave changes because of relative motion between its source and observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What happens to the frequency of a sound wave perceived by an observer when its source approaches them?",
+      "answers": {
+        "A": "It decreases",
+        "B": "It increases",
+        "C": "It remains constant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country's flag has three vertical bands of green, yellow, and red with a green star in the center?",
+      "answers": {
+        "A": "Senegal",
+        "B": "Ghana",
+        "C": "Benin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician developed the concept of imaginary numbers in his work on cubic equations?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "Gerolamo Cardano",
+        "C": "Pierre de Fermat"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is the only known living member of the family Chlamyphoridae that is commonly called a pink fairy?",
+      "answers": {
+        "A": "Pink fairy armadillo",
+        "B": "Aye-aye",
+        "C": "Pygmy anteater"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does a lower f-number generally indicate?",
+      "answers": {
+        "A": "A wider aperture",
+        "B": "A slower memory card",
+        "C": "A narrower aperture"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In chess, which piece can move any number of squares diagonally?",
+      "answers": {
+        "A": "Rook",
+        "B": "Knight",
+        "C": "Bishop"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which city is the famous Colosseum located?",
+      "answers": {
+        "A": "Athens",
+        "B": "Rome",
+        "C": "Madrid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilization is associated with the epic poem Gilgamesh?",
+      "answers": {
+        "A": "Ancient Greece",
+        "B": "Ancient Rome",
+        "C": "Mesopotamia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is traditionally used to measure the speed of ships through water?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Log",
+        "C": "Theodolite"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chess grandmaster became the youngest undisputed World Chess Champion in history in 2023?",
+      "answers": {
+        "A": "Magnus Carlsen",
+        "B": "Garry Kasparov",
+        "C": "Ding Liren"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a device invented by Charles Babbage that was designed to calculate mathematical tables automatically. What am I?",
+      "answers": {
+        "A": "Analytical Engine",
+        "B": "Jacquard Loom",
+        "C": "Difference Engine"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many tuns make up one katun in the traditional Long Count system?",
+      "answers": {
+        "A": "10",
+        "B": "20",
+        "C": "13"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the city of Marrakech?",
+      "answers": {
+        "A": "Tunisia",
+        "B": "Morocco",
+        "C": "Algeria"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the sum of the first 100 positive integers?",
+      "answers": {
+        "A": "4,950",
+        "B": "5,050",
+        "C": "5,500"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Approximately how many degrees of longitude correspond to one hour of time difference?",
+      "answers": {
+        "A": "15 degrees",
+        "B": "30 degrees",
+        "C": "5 degrees"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who painted the artwork The Arnolfini Portrait?",
+      "answers": {
+        "A": "Jan van Eyck",
+        "B": "Sandro Botticelli",
+        "C": "Titian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a species evolves independently into similar forms in different environments?",
+      "answers": {
+        "A": "Convergent evolution",
+        "B": "Divergent evolution",
+        "C": "Artificial selection"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year did the Berlin Wall fall?",
+      "answers": {
+        "A": "1987",
+        "B": "1989",
+        "C": "1991"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is derived from the dried stigmas of a crocus flower?",
+      "answers": {
+        "A": "Turmeric",
+        "B": "Saffron",
+        "C": "Cardamom"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which literary device involves a narrator whose credibility is questionable?",
+      "answers": {
+        "A": "Metonymy",
+        "B": "Anaphora",
+        "C": "Unreliable narration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is credited with creating the first modern postal code system?",
+      "answers": {
+        "A": "Germany",
+        "B": "United Kingdom",
+        "C": "United States"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek device used to calculate astronomical positions and eclipses, discovered in a shipwreck?",
+      "answers": {
+        "A": "Antikythera mechanism",
+        "B": "Astrolabe of Hipparchus",
+        "C": "Armillary sphere"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a cupola?",
+      "answers": {
+        "A": "A building's underground drainage channel",
+        "B": "A horizontal foundation beam",
+        "C": "A small dome-like structure on a roof"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist developed the first widely accepted classification system for living organisms using two-part scientific names?",
+      "answers": {
+        "A": "Carl Linnaeus",
+        "B": "Charles Darwin",
+        "C": "Theophrastus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language is the primary language of the ancient Roman Empire's surviving literary texts?",
+      "answers": {
+        "A": "Latin",
+        "B": "Ancient Greek",
+        "C": "Etruscan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is credited with demonstrating an early mechanical television system?",
+      "answers": {
+        "A": "Philo Farnsworth",
+        "B": "John Logie Baird",
+        "C": "Alexander Graham Bell"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician introduced the famous Fibonacci sequence to Western European mathematics?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Pythagoras",
+        "C": "Leonardo of Pisa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which environmental service do healthy coral reefs provide to coastal communities?",
+      "answers": {
+        "A": "They eliminate all tropical storms",
+        "B": "They prevent sea levels from rising",
+        "C": "They reduce wave energy and help protect coastlines from erosion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which sport is the term love used to represent zero?",
+      "answers": {
+        "A": "Badminton",
+        "B": "Tennis",
+        "C": "Golf"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who wrote the novel Moby-Dick?",
+      "answers": {
+        "A": "Nathaniel Hawthorne",
+        "B": "Walt Whitman",
+        "C": "Herman Melville"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Indian mathematical instrument used for astronomical calculations and timekeeping?",
+      "answers": {
+        "A": "Gnomon",
+        "B": "Abacus",
+        "C": "Astrolabe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which plant is used to produce the spice cinnamon?",
+      "answers": {
+        "A": "Nutmeg tree",
+        "B": "Clove tree",
+        "C": "Cinnamon tree"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gas is commonly required for the chemical reaction that produces bioluminescent light?",
+      "answers": {
+        "A": "Nitrogen",
+        "B": "Carbon dioxide",
+        "C": "Oxygen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the scientific sequence: proton, neutron, and ____ are the three main subatomic particles found in atoms.",
+      "answers": {
+        "A": "Electron",
+        "B": "Photon",
+        "C": "Neutrino"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country developed the traditional fermented drink called kvass?",
+      "answers": {
+        "A": "Russia",
+        "B": "Portugal",
+        "C": "Mexico"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who was the Egyptian queen whose reign was associated with Julius Caesar and Mark Antony?",
+      "answers": {
+        "A": "Nefertiti",
+        "B": "Cleopatra VII",
+        "C": "Hatshepsut"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I discovered the planet Uranus in 1781 and was originally a professional musician.",
+      "answers": {
+        "A": "William Herschel",
+        "B": "Johannes Kepler",
+        "C": "Edwin Hubble"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the average pressure at sea level in standard atmospheric conditions?",
+      "answers": {
+        "A": "1 atmosphere",
+        "B": "10 atmospheres",
+        "C": "0.01 atmospheres"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal can change the colour of its skin to communicate?",
+      "answers": {
+        "A": "Chameleon",
+        "B": "Hedgehog",
+        "C": "Meerkat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which emperor ordered the construction of a major defensive wall around Constantinople?",
+      "answers": {
+        "A": "Theodosius II",
+        "B": "Nero",
+        "C": "Tiberius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country invented the board game Go, traditionally known there as Weiqi?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "South Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer created the musical composition The Planets?",
+      "answers": {
+        "A": "Gustav Holst",
+        "B": "Edward Elgar",
+        "C": "Benjamin Britten"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which glaciers move slowly downhill under gravity?",
+      "answers": {
+        "A": "Glacial flow",
+        "B": "Abrasion",
+        "C": "Deposition"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A substance that speeds up a chemical reaction without being permanently consumed is called what?",
+      "answers": {
+        "A": "Catalyst",
+        "B": "Solvent",
+        "C": "Reactant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the largest number of confirmed natural satellites among the planets currently known?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal has a blue-coloured blood pigment called haemocyanin?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Tuna",
+        "C": "Horseshoe crab"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sedimentary rock is primarily composed of sand-sized grains?",
+      "answers": {
+        "A": "Shale",
+        "B": "Sandstone",
+        "C": "Limestone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In photography, what does the abbreviation ISO indicate?",
+      "answers": {
+        "A": "The camera sensor's sensitivity setting",
+        "B": "The lens focal length",
+        "C": "The shutter's maximum speed"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is named after the village of Ytterby in Sweden, a location associated with the discovery of several chemical elements?",
+      "answers": {
+        "A": "Yttrium",
+        "B": "Rhenium",
+        "C": "Hafnium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician introduced the concept of the imaginary unit i, defined as the square root of −1, into mathematical notation?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Isaac Newton",
+        "C": "Carl Friedrich Gauss"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What causes the Eiffel Tower to become slightly taller during hot summer weather?",
+      "answers": {
+        "A": "Increased air pressure",
+        "B": "Thermal expansion of iron",
+        "C": "Expansion of its foundations"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which particle has approximately the same mass as a proton but no electric charge?",
+      "answers": {
+        "A": "Neutron",
+        "B": "Electron",
+        "C": "Positron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many keys are there on a standard full-size computer keyboard layout with a numeric keypad?",
+      "answers": {
+        "A": "87",
+        "B": "104",
+        "C": "120"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure in Paris was originally constructed as the entrance arch to the 1889 World's Fair?",
+      "answers": {
+        "A": "Arc de Triomphe",
+        "B": "Eiffel Tower",
+        "C": "Panthéon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of a firewall?",
+      "answers": {
+        "A": "To increase screen brightness",
+        "B": "To monitor and control network traffic according to security rules",
+        "C": "To recover deleted photographs automatically"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chess piece is the only one that can move over other pieces?",
+      "answers": {
+        "A": "Knight",
+        "B": "Queen",
+        "C": "Bishop"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical branch concerned with networks of vertices and edges?",
+      "answers": {
+        "A": "Graph theory",
+        "B": "Number theory",
+        "C": "Set theory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Shakespeare tragedy involves a king dividing his kingdom among his daughters?",
+      "answers": {
+        "A": "King Lear",
+        "B": "Macbeth",
+        "C": "Timon of Athens"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What are lime clasts in ancient Roman mortar?",
+      "answers": {
+        "A": "Pieces of volcanic glass",
+        "B": "Calcium-rich inclusions within the mortar matrix",
+        "C": "Fragments of iron reinforcement"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek unit of measurement equivalent to the distance a person could walk in approximately one hour?",
+      "answers": {
+        "A": "Stadion",
+        "B": "Schoenus",
+        "C": "Parasang"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Around which years did Abbot Suger renovate the eastern end of the Abbey of Saint-Denis?",
+      "answers": {
+        "A": "1140–1144",
+        "B": "1250–1260",
+        "C": "1320–1330"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chess piece is generally assigned a value of 3 points?",
+      "answers": {
+        "A": "Knight",
+        "B": "Rook",
+        "C": "Queen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many pairs of legs do tardigrades typically possess?",
+      "answers": {
+        "A": "Three pairs",
+        "B": "Six pairs",
+        "C": "Four pairs"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who created the fictional character Tarzan?",
+      "answers": {
+        "A": "Rudyard Kipling",
+        "B": "Edgar Rice Burroughs",
+        "C": "Jack London"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the world's largest producer of tea?",
+      "answers": {
+        "A": "China",
+        "B": "India",
+        "C": "Sri Lanka"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which musical instrument has a mouthpiece, a slide and a long brass tube?",
+      "answers": {
+        "A": "Trombone",
+        "B": "Trumpet",
+        "C": "French horn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is primarily responsible for the reddish appearance of Mars?",
+      "answers": {
+        "A": "Copper",
+        "B": "Iron oxide",
+        "C": "Sulphur"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was a medieval Malian ruler whose pilgrimage to Mecca in 1324 became famous for the enormous quantities of gold I distributed.",
+      "answers": {
+        "A": "Sundiata Keita",
+        "B": "Mansa Musa",
+        "C": "Askia Muhammad"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous clock tower at the Palace of Westminster?",
+      "answers": {
+        "A": "Elizabeth Tower",
+        "B": "Victoria Tower",
+        "C": "Clock Tower"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous author created the character Long John Silver?",
+      "answers": {
+        "A": "Daniel Defoe",
+        "B": "Robert Louis Stevenson",
+        "C": "Jules Verne"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is embroidery?",
+      "answers": {
+        "A": "Decorating fabric with stitched designs",
+        "B": "Making yarn from raw fibers",
+        "C": "Removing color from cloth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author wrote The Name of the Rose, a historical murder mystery set in a medieval monastery?",
+      "answers": {
+        "A": "Italo Calvino",
+        "B": "Umberto Eco",
+        "C": "Primo Levi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country invented the board game Mahjong in its modern form?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "South Korea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical field studies the properties of integers and prime numbers?",
+      "answers": {
+        "A": "Topology",
+        "B": "Number theory",
+        "C": "Differential geometry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is 1 factorial equal to?",
+      "answers": {
+        "A": "0",
+        "B": "2",
+        "C": "1"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the chemical compound commonly known as laughing gas?",
+      "answers": {
+        "A": "Nitrogen dioxide",
+        "B": "Carbon monoxide",
+        "C": "Nitrous oxide"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mountain range separates France from Spain?",
+      "answers": {
+        "A": "The Alps",
+        "B": "The Pyrenees",
+        "C": "The Apennines"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which component of a camera controls how long the sensor is exposed to light?",
+      "answers": {
+        "A": "Shutter",
+        "B": "Aperture",
+        "C": "Viewfinder"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

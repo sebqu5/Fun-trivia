@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the name of the protein that gives human hair and nails their structural strength?",
+      "answers": {
+        "A": "Collagen",
+        "B": "Elastin",
+        "C": "Keratin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the only mammal capable of true sustained flight, rather than merely gliding?",
+      "answers": {
+        "A": "Flying squirrel",
+        "B": "Bat",
+        "C": "Colugo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which HTML element contains machine-readable or human-readable metadata about the document?",
+      "answers": {
+        "A": "<info>",
+        "B": "<data-head>",
+        "C": "<meta>"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the purpose of agricultural terraces in the mountainous Inca landscape?",
+      "answers": {
+        "A": "To provide platforms for constructing defensive towers",
+        "B": "To prevent sunlight from reaching crops",
+        "C": "To create level agricultural surfaces and reduce soil erosion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary purpose of a firewall in computer networking?",
+      "answers": {
+        "A": "Monitor and control network traffic",
+        "B": "Increase screen resolution",
+        "C": "Compress digital files"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which geological feature forms when a river deposits sediment at its mouth, creating branching channels?",
+      "answers": {
+        "A": "Delta",
+        "B": "Fjord",
+        "C": "Moraine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is budding in yeast?",
+      "answers": {
+        "A": "A process in which yeast cells form a smaller outgrowth that develops into a new cell",
+        "B": "The formation of mushroom caps",
+        "C": "The fusion of fungal roots with plants"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice is the most expensive by weight in many markets?",
+      "answers": {
+        "A": "Cardamom",
+        "B": "Saffron",
+        "C": "Cinnamon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which cooking herb is traditionally used in pesto alla Genovese?",
+      "answers": {
+        "A": "Parsley",
+        "B": "Basil",
+        "C": "Rosemary"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the ship that carried Charles Darwin on his famous scientific voyage?",
+      "answers": {
+        "A": "HMS Beagle",
+        "B": "HMS Victory",
+        "C": "HMS Endeavour"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the largest proven reserves of natural gas according to widely used international energy datasets?",
+      "answers": {
+        "A": "Russia",
+        "B": "Iran",
+        "C": "Qatar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient rock-cut churches of Petra?",
+      "answers": {
+        "A": "Egypt",
+        "B": "Jordan",
+        "C": "Saudi Arabia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chemical compound gives wasabi its characteristic pungent flavour?",
+      "answers": {
+        "A": "Capsaicin",
+        "B": "Piperine",
+        "C": "Allyl isothiocyanate"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main purpose of mycorrhizae in plant roots?",
+      "answers": {
+        "A": "To improve nutrient and water absorption through fungal partnerships",
+        "B": "To produce seeds",
+        "C": "To prevent photosynthesis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is glass frit?",
+      "answers": {
+        "A": "Crushed or granulated glass",
+        "B": "Molten metal",
+        "C": "Liquid silica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which biome is dominated by grasses and has relatively few trees because of environmental conditions?",
+      "answers": {
+        "A": "Grassland",
+        "B": "Tundra",
+        "C": "Coral reef"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek technique of throwing a discus?",
+      "answers": {
+        "A": "Pankration",
+        "B": "Discus throw",
+        "C": "Pankration wrestling"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the largest part of a flower?",
+      "answers": {
+        "A": "Stamen",
+        "B": "Petal",
+        "C": "Sepal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which empire built the extensive road network connecting Cusco with distant parts of its territory?",
+      "answers": {
+        "A": "Mongol Empire",
+        "B": "Inca Empire",
+        "C": "Ottoman Empire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure uses a central stone at its summit to lock an arch into position?",
+      "answers": {
+        "A": "Keystone",
+        "B": "Buttress",
+        "C": "Lintel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature was specifically designed to reduce wind resistance on traditional Japanese pagodas?",
+      "answers": {
+        "A": "Curved roofs and projecting eaves",
+        "B": "Solid stone exterior walls",
+        "C": "Underground foundations"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is glass commonly used for in optical lenses?",
+      "answers": {
+        "A": "Controlling the path of light through refraction",
+        "B": "Blocking all visible light",
+        "C": "Generating electricity without illumination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the moisture content of air?",
+      "answers": {
+        "A": "Hygrometer",
+        "B": "Altimeter",
+        "C": "Tachometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which philosophical principle, associated with William of Ockham, advises against multiplying explanations beyond necessity?",
+      "answers": {
+        "A": "Pascal's wager",
+        "B": "Occam's razor",
+        "C": "The categorical imperative"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the architectural feature that directs rainwater away from the edge of a roof?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Gutter",
+        "C": "Pediment"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main cause of ocean tides?",
+      "answers": {
+        "A": "The Moon's gravity",
+        "B": "Ocean currents",
+        "C": "Underwater volcanoes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Scottish garment worn as a skirt called?",
+      "answers": {
+        "A": "Poncho",
+        "B": "Kilt",
+        "C": "Tunic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation constructed the monumental city of Angkor Thom?",
+      "answers": {
+        "A": "Champa",
+        "B": "Srivijaya",
+        "C": "Khmer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the smallest independent country in continental Africa by land area?",
+      "answers": {
+        "A": "Lesotho",
+        "B": "The Gambia",
+        "C": "Eswatini"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's only constitutionally recognised co-principality, governed jointly by two co-princes?",
+      "answers": {
+        "A": "Monaco",
+        "B": "Andorra",
+        "C": "Liechtenstein"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous painter was known for his water lilies series?",
+      "answers": {
+        "A": "Claude Monet",
+        "B": "Edgar Degas",
+        "C": "Paul Cézanne"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal is capable of detecting electrical fields generated by its prey?",
+      "answers": {
+        "A": "Platypus",
+        "B": "Red fox",
+        "C": "Arctic hare"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is characteristic of Gothic cathedrals and helps distribute the outward thrust of vaulted roofs?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Doric column",
+        "C": "Corbelled arch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element has the chemical symbol Co?",
+      "answers": {
+        "A": "Copper",
+        "B": "Cobalt",
+        "C": "Chromium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which economic term describes the total value of goods and services produced within a country?",
+      "answers": {
+        "A": "Net national income",
+        "B": "Gross domestic product",
+        "C": "Balance of payments"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation built the ancient city of Tikal, located in present-day Guatemala?",
+      "answers": {
+        "A": "Aztec",
+        "B": "Maya",
+        "C": "Inca"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the imaginary line around which a planet spins?",
+      "answers": {
+        "A": "Axis",
+        "B": "Orbit",
+        "C": "Equator"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which city was the ancient library founded by the Ptolemaic dynasty?",
+      "answers": {
+        "A": "Alexandria",
+        "B": "Athens",
+        "C": "Pergamon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the standard abbreviation for the programming language used to style web pages?",
+      "answers": {
+        "A": "CSS",
+        "B": "XML",
+        "C": "JSON"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mythical singer attempted to rescue Eurydice from the underworld?",
+      "answers": {
+        "A": "Orpheus",
+        "B": "Jason",
+        "C": "Theseus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of a polygon with seventeen sides?",
+      "answers": {
+        "A": "Heptadecagon",
+        "B": "Hexadecagon",
+        "C": "Octadecagon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which is the smallest bone in the human body?",
+      "answers": {
+        "A": "Stapes",
+        "B": "Malleus",
+        "C": "Incus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a cloud at ground level commonly called?",
+      "answers": {
+        "A": "Mist",
+        "B": "Fog",
+        "C": "Dew"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the technical term for an animal that is active primarily at dawn and dusk?",
+      "answers": {
+        "A": "Nocturnal",
+        "B": "Diurnal",
+        "C": "Crepuscular"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the largest living species of turtle?",
+      "answers": {
+        "A": "Leatherback sea turtle",
+        "B": "Green sea turtle",
+        "C": "Loggerhead turtle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient structure was constructed to house the remains of Emperor Qin Shi Huang, guarded by thousands of terracotta soldiers?",
+      "answers": {
+        "A": "Mausoleum of the First Qin Emperor",
+        "B": "Temple of Heaven",
+        "C": "Forbidden City"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which painter is famous for the artwork Girl with a Pearl Earring?",
+      "answers": {
+        "A": "Rembrandt",
+        "B": "Johannes Vermeer",
+        "C": "Edvard Munch"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is known for its distinctive deep, buzzing sound and double reed?",
+      "answers": {
+        "A": "Bassoon",
+        "B": "Trumpet",
+        "C": "Flute"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice is made from the dried stigma of a crocus flower?",
+      "answers": {
+        "A": "Saffron",
+        "B": "Cumin",
+        "C": "Clove"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the protective coating found on the outside of many insect bodies?",
+      "answers": {
+        "A": "Chitinous exoskeleton",
+        "B": "Keratin layer",
+        "C": "Cartilage shell"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a liquid's boiling point increases when its pressure increases?",
+      "answers": {
+        "A": "Boiling-point elevation",
+        "B": "Freezing-point depression",
+        "C": "Evaporative cooling"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has a hexagonal-shaped storm at its north pole?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metal was historically used to make the first practical thermometers because of its uniform expansion with temperature?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Lead",
+        "C": "Copper"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Before becoming a modern symbol of computing, what was the original purpose of the Antikythera mechanism?",
+      "answers": {
+        "A": "Measuring earthquakes",
+        "B": "Predicting astronomical positions and eclipses",
+        "C": "Navigating ships using magnetic fields"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the abbreviation JPEG stand for?",
+      "answers": {
+        "A": "Joint Photographic Experts Group",
+        "B": "Java Picture Encoding Generator",
+        "C": "Justified Pixel Enhancement Graphics"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical branch concerned with networks and connections?",
+      "answers": {
+        "A": "Topology",
+        "B": "Graph theory",
+        "C": "Number theory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African country was formerly called the Gold Coast before gaining independence in 1957?",
+      "answers": {
+        "A": "Nigeria",
+        "B": "Ghana",
+        "C": "Sierra Leone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a computer's processor temporarily stores frequently accessed data?",
+      "answers": {
+        "A": "Power supply",
+        "B": "Motherboard",
+        "C": "Cache"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical property whereby changing the order of numbers does not change the result of addition?",
+      "answers": {
+        "A": "Associative property",
+        "B": "Commutative property",
+        "C": "Distributive property"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the only continent that lies in all four hemispheres?",
+      "answers": {
+        "A": "Asia",
+        "B": "South America",
+        "C": "Africa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the traditional Italian coffee dessert made with espresso and ice cream?",
+      "answers": {
+        "A": "Affogato",
+        "B": "Granita",
+        "C": "Gelato"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the most extensive known system of rings by visible size?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Jupiter",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which musical instrument has a standard arrangement of 88 keys?",
+      "answers": {
+        "A": "Harpsichord",
+        "B": "Modern full-size piano",
+        "C": "Organ"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal uses specialised organs called ampullae of Lorenzini to detect electrical fields?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Shark",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a plant cell is primarily responsible for storing water and maintaining internal pressure?",
+      "answers": {
+        "A": "Golgi apparatus",
+        "B": "Central vacuole",
+        "C": "Ribosome"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal can use polarized light patterns to help navigate?",
+      "answers": {
+        "A": "Honeybee",
+        "B": "Elephant",
+        "C": "Koala"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is known for its extremely hot surface despite not being closest to the Sun?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Mars",
+        "C": "Venus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Byzantine emperor issued important legislation concerning the silk industry and imperial textile privileges during the early tenth century?",
+      "answers": {
+        "A": "Leo VI",
+        "B": "Heraclius",
+        "C": "Alexios I Komnenos"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which philosopher developed the thought experiment known as the veil of ignorance?",
+      "answers": {
+        "A": "John Rawls",
+        "B": "Thomas Hobbes",
+        "C": "John Locke"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical theorem stating that there are infinitely many prime numbers?",
+      "answers": {
+        "A": "Euclid's theorem",
+        "B": "Pythagorean theorem",
+        "C": "Fermat's theorem"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a skewer in chess?",
+      "answers": {
+        "A": "An attack on a valuable piece that forces it to move and exposes another piece behind it",
+        "B": "A special pawn promotion",
+        "C": "A type of draw"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process through which fungi obtain nutrients by breaking down organic matter externally?",
+      "answers": {
+        "A": "Extracellular digestion",
+        "B": "Photosynthesis",
+        "C": "Nitrogen fixation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the reproductive structure that releases spores in many mushrooms called?",
+      "answers": {
+        "A": "Fruiting body",
+        "B": "Cell wall",
+        "C": "Rhizoid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous scientist was born in the same year that Galileo died, 1642?",
+      "answers": {
+        "A": "Isaac Newton",
+        "B": "Albert Einstein",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which light changes direction as it passes between materials of different optical densities?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Refraction",
+        "C": "Polarisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient philosopher is strongly associated with virtue ethics?",
+      "answers": {
+        "A": "Epicurus",
+        "B": "Zeno of Citium",
+        "C": "Aristotle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which philosopher wrote the work Being and Time?",
+      "answers": {
+        "A": "Martin Heidegger",
+        "B": "Jean-Paul Sartre",
+        "C": "Edmund Husserl"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why were portolan charts generally more detailed around coastlines than inland regions?",
+      "answers": {
+        "A": "They were primarily designed for maritime navigation",
+        "B": "Medieval cartographers were forbidden from mapping inland areas",
+        "C": "Inland regions were considered geographically unimportant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country invented the modern mechanical espresso machine?",
+      "answers": {
+        "A": "Italy",
+        "B": "France",
+        "C": "Austria"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which front occurs when a cold air mass advances and replaces warmer air?",
+      "answers": {
+        "A": "Warm front",
+        "B": "Occluded front",
+        "C": "Cold front"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who designed the famous geodesic dome associated with the United States Pavilion at Expo 67 in Montreal?",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Buckminster Fuller",
+        "C": "Le Corbusier"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known form of paper made from papyrus?",
+      "answers": {
+        "A": "Ancient Egyptians",
+        "B": "Ancient Greeks",
+        "C": "Ancient Romans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical branch dealing with shapes and their properties?",
+      "answers": {
+        "A": "Algebra",
+        "B": "Calculus",
+        "C": "Geometry"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of mirror can converge parallel incoming light rays?",
+      "answers": {
+        "A": "Concave mirror",
+        "B": "Convex mirror",
+        "C": "Plane mirror"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which medieval African empire became famous for the extraordinary wealth of its ruler, Mansa Musa?",
+      "answers": {
+        "A": "Mali Empire",
+        "B": "Songhai Empire",
+        "C": "Kingdom of Aksum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is an energy storage system used for?",
+      "answers": {
+        "A": "Storing energy for later use",
+        "B": "Eliminating all energy losses",
+        "C": "Preventing electricity generation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient archaeological site of Petra?",
+      "answers": {
+        "A": "Lebanon",
+        "B": "Jordan",
+        "C": "Syria"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher wrote Critique of Pure Reason?",
+      "answers": {
+        "A": "Georg Wilhelm Friedrich Hegel",
+        "B": "Immanuel Kant",
+        "C": "Arthur Schopenhauer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with inventing the modern game of badminton?",
+      "answers": {
+        "A": "England",
+        "B": "India",
+        "C": "China"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation is associated with some of the earliest archaeological evidence of beer production?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Aztecs",
+        "C": "Romans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who discovered the law of electromagnetic induction?",
+      "answers": {
+        "A": "James Clerk Maxwell",
+        "B": "Michael Faraday",
+        "C": "Isaac Newton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist is associated with the painting The Birth of Venus?",
+      "answers": {
+        "A": "Titian",
+        "B": "Sandro Botticelli",
+        "C": "Caravaggio"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does stellar metallicity mean in astronomy?",
+      "answers": {
+        "A": "The amount of iron in a star only",
+        "B": "The abundance of elements heavier than helium",
+        "C": "The hardness of a star's surface"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of financial institution primarily provides insurance against losses from specified risks?",
+      "answers": {
+        "A": "Insurance company",
+        "B": "Stock exchange",
+        "C": "Central bank"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which astronomical phenomenon occurs when a star's light is bent and magnified by the gravity of an object passing between it and Earth?",
+      "answers": {
+        "A": "Gravitational microlensing",
+        "B": "Solar flaring",
+        "C": "Doppler shifting"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ship type was commonly used by Vikings?",
+      "answers": {
+        "A": "Galleon",
+        "B": "Longship",
+        "C": "Clipper"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which programming concept allows a function to call itself?",
+      "answers": {
+        "A": "Recursion",
+        "B": "Inheritance",
+        "C": "Encapsulation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I formulated the three laws of planetary motion.",
+      "answers": {
+        "A": "Galileo Galilei",
+        "B": "Johannes Kepler",
+        "C": "Nicolaus Copernicus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the part of a bridge that supports the ends of the deck and connects them to the ground called?",
+      "answers": {
+        "A": "Pier",
+        "B": "Abutment",
+        "C": "Cable"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the sum of the interior angles of a triangle?",
+      "answers": {
+        "A": "180 degrees",
+        "B": "270 degrees",
+        "C": "360 degrees"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

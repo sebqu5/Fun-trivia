@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which type of teeth are primarily adapted for cutting food?",
+      "answers": {
+        "A": "Molars",
+        "B": "Premolars",
+        "C": "Incisors"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which equation represents the ideal gas law?",
+      "answers": {
+        "A": "F = ma",
+        "B": "PV = nRT",
+        "C": "E = mc²"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The point on Earth's surface directly above the origin of an earthquake is called the ______.",
+      "answers": {
+        "A": "Epicentre",
+        "B": "Focus",
+        "C": "Fault line"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the naturally occurring mineral form of calcium carbonate commonly found in limestone?",
+      "answers": {
+        "A": "Quartz",
+        "B": "Calcite",
+        "C": "Gypsum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In chess, what is the term for a situation in which a player has no legal moves but is not in check?",
+      "answers": {
+        "A": "En passant",
+        "B": "Zugzwang",
+        "C": "Stalemate"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the phrase: In chess, a position in which a player has no legal moves but is not in check is called ______.",
+      "answers": {
+        "A": "Checkmate",
+        "B": "Castling",
+        "C": "Stalemate"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural structure is designed to support a dome by transferring its weight onto a square room using triangular curved sections?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Cornice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a rotating region of fluid commonly called?",
+      "answers": {
+        "A": "Meniscus",
+        "B": "Vortex",
+        "C": "Plume"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The architectural feature that allows a dome to rest on a square room using curved triangular sections is called a ______.",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Cornice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is famous for being able to rotate its head up to approximately 270 degrees?",
+      "answers": {
+        "A": "Eagle",
+        "B": "Owl",
+        "C": "Flamingo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the famous orchestral work Finlandia?",
+      "answers": {
+        "A": "Jean Sibelius",
+        "B": "Edvard Grieg",
+        "C": "Carl Nielsen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is essential for the absorption of calcium and can be synthesised by human skin through sunlight exposure?",
+      "answers": {
+        "A": "Vitamin D",
+        "B": "Vitamin K",
+        "C": "Vitamin B12"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process through which certain animals shed their outer covering to grow?",
+      "answers": {
+        "A": "Budding",
+        "B": "Ecdysis",
+        "C": "Binary fission"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which city is home to the famous architectural landmark the Atomium?",
+      "answers": {
+        "A": "Brussels",
+        "B": "Amsterdam",
+        "C": "Luxembourg City"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why is nighttime stomatal opening advantageous for many desert plants?",
+      "answers": {
+        "A": "Cooler air generally reduces water loss",
+        "B": "There is more sunlight at night",
+        "C": "Photosynthesis stops permanently"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the principal purpose of a map projection?",
+      "answers": {
+        "A": "To represent the curved Earth's surface on a flat plane",
+        "B": "To calculate the age of mountains",
+        "C": "To measure atmospheric pressure"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country developed the first commercially successful instant noodles?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "South Korea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the sophisticated city of Petra?",
+      "answers": {
+        "A": "Phoenicians",
+        "B": "Romans",
+        "C": "Nabataeans"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country was the birthplace of the ancient Olympic Games?",
+      "answers": {
+        "A": "Greece",
+        "B": "Italy",
+        "C": "Turkey"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the dystopian novel We, published in the early twentieth century?",
+      "answers": {
+        "A": "Yevgeny Zamyatin",
+        "B": "Aldous Huxley",
+        "C": "George Orwell"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical method used to estimate an unknown value between two known data points?",
+      "answers": {
+        "A": "Extrapolation",
+        "B": "Regression",
+        "C": "Interpolation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the world's oldest continuously operating parliament, the Alþingi, established in 930?",
+      "answers": {
+        "A": "Iceland",
+        "B": "Norway",
+        "C": "Denmark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous spectral line is associated with hydrogen's H-alpha transition?",
+      "answers": {
+        "A": "A violet line at approximately 410 nanometres",
+        "B": "A blue line at approximately 486 nanometres",
+        "C": "A red line at approximately 656.3 nanometres"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where a sound's perceived pitch changes as its source moves relative to an observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Hall effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which plant is a traditional source of hemp fiber?",
+      "answers": {
+        "A": "Flax",
+        "B": "Cannabis",
+        "C": "Cotton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the architectural feature that transfers the weight of a dome onto supporting pillars using triangular curved sections?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Cornice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which river carved the Grand Canyon?",
+      "answers": {
+        "A": "Colorado River",
+        "B": "Rio Grande",
+        "C": "Columbia River"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the capital city of Japan?",
+      "answers": {
+        "A": "Kyoto",
+        "B": "Osaka",
+        "C": "Tokyo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What type of bridge has a roadway supported by cables attached directly to towers?",
+      "answers": {
+        "A": "Cable-stayed bridge",
+        "B": "Arch bridge",
+        "C": "Beam bridge"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Spanish dance associated with castanets?",
+      "answers": {
+        "A": "Flamenco",
+        "B": "Salsa",
+        "C": "Tango"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical constant is approximately equal to 1.414?",
+      "answers": {
+        "A": "Square root of 2",
+        "B": "Pi",
+        "C": "Euler's number"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which board game was originally invented by Elizabeth Magie in 1903 under the name The Landlord's Game?",
+      "answers": {
+        "A": "Risk",
+        "B": "Monopoly",
+        "C": "Cluedo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which international agreement regulates the movement of hazardous waste across national borders?",
+      "answers": {
+        "A": "Basel Convention",
+        "B": "Montreal Protocol",
+        "C": "Stockholm Convention"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which phenomenon causes a spoon to appear bent when placed in a glass of water?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Refraction",
+        "C": "Polarisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the world's largest rainforest?",
+      "answers": {
+        "A": "Amazon Rainforest",
+        "B": "Congo Rainforest",
+        "C": "Daintree Rainforest"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which order should these geological eras be arranged from oldest to youngest: Cenozoic, Mesozoic and Paleozoic?",
+      "answers": {
+        "A": "Mesozoic, Paleozoic, Cenozoic",
+        "B": "Paleozoic, Mesozoic, Cenozoic",
+        "C": "Cenozoic, Mesozoic, Paleozoic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous composer continued composing music after becoming profoundly deaf?",
+      "answers": {
+        "A": "Frédéric Chopin",
+        "B": "Ludwig van Beethoven",
+        "C": "Franz Schubert"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the programming technique that allows multiple tasks to make progress during overlapping periods?",
+      "answers": {
+        "A": "Concurrency",
+        "B": "Compilation",
+        "C": "Serialization"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal has the highest recorded blood pressure?",
+      "answers": {
+        "A": "Elephant",
+        "B": "Giraffe",
+        "C": "Blue whale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the samba?",
+      "answers": {
+        "A": "Brazil",
+        "B": "Cuba",
+        "C": "Argentina"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient writing system used by the Maya?",
+      "answers": {
+        "A": "Maya hieroglyphic script",
+        "B": "Cuneiform",
+        "C": "Linear B"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous landmark in Egypt has the body of a lion and the head of a human?",
+      "answers": {
+        "A": "Luxor Obelisk",
+        "B": "Temple of Karnak",
+        "C": "Great Sphinx of Giza"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the optical phenomenon responsible for the separation of white light into a spectrum when it passes through a prism?",
+      "answers": {
+        "A": "Reflection",
+        "B": "Dispersion",
+        "C": "Interference"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the geological phenomenon in which rocks appear to flow slowly under immense pressure and heat?",
+      "answers": {
+        "A": "Plastic deformation",
+        "B": "Erosion",
+        "C": "Crystallisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element makes up the largest proportion of Earth's atmosphere by volume?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Nitrogen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument family does the French horn belong to?",
+      "answers": {
+        "A": "Brass",
+        "B": "String",
+        "C": "Percussion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element has the atomic number 7?",
+      "answers": {
+        "A": "Nitrogen",
+        "B": "Oxygen",
+        "C": "Carbon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon of Neptune is notable for its retrograde orbit?",
+      "answers": {
+        "A": "Proteus",
+        "B": "Nereid",
+        "C": "Triton"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a triangle with all three sides equal called?",
+      "answers": {
+        "A": "Isosceles triangle",
+        "B": "Equilateral triangle",
+        "C": "Scalene triangle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the original purpose of the Bayeux Tapestry?",
+      "answers": {
+        "A": "To record the signing of Magna Carta",
+        "B": "To depict the Norman conquest of England",
+        "C": "To celebrate the coronation of Charlemagne"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What special power allowed a tribune to block certain official actions?",
+      "answers": {
+        "A": "Veto",
+        "B": "Imperium",
+        "C": "Triumph"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the normal pacemaker of the human heart?",
+      "answers": {
+        "A": "Atrioventricular node",
+        "B": "Sinoatrial node",
+        "C": "Purkinje fibers"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature has a radula, a ribbon-like feeding organ covered in tiny teeth?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Jellyfish",
+        "C": "Snail"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What can coprolites help paleontologists determine?",
+      "answers": {
+        "A": "The exact age of the universe",
+        "B": "The diet of ancient animals",
+        "C": "The chemical composition of earth's core"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer continued writing music despite becoming profoundly deaf?",
+      "answers": {
+        "A": "Frédéric Chopin",
+        "B": "Wolfgang Amadeus Mozart",
+        "C": "Ludwig van Beethoven"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the technique used in filmmaking to create the illusion of movement from a sequence of still images?",
+      "answers": {
+        "A": "Stop-motion animation",
+        "B": "Cross-cutting",
+        "C": "Match cutting"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which country did the tango dance originate?",
+      "answers": {
+        "A": "Spain",
+        "B": "Brazil",
+        "C": "Argentina"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which of these animals has the highest blood pressure?",
+      "answers": {
+        "A": "Giraffe",
+        "B": "Elephant",
+        "C": "Blue whale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are airplane windows fitted with a tiny hole in the inner pane?",
+      "answers": {
+        "A": "To prevent condensation on the outer glass",
+        "B": "To equalise pressure between the window panes",
+        "C": "To improve cabin ventilation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which deep-sea animal uses a luminous lure attached to its head to attract prey?",
+      "answers": {
+        "A": "Giant squid",
+        "B": "Oarfish",
+        "C": "Anglerfish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why are railway tracks laid with small gaps between sections in some traditional track designs?",
+      "answers": {
+        "A": "To reduce friction",
+        "B": "To improve drainage",
+        "C": "To allow for thermal expansion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Shakespeare tragedy features the character Banquo?",
+      "answers": {
+        "A": "Hamlet",
+        "B": "Macbeth",
+        "C": "Othello"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country was ruled by the Shogunate during much of the Edo period?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "South Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a legal agreement in which one party holds property for another's benefit?",
+      "answers": {
+        "A": "Trust",
+        "B": "Lien",
+        "C": "Lease"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which winged horse was associated with Bellerophon?",
+      "answers": {
+        "A": "Arion",
+        "B": "Pegasus",
+        "C": "Xanthos"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am a flightless bird native to New Zealand, known for having nostrils near the tip of my beak. What am I?",
+      "answers": {
+        "A": "Kiwi",
+        "B": "Emu",
+        "C": "Cassowary"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the principle of buoyancy?",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Galileo Galilei",
+        "C": "Blaise Pascal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the sophisticated city of Teotihuacan in central Mexico?",
+      "answers": {
+        "A": "The Teotihuacan civilisation",
+        "B": "The Inca civilisation",
+        "C": "The Olmec civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese art of repairing broken pottery using lacquer and powdered metal?",
+      "answers": {
+        "A": "Shibori",
+        "B": "Kintsugi",
+        "C": "Sashiko"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are many traditional Venetian buildings supported by wooden piles driven into the lagoon floor?",
+      "answers": {
+        "A": "To protect them from earthquakes",
+        "B": "To provide foundations in soft, waterlogged ground",
+        "C": "To prevent salt from entering the walls"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the tiny pores on leaves that regulate gas exchange?",
+      "answers": {
+        "A": "Lenticels",
+        "B": "Xylem",
+        "C": "Stomata"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who was the first person to circumnavigate the globe in a solo nonstop flight?",
+      "answers": {
+        "A": "Steve Fossett",
+        "B": "Wiley Post",
+        "C": "Charles Lindbergh"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a plant absorbs most water and minerals from the soil?",
+      "answers": {
+        "A": "Root hairs",
+        "B": "Stem",
+        "C": "Leaves"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the narrow sea passage connecting the Red Sea to the Gulf of Aden?",
+      "answers": {
+        "A": "Strait of Hormuz",
+        "B": "Bab-el-Mandeb",
+        "C": "Bosphorus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which deity became especially prominent as the patron god of Babylon?",
+      "answers": {
+        "A": "Marduk",
+        "B": "Enlil",
+        "C": "Shamash"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are wedge-shaped absorbers commonly used in anechoic chambers?",
+      "answers": {
+        "A": "They help absorb incoming sound over a broad range of frequencies",
+        "B": "They amplify reflected sound",
+        "C": "They generate ultrasonic waves"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is associated with the origins of the modern Olympic Games?",
+      "answers": {
+        "A": "Italy",
+        "B": "France",
+        "C": "Greece"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal played an important role as a pack animal in the Andes?",
+      "answers": {
+        "A": "Llama",
+        "B": "Camel",
+        "C": "Yak"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is named after the village of Ytterby in Sweden, a location associated with the discovery of several elements?",
+      "answers": {
+        "A": "Polonium",
+        "B": "Yttrium",
+        "C": "Neon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mineral is the main component of talcum powder?",
+      "answers": {
+        "A": "Talc",
+        "B": "Gypsum",
+        "C": "Mica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary biological function of mycorrhizal fungi?",
+      "answers": {
+        "A": "Helping plant roots absorb nutrients and water",
+        "B": "Producing oxygen through photosynthesis",
+        "C": "Preventing plant cells from dividing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these is an open-source operating system kernel?",
+      "answers": {
+        "A": "Linux",
+        "B": "Microsoft Word",
+        "C": "Adobe Photoshop"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "When do many CAM plants open their stomata?",
+      "answers": {
+        "A": "Only during midday",
+        "B": "Only during sunrise",
+        "C": "Primarily at night"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientific principle states that the pressure of a gas is inversely proportional to its volume at constant temperature?",
+      "answers": {
+        "A": "Boyle's law",
+        "B": "Charles's law",
+        "C": "Avogadro's law"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which city was the first modern Olympic Games held in 1896?",
+      "answers": {
+        "A": "Paris",
+        "B": "Athens",
+        "C": "London"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which aircraft did Charles Kingsford Smith famously fly across the Pacific?",
+      "answers": {
+        "A": "Southern Cross",
+        "B": "Southern Cloud",
+        "C": "Faith in Australia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic theory associated with creative destruction?",
+      "answers": {
+        "A": "Keynesian economics",
+        "B": "Schumpeterian economics",
+        "C": "Monetarism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has a hexagonal cloud pattern at its north pole?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In chess, which piece is the only one permitted to jump over other pieces during its ordinary movement?",
+      "answers": {
+        "A": "Knight",
+        "B": "Bishop",
+        "C": "Rook"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote the ballet 'The Rite of Spring', whose 1913 premiere caused a notorious audience reaction?",
+      "answers": {
+        "A": "Sergei Rachmaninoff",
+        "B": "Igor Stravinsky",
+        "C": "Claude Debussy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary role of ribosomes inside cells?",
+      "answers": {
+        "A": "Energy production",
+        "B": "DNA storage",
+        "C": "Protein synthesis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What mainly prevents a white dwarf from collapsing under its own gravity?",
+      "answers": {
+        "A": "Thermal combustion",
+        "B": "Electron degeneracy pressure",
+        "C": "Magnetic buoyancy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "At approximately what temperature can fluids emerging from some black smoker vents reach?",
+      "answers": {
+        "A": "400°C",
+        "B": "50°C",
+        "C": "100°C"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Italian dessert is made using coffee-soaked sponge fingers and mascarpone?",
+      "answers": {
+        "A": "Tiramisu",
+        "B": "Panna cotta",
+        "C": "Cannoli"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the Latin name for the concrete used extensively by ancient Roman builders?",
+      "answers": {
+        "A": "Opus caementicium",
+        "B": "Opus tessellatum",
+        "C": "Opus reticulatum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main ingredient of traditional Italian polenta?",
+      "answers": {
+        "A": "Cornmeal",
+        "B": "Wheat flour",
+        "C": "Semolina"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blues musician was born in Georgia and became an influential slide guitarist?",
+      "answers": {
+        "A": "Blind Willie McTell",
+        "B": "Robert Johnson",
+        "C": "Skip James"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is essential for healthy vision?",
+      "answers": {
+        "A": "Vitamin A",
+        "B": "Vitamin B12",
+        "C": "Vitamin K"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the enzyme that unwinds the DNA double helix during replication?",
+      "answers": {
+        "A": "Helicase",
+        "B": "Ligase",
+        "C": "Amylase"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the scientific term: The process by which plants release water vapour through their leaves is called ______.",
+      "answers": {
+        "A": "Transpiration",
+        "B": "Respiration",
+        "C": "Germination"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

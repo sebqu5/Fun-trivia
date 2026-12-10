@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which country is widely recognised as the birthplace of modern surfing?",
+      "answers": {
+        "A": "Hawaii",
+        "B": "Portugal",
+        "C": "Australia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for an organism that can produce its own light through a chemical reaction?",
+      "answers": {
+        "A": "Chemotroph",
+        "B": "Bioluminescent organism",
+        "C": "Autotroph"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What happens to the period of a simple pendulum when its length increases?",
+      "answers": {
+        "A": "The period decreases",
+        "B": "The period becomes zero",
+        "C": "The period increases"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous explorer reached the South Pole first in December 1911?",
+      "answers": {
+        "A": "Robert Falcon Scott",
+        "B": "Ernest Shackleton",
+        "C": "Roald Amundsen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which moon of Jupiter is famous for its active volcanoes and intense tidal heating?",
+      "answers": {
+        "A": "Europa",
+        "B": "Ganymede",
+        "C": "Io"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which invention enabled humans to travel rapidly between distant locations using powered flight?",
+      "answers": {
+        "A": "Airplane",
+        "B": "Telegraph",
+        "C": "Printing press"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for an animal that is active mainly during the daytime?",
+      "answers": {
+        "A": "Crepuscular",
+        "B": "Nocturnal",
+        "C": "Diurnal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country was the birthplace of the Renaissance artist Leonardo da Vinci?",
+      "answers": {
+        "A": "France",
+        "B": "Italy",
+        "C": "Spain"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the longest side of a right-angled triangle?",
+      "answers": {
+        "A": "Hypotenuse",
+        "B": "Adjacent",
+        "C": "Opposite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which particle in an atom carries a negative electrical charge?",
+      "answers": {
+        "A": "Electron",
+        "B": "Proton",
+        "C": "Neutron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote the 'New World Symphony'?",
+      "answers": {
+        "A": "Antonín Dvořák",
+        "B": "Bedřich Smetana",
+        "C": "Leoš Janáček"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the longest-running annual international film festival, founded in 1932?",
+      "answers": {
+        "A": "Cannes Film Festival",
+        "B": "Berlin International Film Festival",
+        "C": "Venice Film Festival"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which physical law states that the induced electromotive force in a circuit is proportional to the rate of change of magnetic flux?",
+      "answers": {
+        "A": "Faraday's law",
+        "B": "Ohm's law",
+        "C": "Coulomb's law"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which renewable energy technology uses underground heat?",
+      "answers": {
+        "A": "Tidal power",
+        "B": "Wind power",
+        "C": "Geothermal energy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the statistical measure representing the middle value in an ordered dataset?",
+      "answers": {
+        "A": "Mean",
+        "B": "Mode",
+        "C": "Median"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why can low-frequency sounds often bend around obstacles more effectively than high-frequency sounds?",
+      "answers": {
+        "A": "Their wavelengths are generally longer",
+        "B": "They always travel faster",
+        "C": "They have no wave properties"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous scientist published On the Origin of Species in 1859?",
+      "answers": {
+        "A": "Gregor Mendel",
+        "B": "Charles Darwin",
+        "C": "Alfred Russel Wallace"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is woodblock printing?",
+      "answers": {
+        "A": "Printing directly from carved wooden blocks",
+        "B": "Printing only on wooden sheets",
+        "C": "Engraving letters into metal plates"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a proposition in logic?",
+      "answers": {
+        "A": "A statement that can be true or false",
+        "B": "A question with no answer",
+        "C": "A command or request"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the process by which plants make their own food?",
+      "answers": {
+        "A": "Respiration",
+        "B": "Photosynthesis",
+        "C": "Fermentation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process in which a cell engulfs and digests solid particles?",
+      "answers": {
+        "A": "Osmosis",
+        "B": "Exocytosis",
+        "C": "Phagocytosis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which painter created the artwork A Sunday Afternoon on the Island of La Grande Jatte?",
+      "answers": {
+        "A": "Paul Cézanne",
+        "B": "Henri de Toulouse-Lautrec",
+        "C": "Georges Seurat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the first artificial satellite launched by the Soviet Union in 1957?",
+      "answers": {
+        "A": "Sputnik 1",
+        "B": "Luna 2",
+        "C": "Vostok 1"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Roman structure commemorates the conquest of Jerusalem under Emperor Titus?",
+      "answers": {
+        "A": "Arch of Titus",
+        "B": "Arch of Septimius Severus",
+        "C": "Arch of Trajan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary purpose of the myelin sheath surrounding certain nerve fibres?",
+      "answers": {
+        "A": "To accelerate nerve impulses",
+        "B": "To produce hormones",
+        "C": "To store glucose"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the longest year?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who directed the film Jaws?",
+      "answers": {
+        "A": "James Cameron",
+        "B": "George Lucas",
+        "C": "Steven Spielberg"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many pairs of wings do most adult insects with wings have?",
+      "answers": {
+        "A": "One pair",
+        "B": "Two pairs",
+        "C": "Three pairs"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the architectural technique of constructing a dome using interlocking arches?",
+      "answers": {
+        "A": "Corbelling",
+        "B": "Trabeation",
+        "C": "Entasis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the Villa Savoye near Paris?",
+      "answers": {
+        "A": "Le Corbusier",
+        "B": "Frank Gehry",
+        "C": "I. M. Pei"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure is designed to carry the thrust of a vaulted ceiling outward and downward?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Doric column",
+        "C": "Pediment"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physicist proposed the concept of the expanding universe through his work on general relativity?",
+      "answers": {
+        "A": "Max Planck",
+        "B": "Georges Lemaître",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a car travels 150 kilometres in 2.5 hours, what is its average speed?",
+      "answers": {
+        "A": "60 km/h",
+        "B": "65 km/h",
+        "C": "75 km/h"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral is famous for its excellent cleavage into flat sheets?",
+      "answers": {
+        "A": "Mica",
+        "B": "Diamond",
+        "C": "Garnet"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient rock-hewn city of Lalibela?",
+      "answers": {
+        "A": "Kenya",
+        "B": "Ethiopia",
+        "C": "Tanzania"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird lays the largest egg relative to its own body size?",
+      "answers": {
+        "A": "Kiwi",
+        "B": "Ostrich",
+        "C": "Albatross"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the astronomical significance of an equinox?",
+      "answers": {
+        "A": "The Earth is closest to the Sun",
+        "B": "The Moon completely blocks the Sun",
+        "C": "The Sun crosses the celestial equator, producing approximately equal day and night lengths"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which author introduced the fictional detective Hercule Poirot?",
+      "answers": {
+        "A": "Dorothy L. Sayers",
+        "B": "Agatha Christie",
+        "C": "Ngaio Marsh"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical theorem states that no three positive integers can satisfy a certain equation involving powers greater than two?",
+      "answers": {
+        "A": "Fermat's Last Theorem",
+        "B": "Euler's theorem",
+        "C": "Goldbach's conjecture"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is often called the father of the modern computer?",
+      "answers": {
+        "A": "Charles Babbage",
+        "B": "John von Neumann",
+        "C": "Claude Shannon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which enzyme adds nucleotides to a growing DNA strand?",
+      "answers": {
+        "A": "DNA polymerase",
+        "B": "Helicase",
+        "C": "Amylase"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sequence represents complete metamorphosis?",
+      "answers": {
+        "A": "Egg, nymph, adult",
+        "B": "Egg, larva, pupa, adult",
+        "C": "Egg, pupa, nymph, adult"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the world's earliest known large-scale urban drainage systems at Mohenjo-daro?",
+      "answers": {
+        "A": "Indus Valley Civilisation",
+        "B": "Minoan Civilisation",
+        "C": "Sumerian Civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Greek historian is commonly described as the father of history?",
+      "answers": {
+        "A": "Thucydides",
+        "B": "Herodotus",
+        "C": "Xenophon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist developed the first widely recognised theory of continental drift?",
+      "answers": {
+        "A": "Alfred Wegener",
+        "B": "Charles Darwin",
+        "C": "James Hutton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which tundra predator is known for storing food and changing coat color?",
+      "answers": {
+        "A": "Arctic fox",
+        "B": "Polar bear",
+        "C": "Snowy owl"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which astronomical phenomenon occurs when a massive object bends light from a distant galaxy, creating distorted or multiple images?",
+      "answers": {
+        "A": "Gravitational lensing",
+        "B": "Solar diffraction",
+        "C": "Cosmic refraction"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spacecraft was the first to land successfully on the Moon?",
+      "answers": {
+        "A": "Apollo 11",
+        "B": "Luna 2",
+        "C": "Luna 9"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the famous geographical description: The Danube River flows into the ______ Sea.",
+      "answers": {
+        "A": "Baltic",
+        "B": "Black",
+        "C": "Adriatic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What microscopic organisms live symbiotically within many reef-building corals?",
+      "answers": {
+        "A": "Diatoms",
+        "B": "Foraminifera",
+        "C": "Dinoflagellates"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architect designed the famous Barcelona Pavilion for the 1929 International Exposition?",
+      "answers": {
+        "A": "Ludwig Mies van der Rohe",
+        "B": "Walter Gropius",
+        "C": "Frank Lloyd Wright"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which opera features the character Carmen?",
+      "answers": {
+        "A": "Tosca",
+        "B": "Aida",
+        "C": "Carmen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which literary movement is associated with authors such as André Breton and automatic writing?",
+      "answers": {
+        "A": "Existentialism",
+        "B": "Surrealism",
+        "C": "Naturalism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the mathematical field concerned with networks and connections between objects?",
+      "answers": {
+        "A": "Graph theory",
+        "B": "Number theory",
+        "C": "Calculus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the architectural term for a triangular upper section above a classical building's entrance?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Pilaster",
+        "C": "Pediment"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What type of fluid is assumed to have zero viscosity?",
+      "answers": {
+        "A": "Newtonian fluid",
+        "B": "Ideal fluid",
+        "C": "Non-Newtonian fluid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which river flows through Egypt and empties into the Mediterranean Sea?",
+      "answers": {
+        "A": "Congo",
+        "B": "Nile",
+        "C": "Zambezi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which certain deep-sea fish produce their own light?",
+      "answers": {
+        "A": "Bioluminescence",
+        "B": "Fluorescence",
+        "C": "Phosphorescence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I was a British mathematician who helped develop the theoretical foundations of modern computing and proposed a famous test of machine intelligence. Who am I?",
+      "answers": {
+        "A": "Alan Turing",
+        "B": "John von Neumann",
+        "C": "Blaise Pascal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spacecraft was the first to land successfully on a comet?",
+      "answers": {
+        "A": "Voyager 1",
+        "B": "Hayabusa2",
+        "C": "Philae"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which a metal is coated with a thin layer of zinc to prevent corrosion?",
+      "answers": {
+        "A": "Anodising",
+        "B": "Electrolysis",
+        "C": "Galvanisation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the primary purpose of the ancient Inca road network known as the Qhapaq Ñan?",
+      "answers": {
+        "A": "Connecting coastal fishing settlements",
+        "B": "Facilitating communication, administration and transport across the empire",
+        "C": "Providing routes exclusively for religious pilgrimages"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who wrote the novel The Left Hand of Darkness?",
+      "answers": {
+        "A": "Octavia Butler",
+        "B": "Philip K. Dick",
+        "C": "Ursula K. Le Guin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has the most prominent system of rings in the Solar System?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the orchestral work 'Boléro' in 1928?",
+      "answers": {
+        "A": "Maurice Ravel",
+        "B": "Claude Debussy",
+        "C": "Camille Saint-Saëns"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which empire used quipu, a system of knotted cords, to record numerical information?",
+      "answers": {
+        "A": "Inca Empire",
+        "B": "Roman Empire",
+        "C": "Mongol Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist is credited with discovering the neutron in 1932?",
+      "answers": {
+        "A": "James Chadwick",
+        "B": "Ernest Rutherford",
+        "C": "J. J. Thomson"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Turkish dish made from thin layers of pastry and cheese called?",
+      "answers": {
+        "A": "Kebab",
+        "B": "Dolma",
+        "C": "Börek"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of Sherlock Holmes's companion?",
+      "answers": {
+        "A": "Hercule Poirot",
+        "B": "Inspector Morse",
+        "C": "Dr Watson"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient trade route connecting China with regions of Central Asia and beyond?",
+      "answers": {
+        "A": "Amber Road",
+        "B": "Silk Road",
+        "C": "Spice Route"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who developed the first successful polio vaccine introduced in 1955?",
+      "answers": {
+        "A": "Albert Sabin",
+        "B": "Jonas Salk",
+        "C": "Alexander Fleming"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which island is home to the prehistoric stone settlement of Skara Brae?",
+      "answers": {
+        "A": "Isle of Skye",
+        "B": "Mainland, Orkney",
+        "C": "Isle of Man"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which branch of mathematics studies data collection, analysis and interpretation?",
+      "answers": {
+        "A": "Statistics",
+        "B": "Trigonometry",
+        "C": "Topology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical term describes a number divisible only by itself and one?",
+      "answers": {
+        "A": "Composite number",
+        "B": "Prime number",
+        "C": "Integer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the traditional Hawaiian greeting commonly used to welcome visitors?",
+      "answers": {
+        "A": "Aloha",
+        "B": "Mahalo",
+        "C": "Kia ora"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "If a clock gains five minutes every hour, how many minutes will it gain over 12 hours?",
+      "answers": {
+        "A": "60 minutes",
+        "B": "50 minutes",
+        "C": "72 minutes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What type of deformation occurs when a material is twisted?",
+      "answers": {
+        "A": "Compression",
+        "B": "Bending",
+        "C": "Torsion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many chromosomes are normally present in a human somatic cell?",
+      "answers": {
+        "A": "44",
+        "B": "48",
+        "C": "46"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the ancient city of Bagan, famous for its thousands of Buddhist temples and pagodas?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Myanmar",
+        "C": "Thailand"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the ancient temple of Borobudur?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Indonesia",
+        "C": "Vietnam"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the Rh factor commonly referring to in blood typing?",
+      "answers": {
+        "A": "The amount of hemoglobin",
+        "B": "The number of platelets",
+        "C": "The presence or absence of the D antigen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which protein is a major component of connective tissues such as tendons and ligaments?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Collagen",
+        "C": "Hemoglobin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which programming language was created by Brendan Eich?",
+      "answers": {
+        "A": "PHP",
+        "B": "JavaScript",
+        "C": "Swift"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature is typically a narrow, tall window topped with a pointed arch?",
+      "answers": {
+        "A": "Oculus",
+        "B": "Rose window",
+        "C": "Lancet window"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where two celestial objects appear close together in the sky from Earth's perspective?",
+      "answers": {
+        "A": "Eclipse",
+        "B": "Occultation",
+        "C": "Conjunction"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the world's largest desert?",
+      "answers": {
+        "A": "Sahara Desert",
+        "B": "Antarctic Desert",
+        "C": "Arabian Desert"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which microscopic animal is famous for surviving extreme conditions, including exposure to the vacuum of space in experiments?",
+      "answers": {
+        "A": "Rotifer",
+        "B": "Tardigrade",
+        "C": "Nematode"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the pigment responsible for the red colour of many flowering plants?",
+      "answers": {
+        "A": "Anthocyanin",
+        "B": "Chlorophyll",
+        "C": "Carotene"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which British monarch was on the throne during the Spanish Armada's attempted invasion of England in 1588?",
+      "answers": {
+        "A": "Elizabeth I",
+        "B": "Mary I",
+        "C": "James I"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature allows a dome to rest on a square room by bridging its corners?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Flying buttress",
+        "C": "Corbel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who discovered the first pulsar in 1967?",
+      "answers": {
+        "A": "Jocelyn Bell Burnell",
+        "B": "Carl Sagan",
+        "C": "Edwin Hubble"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is consolidation in memory?",
+      "answers": {
+        "A": "The process by which a memory becomes more stable over time",
+        "B": "The complete deletion of a memory",
+        "C": "The conversion of memories into reflexes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese island famous for its large population of free-roaming deer in Nara Park?",
+      "answers": {
+        "A": "Hokkaido",
+        "B": "Okinawa",
+        "C": "Honshu"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is credited with creating the sport of capoeira?",
+      "answers": {
+        "A": "Portugal",
+        "B": "Brazil",
+        "C": "Angola"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known to possess the strongest bite force among living mammals?",
+      "answers": {
+        "A": "Lion",
+        "B": "Hippopotamus",
+        "C": "Spotted hyena"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is palygorskite?",
+      "answers": {
+        "A": "A volcanic glass",
+        "B": "A metallic mineral",
+        "C": "A fibrous clay mineral"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metal is primarily used in the manufacture of galvanised steel?",
+      "answers": {
+        "A": "Zinc",
+        "B": "Nickel",
+        "C": "Chromium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician invented the mathematical symbol for infinity (∞)?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "John Wallis",
+        "C": "Gottfried Leibniz"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was an Italian physicist who invented the barometer in the 17th century.",
+      "answers": {
+        "A": "Galileo Galilei",
+        "B": "Alessandro Volta",
+        "C": "Evangelista Torricelli"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why are meteorites relatively easy to recognize on Antarctic ice in some regions?",
+      "answers": {
+        "A": "Dark meteorites can contrast strongly with clean ice",
+        "B": "Meteorites become magnetic only in Antarctica",
+        "C": "Ice chemically creates meteorites"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

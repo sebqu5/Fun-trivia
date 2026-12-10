@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which sea is bordered by Saudi Arabia, Jordan, Israel, Egypt, Sudan, Eritrea and Yemen?",
+      "answers": {
+        "A": "Red Sea",
+        "B": "Arabian Sea",
+        "C": "Mediterranean Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician was born in Königsberg and developed a proof concerning the impossibility of crossing all seven bridges of the city exactly once?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Carl Friedrich Gauss",
+        "C": "Pierre-Simon Laplace"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the boundary between Earth's atmosphere and outer space commonly used by international aviation and astronautics organisations?",
+      "answers": {
+        "A": "Chandrasekhar limit",
+        "B": "Kármán line",
+        "C": "Roche limit"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the ancient city of Angkor Wat?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Cambodia",
+        "C": "Vietnam"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which year did the eruption of Mount Tambora cause the global climate disruption known as the Year Without a Summer?",
+      "answers": {
+        "A": "1783",
+        "B": "1815",
+        "C": "1883"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which equation describes the relationship between the refractive indices and angles in Snell's law?",
+      "answers": {
+        "A": "F = ma",
+        "B": "E = mc²",
+        "C": "n₁ sin θ₁ = n₂ sin θ₂"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which physicist introduced the concept of the photon?",
+      "answers": {
+        "A": "Albert Einstein",
+        "B": "Erwin Schrödinger",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the largest number of islands in the world?",
+      "answers": {
+        "A": "Sweden",
+        "B": "Indonesia",
+        "C": "Philippines"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In economics, what is the term for a market dominated by a small number of large firms?",
+      "answers": {
+        "A": "Oligopoly",
+        "B": "Monopoly",
+        "C": "Monopsony"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a stage wash?",
+      "answers": {
+        "A": "A method of cleaning the stage",
+        "B": "Broad, even illumination across an area of the stage",
+        "C": "A type of theatrical makeup"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the specialised light-producing structure found in many bioluminescent marine animals called?",
+      "answers": {
+        "A": "Otolith",
+        "B": "Photophore",
+        "C": "Operculum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Roman road connected Rome with the port city of Brundisium?",
+      "answers": {
+        "A": "Via Flaminia",
+        "B": "Via Appia",
+        "C": "Via Aurelia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the first artificial object to enter interstellar space?",
+      "answers": {
+        "A": "Pioneer 11",
+        "B": "Voyager 1",
+        "C": "New Horizons"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the gradual movement of a glacier downhill under the influence of gravity?",
+      "answers": {
+        "A": "Glacial flow",
+        "B": "Sublimation",
+        "C": "Condensation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why do leaves generally change colour in autumn in temperate climates?",
+      "answers": {
+        "A": "Chlorophyll breaks down, revealing other pigments",
+        "B": "Leaves absorb more oxygen",
+        "C": "The roots produce red dye"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a white dwarf primarily composed of in many typical cases?",
+      "answers": {
+        "A": "Carbon and oxygen",
+        "B": "Hydrogen and nitrogen",
+        "C": "Iron and nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a counterexample in logic?",
+      "answers": {
+        "A": "An example that demonstrates that a universal claim is false",
+        "B": "An example that proves every claim is true",
+        "C": "A conclusion that repeats a premise"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the main function of the enlarged claw on Velociraptor's second toe?",
+      "answers": {
+        "A": "A specialized feeding or combat claw",
+        "B": "A swimming paddle",
+        "C": "A digging shovel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the galaxy closest in size to the Milky Way?",
+      "answers": {
+        "A": "Whirlpool Galaxy",
+        "B": "Andromeda Galaxy",
+        "C": "Sombrero Galaxy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a parent body in meteorite science?",
+      "answers": {
+        "A": "The asteroid, planet, or other body from which a meteorite originated",
+        "B": "The first person to discover a meteorite",
+        "C": "The atmospheric layer that burns a meteorite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fish is particularly well known for scraping algae from coral reef surfaces?",
+      "answers": {
+        "A": "Clownfish",
+        "B": "Barracuda",
+        "C": "Parrotfish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous scientist formulated the three laws of motion?",
+      "answers": {
+        "A": "Isaac Newton",
+        "B": "Albert Einstein",
+        "C": "Galileo Galilei"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal can change its texture and colour rapidly using specialised skin cells?",
+      "answers": {
+        "A": "Cuttlefish",
+        "B": "Manatee",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is the birthplace of the traditional dish tom yum?",
+      "answers": {
+        "A": "Vietnam",
+        "B": "Thailand",
+        "C": "Cambodia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which warm current flows northward along the east coast of Japan?",
+      "answers": {
+        "A": "Oyashio Current",
+        "B": "Kuroshio Current",
+        "C": "California Current"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the small bone in the human ear that is commonly called the stirrup?",
+      "answers": {
+        "A": "Incus",
+        "B": "Malleus",
+        "C": "Stapes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient Greek historian wrote the account of the Peloponnesian War?",
+      "answers": {
+        "A": "Thucydides",
+        "B": "Herodotus",
+        "C": "Plutarch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon in our solar system has active cryovolcanoes that erupt icy material?",
+      "answers": {
+        "A": "Phobos",
+        "B": "Callisto",
+        "C": "Enceladus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the phrase: The Japanese art of repairing broken pottery with lacquer mixed with powdered gold is known as ____.",
+      "answers": {
+        "A": "Origami",
+        "B": "Kintsugi",
+        "C": "Ikebana"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of cloud is commonly associated with thunderstorms and anvil-shaped tops?",
+      "answers": {
+        "A": "Cirrus",
+        "B": "Cumulonimbus",
+        "C": "Stratus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mammal has the lowest body temperature among commonly studied placental mammals?",
+      "answers": {
+        "A": "Arctic ground squirrel",
+        "B": "Polar bear",
+        "C": "Snow leopard"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient writing system used wedge-shaped impressions pressed into clay?",
+      "answers": {
+        "A": "Hieroglyphs",
+        "B": "Cuneiform",
+        "C": "Runes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which author wrote the novel The Master and Commander?",
+      "answers": {
+        "A": "C. S. Forester",
+        "B": "Patrick O'Brian",
+        "C": "Joseph Conrad"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the phrase: A word that has the opposite meaning of another word is called an ______.",
+      "answers": {
+        "A": "Antonym",
+        "B": "Acronym",
+        "C": "Eponym"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the scientific field concerned with the classification of organisms?",
+      "answers": {
+        "A": "Taxonomy",
+        "B": "Ecology",
+        "C": "Physiology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which feature often rises above the crossing of a cathedral?",
+      "answers": {
+        "A": "A tower or spire",
+        "B": "A moat",
+        "C": "A colonnade"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which process creates many elements heavier than iron in extreme astrophysical environments?",
+      "answers": {
+        "A": "Rapid neutron capture",
+        "B": "Water evaporation",
+        "C": "Chemical oxidation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which painter is associated with the technique known as pointillism?",
+      "answers": {
+        "A": "Paul Cézanne",
+        "B": "Georges Seurat",
+        "C": "Edgar Degas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is traditionally associated with the invention of the mechanical clock escapement?",
+      "answers": {
+        "A": "Italy",
+        "B": "France",
+        "C": "China"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the birthplace of the Bauhaus design movement?",
+      "answers": {
+        "A": "Germany",
+        "B": "Austria",
+        "C": "Netherlands"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is the only known living member of the family Ailuridae?",
+      "answers": {
+        "A": "Red panda",
+        "B": "Giant panda",
+        "C": "Raccoon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is famous for pioneering improvements to early microscopes and observing microorganisms?",
+      "answers": {
+        "A": "Antonie van Leeuwenhoek",
+        "B": "Robert Fulton",
+        "C": "James Watt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is known for storing food in tree bark and retrieving it months later?",
+      "answers": {
+        "A": "Robin",
+        "B": "Clark's nutcracker",
+        "C": "Flamingo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spacecraft made the first close flyby of Pluto in 2015?",
+      "answers": {
+        "A": "New Horizons",
+        "B": "Voyager 2",
+        "C": "Pioneer 10"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many faces does a dodecahedron have?",
+      "answers": {
+        "A": "10",
+        "B": "12",
+        "C": "20"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the human respiratory system contains the tiny air sacs where oxygen and carbon dioxide are exchanged?",
+      "answers": {
+        "A": "Bronchi",
+        "B": "Alveoli",
+        "C": "Trachea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The change of a substance directly from solid to gas is called ____.",
+      "answers": {
+        "A": "Condensation",
+        "B": "Sublimation",
+        "C": "Deposition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which painter created the artwork Guernica?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "Joan Miró",
+        "C": "Pablo Picasso"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the legal document that establishes the fundamental laws of a state?",
+      "answers": {
+        "A": "Manifesto",
+        "B": "Constitution",
+        "C": "Treaty"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is carrying capacity?",
+      "answers": {
+        "A": "The maximum population size an environment can sustain over time under given conditions",
+        "B": "The number of species that can fly",
+        "C": "The total number of predators in a biome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal lays eggs despite being classified as a mammal?",
+      "answers": {
+        "A": "Platypus",
+        "B": "Koala",
+        "C": "Armadillo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is used in many modern fire suppression systems because it displaces oxygen?",
+      "answers": {
+        "A": "Carbon dioxide",
+        "B": "Hydrogen",
+        "C": "Ozone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who developed the concept of natural selection independently of Charles Darwin?",
+      "answers": {
+        "A": "Alfred Russel Wallace",
+        "B": "Gregor Mendel",
+        "C": "Thomas Huxley"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is primarily used in the manufacture of traditional solder-free electrical wiring because of its high conductivity?",
+      "answers": {
+        "A": "Copper",
+        "B": "Lead",
+        "C": "Nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organelle contains enzymes responsible for breaking down cellular waste?",
+      "answers": {
+        "A": "Lysosome",
+        "B": "Ribosome",
+        "C": "Centrosome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a bridge designed primarily for people walking or cycling called?",
+      "answers": {
+        "A": "Pedestrian bridge",
+        "B": "Rail bridge",
+        "C": "Viaduct"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the writing system used by ancient Egyptians?",
+      "answers": {
+        "A": "Hieroglyphs",
+        "B": "Cuneiform",
+        "C": "Linear B"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The chemical element with the symbol W is called ______.",
+      "answers": {
+        "A": "Vanadium",
+        "B": "Tungsten",
+        "C": "Tantalum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the printing technique in which an image is carved into a surface and transferred onto paper?",
+      "answers": {
+        "A": "Lithography",
+        "B": "Woodcut",
+        "C": "Screen printing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese folding-paper art?",
+      "answers": {
+        "A": "Ikebana",
+        "B": "Kintsugi",
+        "C": "Origami"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What do many bivalves use to obtain food from water?",
+      "answers": {
+        "A": "Filter feeding",
+        "B": "Venom injection",
+        "C": "Radula scraping"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic situation where a market is dominated by a small number of competing firms?",
+      "answers": {
+        "A": "Monopoly",
+        "B": "Oligopoly",
+        "C": "Perfect competition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organelle is responsible for assembling proteins by translating messenger RNA?",
+      "answers": {
+        "A": "Ribosome",
+        "B": "Lysosome",
+        "C": "Peroxisome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which writing system was developed in ancient Mesopotamia?",
+      "answers": {
+        "A": "Hieroglyphics",
+        "B": "Linear B",
+        "C": "Cuneiform"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sport features the terms strike, spare and gutter?",
+      "answers": {
+        "A": "Bowling",
+        "B": "Baseball",
+        "C": "Cricket"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional name of the Ethiopian coffee ceremony?",
+      "answers": {
+        "A": "Jebena buna",
+        "B": "Chanoyu",
+        "C": "Mateada"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the principal language spoken in the Brazilian state of Amazonas?",
+      "answers": {
+        "A": "Portuguese",
+        "B": "Spanish",
+        "C": "French"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language was Don Quixote originally written in?",
+      "answers": {
+        "A": "Portuguese",
+        "B": "Italian",
+        "C": "Spanish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is commensalism?",
+      "answers": {
+        "A": "One species benefits while the other is generally unaffected",
+        "B": "Both species are harmed",
+        "C": "Both species compete for exactly the same resource"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Shakespeare play is set partly in the fictional Forest of Arden?",
+      "answers": {
+        "A": "As You Like It",
+        "B": "King Lear",
+        "C": "Julius Caesar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chemical pulping process is widely used in modern paper manufacturing?",
+      "answers": {
+        "A": "Haber process",
+        "B": "Contact process",
+        "C": "Kraft process"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the legal concept that requires a person to have a guilty mind for certain criminal offences?",
+      "answers": {
+        "A": "Mens rea",
+        "B": "Actus reus",
+        "C": "Habeas corpus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer was deaf during the later years of his life?",
+      "answers": {
+        "A": "Ludwig van Beethoven",
+        "B": "Franz Liszt",
+        "C": "Joseph Haydn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is associated with traditional Scottish music?",
+      "answers": {
+        "A": "Didgeridoo",
+        "B": "Balalaika",
+        "C": "Bagpipes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which physical law states that the pressure of a gas is inversely proportional to its volume at constant temperature?",
+      "answers": {
+        "A": "Charles's law",
+        "B": "Boyle's law",
+        "C": "Avogadro's law"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why does adding salt to water generally raise its boiling point?",
+      "answers": {
+        "A": "Salt increases atmospheric pressure",
+        "B": "Dissolved particles reduce the vapour pressure of water",
+        "C": "Salt chemically converts water into a heavier element"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has the longest tongue among mammals relative to its body length?",
+      "answers": {
+        "A": "Giant anteater",
+        "B": "Giraffe",
+        "C": "Blue whale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Shakespeare play features the character Bottom?",
+      "answers": {
+        "A": "A Midsummer Night's Dream",
+        "B": "The Merchant of Venice",
+        "C": "The Comedy of Errors"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician is associated with the incompleteness theorems in mathematical logic?",
+      "answers": {
+        "A": "Bertrand Russell",
+        "B": "Kurt Gödel",
+        "C": "Alan Turing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with inventing the modern form of the croissant?",
+      "answers": {
+        "A": "Austria",
+        "B": "France",
+        "C": "Belgium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical constant is the smallest positive solution to the equation cos(x) = 0?",
+      "answers": {
+        "A": "Pi divided by two",
+        "B": "Euler's number",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language is primarily associated with statistical computing and graphics?",
+      "answers": {
+        "A": "R",
+        "B": "Swift",
+        "C": "Kotlin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal has the densest fur of any known mammal, with up to approximately one million hairs per square inch in some areas?",
+      "answers": {
+        "A": "Sea otter",
+        "B": "Polar bear",
+        "C": "Beaver"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The flightless bird native to New Zealand known as the kakapo is also called the ______ parrot.",
+      "answers": {
+        "A": "Night",
+        "B": "Ground",
+        "C": "Forest"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city is known as the Eternal City?",
+      "answers": {
+        "A": "Rome",
+        "B": "Athens",
+        "C": "Paris"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the original purpose of the first successful electronic computer, ENIAC?",
+      "answers": {
+        "A": "Weather forecasting",
+        "B": "Calculating artillery firing tables",
+        "C": "Processing financial transactions"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the solar wind primarily composed of?",
+      "answers": {
+        "A": "Neutral oxygen molecules",
+        "B": "Charged particles, mainly protons and electrons",
+        "C": "Liquid hydrogen droplets"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has a thick atmosphere that produces a runaway greenhouse effect?",
+      "answers": {
+        "A": "Venus",
+        "B": "Earth",
+        "C": "Mars"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of white blood cells?",
+      "answers": {
+        "A": "Carry oxygen",
+        "B": "Clot blood",
+        "C": "Fight infections"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which layer of Earth's atmosphere contains most of its weather phenomena?",
+      "answers": {
+        "A": "Mesosphere",
+        "B": "Stratosphere",
+        "C": "Troposphere"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary language of the ancient Roman Empire?",
+      "answers": {
+        "A": "Greek",
+        "B": "Latin",
+        "C": "Etruscan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known extensive system of paved roads in the Americas?",
+      "answers": {
+        "A": "Inca",
+        "B": "Maya",
+        "C": "Olmec"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the medieval manuscript collection famous for its intricate illustrations and housed at Trinity College Dublin?",
+      "answers": {
+        "A": "Book of Kells",
+        "B": "Lindisfarne Gospels",
+        "C": "Codex Sinaiticus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does VPN stand for in computing?",
+      "answers": {
+        "A": "Virtual Program Network",
+        "B": "Verified Private Node",
+        "C": "Virtual Private Network"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What did the term musica ficta refer to in medieval and Renaissance music?",
+      "answers": {
+        "A": "Music performed without instruments",
+        "B": "Songs written exclusively for children",
+        "C": "Accidentals and altered pitches not fully specified in the written notation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has a prominent hexagonal cloud pattern near its north pole?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Neptune"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the optical phenomenon responsible for the colourful patterns seen in soap bubbles?",
+      "answers": {
+        "A": "Interference",
+        "B": "Polarisation",
+        "C": "Total internal reflection"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the term 'etymology' refer to?",
+      "answers": {
+        "A": "The study of sentence structure",
+        "B": "The study of word origins and histories",
+        "C": "The study of speech sounds"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of a word formed from the initial letters of a phrase and pronounced as a word, such as NASA?",
+      "answers": {
+        "A": "Acronym",
+        "B": "Anagram",
+        "C": "Eponym"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer mapped large portions of New Zealand's coastline during his Pacific voyages?",
+      "answers": {
+        "A": "James Cook",
+        "B": "George Vancouver",
+        "C": "Francis Drake"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What causes thunder?",
+      "answers": {
+        "A": "Rapid expansion of air heated by lightning",
+        "B": "Clouds colliding with each other",
+        "C": "Wind passing through mountains"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the chemical symbol for iodine?",
+      "answers": {
+        "A": "I",
+        "B": "Io",
+        "C": "Id"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fiber is obtained from the flax plant?",
+      "answers": {
+        "A": "Linen",
+        "B": "Silk",
+        "C": "Wool"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which dinosaur is considered one of the earliest dinosaurs known to science?",
+      "answers": {
+        "A": "Triceratops",
+        "B": "Coelophysis",
+        "C": "Tyrannosaurus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical concept describes a quantity that approaches a fixed value without necessarily reaching it?",
+      "answers": {
+        "A": "Vector",
+        "B": "Matrix",
+        "C": "Limit"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ingredient is traditionally used to make Japanese tempura batter?",
+      "answers": {
+        "A": "Cornmeal",
+        "B": "Breadcrumbs",
+        "C": "Flour"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which natural material is formed from the fossilised resin of ancient trees?",
+      "answers": {
+        "A": "Amber",
+        "B": "Jade",
+        "C": "Obsidian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which 1815 eruption caused a global climatic event known as the Year Without a Summer?",
+      "answers": {
+        "A": "Mount Vesuvius",
+        "B": "Mount Tambora",
+        "C": "Krakatoa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which three important elements appear repeatedly in the case descriptions of the Edwin Smith Papyrus?",
+      "answers": {
+        "A": "Diagnosis, prognosis and treatment",
+        "B": "Taxation, agriculture and trade",
+        "C": "Astrology, navigation and architecture"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What are two angles whose measures add up to 90 degrees called?",
+      "answers": {
+        "A": "Complementary angles",
+        "B": "Supplementary angles",
+        "C": "Vertical angles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer completed the first recorded circumnavigation of the globe's expedition, although he died before it finished?",
+      "answers": {
+        "A": "Francis Drake",
+        "B": "James Cook",
+        "C": "Ferdinand Magellan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known alphabetic writing system, often associated with the city of Ugarit?",
+      "answers": {
+        "A": "Egyptians",
+        "B": "Ugaritic civilisation",
+        "C": "Romans"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many players from one team are on a basketball court during normal play?",
+      "answers": {
+        "A": "Five",
+        "B": "Six",
+        "C": "Seven"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon where light changes direction as it passes between materials?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Refraction",
+        "C": "Reflection"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the probability of getting heads when a fair coin is flipped once?",
+      "answers": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "1"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these countries has a national flag that is not rectangular or square?",
+      "answers": {
+        "A": "Nepal",
+        "B": "Bhutan",
+        "C": "Mongolia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blood vessels have the thickest walls relative to their size because they carry blood under high pressure?",
+      "answers": {
+        "A": "Arteries",
+        "B": "Veins",
+        "C": "Capillaries"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of electromagnetic radiation has a longer wavelength than visible red light but a shorter wavelength than microwaves?",
+      "answers": {
+        "A": "Infrared",
+        "B": "Ultraviolet",
+        "C": "X-rays"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is played by blowing across a mouthpiece?",
+      "answers": {
+        "A": "Flute",
+        "B": "Trumpet",
+        "C": "Trombone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A lighthouse uses a Fresnel lens. What is its main advantage over a conventional thick lens?",
+      "answers": {
+        "A": "It produces coloured light",
+        "B": "It concentrates light using a lighter, thinner structure",
+        "C": "It eliminates the need for electricity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a solar farm?",
+      "answers": {
+        "A": "A large installation containing many solar energy systems",
+        "B": "A greenhouse heated only by sunlight",
+        "C": "A farm that grows plants at night"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which desert is found in southern Africa and includes parts of Botswana, Namibia, and South Africa?",
+      "answers": {
+        "A": "Mojave",
+        "B": "Sonoran",
+        "C": "Kalahari"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metamorphic rock is commonly formed from sandstone?",
+      "answers": {
+        "A": "Quartzite",
+        "B": "Slate",
+        "C": "Schist"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physicist formulated the exclusion principle explaining why no two identical fermions can occupy the same quantum state?",
+      "answers": {
+        "A": "Niels Bohr",
+        "B": "Wolfgang Pauli",
+        "C": "Paul Dirac"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek vessel designed primarily for speed and ramming in naval warfare?",
+      "answers": {
+        "A": "Trireme",
+        "B": "Galleon",
+        "C": "Longship"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is used in traditional incandescent light bulbs to reduce filament evaporation?",
+      "answers": {
+        "A": "Argon",
+        "B": "Oxygen",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the French national anthem?",
+      "answers": {
+        "A": "Ode to Joy",
+        "B": "La Marseillaise",
+        "C": "God Save the King"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the phrase: The mathematical constant approximately equal to 2.71828 is known as ____.",
+      "answers": {
+        "A": "Pi",
+        "B": "Euler's number",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Neptune is notable for its retrograde orbit and likely capture from the Kuiper Belt?",
+      "answers": {
+        "A": "Proteus",
+        "B": "Triton",
+        "C": "Nereid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which condition is characterized by narrowing of the airways and episodes of wheezing?",
+      "answers": {
+        "A": "Anemia",
+        "B": "Asthma",
+        "C": "Arthritis"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is en passant?",
+      "answers": {
+        "A": "A special pawn capture",
+        "B": "A type of checkmate",
+        "C": "A method of castling"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed an extensive network of roads connecting the city of Cusco to its empire?",
+      "answers": {
+        "A": "Inca",
+        "B": "Maya",
+        "C": "Olmec"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a marine mammal with a spiral tusk that is actually an elongated canine tooth. What am I?",
+      "answers": {
+        "A": "Beluga whale",
+        "B": "Narwhal",
+        "C": "Dugong"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Italian cheese is traditionally used in lasagne?",
+      "answers": {
+        "A": "Ricotta",
+        "B": "Brie",
+        "C": "Feta"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Greek mathematician is associated with the theorem about the sides of right-angled triangles?",
+      "answers": {
+        "A": "Pythagoras",
+        "B": "Euclid",
+        "C": "Archimedes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city is known as the City of Canals?",
+      "answers": {
+        "A": "Venice",
+        "B": "Amsterdam",
+        "C": "Bruges"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which compound gives the characteristic smell of freshly cut grass?",
+      "answers": {
+        "A": "Vanillin",
+        "B": "Ethanol",
+        "C": "Cis-3-hexenal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is nitrogen fixation?",
+      "answers": {
+        "A": "Conversion of oxygen into nitrogen",
+        "B": "Removal of nitrogen from soil",
+        "C": "Conversion of atmospheric nitrogen into biologically usable forms"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is credited with developing the traditional board game Go?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "India"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the value of the mathematical constant e rounded to two decimal places?",
+      "answers": {
+        "A": "2.72",
+        "B": "3.14",
+        "C": "1.62"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which material commonly makes up the dense clouds where stars form?",
+      "answers": {
+        "A": "Pure iron",
+        "B": "Molten rock",
+        "C": "Gas and dust"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bridge carries its roadway beneath the main arch?",
+      "answers": {
+        "A": "Suspension bridge",
+        "B": "Beam bridge",
+        "C": "Through arch bridge"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the technique used to manufacture many identical metal printing characters from a mould?",
+      "answers": {
+        "A": "Wood engraving",
+        "B": "Type casting",
+        "C": "Screen printing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation used the quipu system for record keeping?",
+      "answers": {
+        "A": "Romans",
+        "B": "Phoenicians",
+        "C": "Incas"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for an aircraft's nose-up rotation during takeoff?",
+      "answers": {
+        "A": "Yaw",
+        "B": "Bank",
+        "C": "Rotation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who was the first woman to fly solo nonstop across the Atlantic?",
+      "answers": {
+        "A": "Bessie Coleman",
+        "B": "Jacqueline Cochran",
+        "C": "Amelia Earhart"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country was especially associated with the production of portolan charts through the famous Oliva family of mapmakers?",
+      "answers": {
+        "A": "Spain",
+        "B": "Norway",
+        "C": "Russia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised cells responsible for transmitting electrical signals in the nervous system?",
+      "answers": {
+        "A": "Neurons",
+        "B": "Platelets",
+        "C": "Osteocytes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The world's largest internal organ in the human body is the ______.",
+      "answers": {
+        "A": "Liver",
+        "B": "Lung",
+        "C": "Kidney"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a bird known for storing food in thousands of hiding places and remembering many of them. Which bird am I?",
+      "answers": {
+        "A": "Clark's nutcracker",
+        "B": "Albatross",
+        "C": "Flamingo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the instrument used to measure the intensity of earthquakes by recording ground motion?",
+      "answers": {
+        "A": "Barograph",
+        "B": "Seismograph",
+        "C": "Hygrograph"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a locomotive?",
+      "answers": {
+        "A": "A railway passenger station",
+        "B": "A powered railway vehicle used to haul trains",
+        "C": "A type of railway ticket"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architect designed the famous Barcelona landmark, the Sagrada Família?",
+      "answers": {
+        "A": "Santiago Calatrava",
+        "B": "Antoni Gaudí",
+        "C": "Rafael Moneo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who wrote the philosophical work 'Meditations', while serving as Roman emperor?",
+      "answers": {
+        "A": "Marcus Aurelius",
+        "B": "Julius Caesar",
+        "C": "Seneca"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the geological formation known as the Chocolate Hills?",
+      "answers": {
+        "A": "Indonesia",
+        "B": "Philippines",
+        "C": "Malaysia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are aeroplane cabin lights often dimmed during take-off and landing?",
+      "answers": {
+        "A": "To reduce electrical consumption",
+        "B": "To prevent glare on cockpit instruments",
+        "C": "To help passengers' eyes adjust to darkness in case of an emergency"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary purpose of a gyroscope?",
+      "answers": {
+        "A": "Measure electrical resistance",
+        "B": "Detect chemical composition",
+        "C": "Measure or maintain orientation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main ecological risk of overfishing?",
+      "answers": {
+        "A": "Depletion of fish populations and disruption of food webs",
+        "B": "A guaranteed increase in marine biodiversity",
+        "C": "The permanent elimination of ocean currents"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of financial contract derives its value from an underlying asset?",
+      "answers": {
+        "A": "Equity",
+        "B": "Derivative",
+        "C": "Dividend"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which island nation was formerly known as Ceylon?",
+      "answers": {
+        "A": "Maldives",
+        "B": "Sri Lanka",
+        "C": "Mauritius"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main protein in wool fibers?",
+      "answers": {
+        "A": "Collagen",
+        "B": "Keratin",
+        "C": "Cellulose"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mineral-rich compounds commonly form chimney structures around hydrothermal vents?",
+      "answers": {
+        "A": "Pure limestone",
+        "B": "Sodium chloride crystals",
+        "C": "Metal sulfides"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which treaty formally ended the state of war between Japan and most Allied powers after World War II?",
+      "answers": {
+        "A": "Treaty of San Francisco",
+        "B": "Treaty of Versailles",
+        "C": "Treaty of Paris"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the ancient archaeological site of Baalbek?",
+      "answers": {
+        "A": "Jordan",
+        "B": "Syria",
+        "C": "Lebanon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which five planets were known to ancient Greek astronomers and are referenced in research into the mechanism?",
+      "answers": {
+        "A": "Earth, Uranus, Neptune, Pluto and Mars",
+        "B": "Mercury, Venus, Mars, Jupiter and Saturn",
+        "C": "Mercury, Earth, Jupiter, Uranus and Neptune"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a meteorite's fusion crust?",
+      "answers": {
+        "A": "A thin melted and rapidly cooled surface layer formed during atmospheric entry",
+        "B": "A layer of frozen ocean water",
+        "C": "A coating deposited by plants"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with developing the first successful polio vaccine administered by injection?",
+      "answers": {
+        "A": "United Kingdom",
+        "B": "Germany",
+        "C": "United States"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is used to measure the speed of sound in air experimentally?",
+      "answers": {
+        "A": "Sonometer",
+        "B": "Anemometer",
+        "C": "Manometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the treaty that established the United Nations' predecessor, the League of Nations?",
+      "answers": {
+        "A": "Treaty of Paris",
+        "B": "Treaty of Versailles",
+        "C": "Treaty of Rome"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has the most confirmed moons in the Solar System as of November 2026?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Uranus",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which device converts sound waves into electrical signals?",
+      "answers": {
+        "A": "Speaker",
+        "B": "Microphone",
+        "C": "Projector"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's longest coastline?",
+      "answers": {
+        "A": "Russia",
+        "B": "Australia",
+        "C": "Canada"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which physicist is associated with the uncertainty principle?",
+      "answers": {
+        "A": "Werner Heisenberg",
+        "B": "Max Planck",
+        "C": "Erwin Schrödinger"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which technology allows devices to communicate over short distances using electromagnetic fields?",
+      "answers": {
+        "A": "NFC",
+        "B": "GPS",
+        "C": "Ethernet"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the deepest layer of the Earth's atmosphere?",
+      "answers": {
+        "A": "Troposphere",
+        "B": "Thermosphere",
+        "C": "Exosphere"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which three notes make up a C major triad?",
+      "answers": {
+        "A": "C, E, and G",
+        "B": "C, F, and A",
+        "C": "C, D, and G"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which water changes from liquid to gas?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for its elaborate courtship dance and colourful tail?",
+      "answers": {
+        "A": "Peacock",
+        "B": "Flamingo",
+        "C": "Toucan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic principle that describes the additional satisfaction gained from consuming one more unit of a good?",
+      "answers": {
+        "A": "Opportunity cost",
+        "B": "Marginal utility",
+        "C": "Comparative advantage"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who composed the ballet music 'The Rite of Spring', which caused a famous disturbance at its 1913 premiere in Paris?",
+      "answers": {
+        "A": "Sergei Rachmaninoff",
+        "B": "Pyotr Tchaikovsky",
+        "C": "Igor Stravinsky"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the currency of Romania?",
+      "answers": {
+        "A": "Forint",
+        "B": "Romanian leu",
+        "C": "Dinar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the traditional Spanish dish made with rice and saffron?",
+      "answers": {
+        "A": "Gazpacho",
+        "B": "Paella",
+        "C": "Tortilla"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist is credited with discovering the first exoplanet orbiting a Sun-like star in 1995?",
+      "answers": {
+        "A": "Carl Sagan",
+        "B": "Edwin Hubble",
+        "C": "Michel Mayor and Didier Queloz"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is commonly used to measure temperature?",
+      "answers": {
+        "A": "Barometer",
+        "B": "Thermometer",
+        "C": "Anemometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the optical phenomenon responsible for the splitting of white light into a rainbow of colours?",
+      "answers": {
+        "A": "Dispersion",
+        "B": "Reflection",
+        "C": "Polarisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure that transfers the weight of a dome onto supporting walls?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Cornice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous ancient structure is located in Giza?",
+      "answers": {
+        "A": "Parthenon",
+        "B": "Colosseum",
+        "C": "Great Pyramid"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of the human skeleton protects the brain?",
+      "answers": {
+        "A": "Cranium",
+        "B": "Sternum",
+        "C": "Pelvis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Persian royal title is commonly translated as 'Great King'?",
+      "answers": {
+        "A": "Shahanshah",
+        "B": "Pharaoh",
+        "C": "Basileus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is ecological succession in a freshwater context?",
+      "answers": {
+        "A": "Changes in community composition over time",
+        "B": "Daily changes in river temperature only",
+        "C": "Movement of water from one river to another"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What empire was divided by the Treaty of Verdun in 843?",
+      "answers": {
+        "A": "Byzantine Empire",
+        "B": "Carolingian Empire",
+        "C": "Ottoman Empire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosophical school taught that tranquillity could be achieved by distinguishing what is within our control from what is not?",
+      "answers": {
+        "A": "Stoicism",
+        "B": "Epicureanism",
+        "C": "Scepticism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "If a train travels 180 kilometres in 2 hours, what is its average speed?",
+      "answers": {
+        "A": "80 km/h",
+        "B": "90 km/h",
+        "C": "100 km/h"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation used the city of Carthage as its major Mediterranean trading centre?",
+      "answers": {
+        "A": "Phoenicians",
+        "B": "Etruscans",
+        "C": "Minoans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which enzyme breaks down hydrogen peroxide into water and oxygen?",
+      "answers": {
+        "A": "Amylase",
+        "B": "Catalase",
+        "C": "Pepsin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organ produces bile to help digest fats?",
+      "answers": {
+        "A": "Liver",
+        "B": "Pancreas",
+        "C": "Stomach"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the English physician who developed the smallpox vaccine after observing that milkmaids who contracted cowpox were generally protected against smallpox.",
+      "answers": {
+        "A": "Louis Pasteur",
+        "B": "Edward Jenner",
+        "C": "Joseph Lister"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is famous for the traditional martial art Taekwondo?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "South Korea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which substance is primarily responsible for the pungency of black pepper?",
+      "answers": {
+        "A": "Piperine",
+        "B": "Capsaicin",
+        "C": "Allicin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country introduced the concept of the modern Olympic Games through the work of Pierre de Coubertin?",
+      "answers": {
+        "A": "France",
+        "B": "Greece",
+        "C": "United Kingdom"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

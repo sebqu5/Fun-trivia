@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which planet rotates in the opposite direction to most planets in the Solar System?",
+      "answers": {
+        "A": "Mars",
+        "B": "Jupiter",
+        "C": "Venus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which is the largest species of shark?",
+      "answers": {
+        "A": "Whale shark",
+        "B": "Great white shark",
+        "C": "Hammerhead shark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek system of democratic decision-making in which citizens voted by placing pottery fragments?",
+      "answers": {
+        "A": "Ostracism",
+        "B": "Sortition",
+        "C": "Ekklesia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What are lines of latitude commonly called?",
+      "answers": {
+        "A": "Parallels",
+        "B": "Meridians",
+        "C": "Contours"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure was originally built to protect the entrance to the ancient harbour of Rhodes?",
+      "answers": {
+        "A": "The Colossus of Rhodes",
+        "B": "The Lighthouse of Alexandria",
+        "C": "The Temple of Artemis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has five arms and can regenerate lost limbs?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Jellyfish",
+        "C": "Nautilus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has a specialised organ called a rete mirabile that helps regulate heat exchange in its body?",
+      "answers": {
+        "A": "Kangaroo",
+        "B": "Giraffe",
+        "C": "Tuna"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which year did the Berlin Wall fall, marking a major turning point in the Cold War?",
+      "answers": {
+        "A": "1987",
+        "B": "1989",
+        "C": "1991"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country developed the first practical geothermal power plant at Larderello?",
+      "answers": {
+        "A": "Italy",
+        "B": "Iceland",
+        "C": "New Zealand"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of rock forms when magma or lava cools and solidifies?",
+      "answers": {
+        "A": "Igneous",
+        "B": "Sedimentary",
+        "C": "Metamorphic"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation created the first known extensive code of laws associated with Hammurabi?",
+      "answers": {
+        "A": "Babylonians",
+        "B": "Assyrians",
+        "C": "Hittites"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Roman structure was built to transport water over long distances using gravity?",
+      "answers": {
+        "A": "Aqueduct",
+        "B": "Amphitheatre",
+        "C": "Basilica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the world's largest natural stone labyrinth, the Longleat Hedge Maze?",
+      "answers": {
+        "A": "United Kingdom",
+        "B": "Ireland",
+        "C": "France"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient structure was built to store and distribute water in Rome?",
+      "answers": {
+        "A": "Aqueduct",
+        "B": "Amphitheatre",
+        "C": "Basilica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the term: The scientific study of earthquakes is called ______.",
+      "answers": {
+        "A": "Seismology",
+        "B": "Meteorology",
+        "C": "Volcanology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal uses its tongue to collect nectar while hovering?",
+      "answers": {
+        "A": "Hummingbird",
+        "B": "Puffin",
+        "C": "Albatross"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary purpose of a circuit breaker?",
+      "answers": {
+        "A": "Generate electricity",
+        "B": "Increase resistance permanently",
+        "C": "Automatically interrupt a circuit under specified fault conditions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which fictional detective lived at 221B Baker Street?",
+      "answers": {
+        "A": "Hercule Poirot",
+        "B": "Miss Marple",
+        "C": "Sherlock Holmes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which vitamin is synthesised in human skin when exposed to ultraviolet B sunlight?",
+      "answers": {
+        "A": "Vitamin C",
+        "B": "Vitamin B12",
+        "C": "Vitamin D"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the international agreement adopted in 1987 to phase out substances that deplete the ozone layer?",
+      "answers": {
+        "A": "Kyoto Protocol",
+        "B": "Montreal Protocol",
+        "C": "Paris Agreement"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer continued composing significant music after becoming profoundly deaf?",
+      "answers": {
+        "A": "Frédéric Chopin",
+        "B": "Franz Schubert",
+        "C": "Ludwig van Beethoven"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why do aeroplanes generally leave white condensation trails at high altitudes?",
+      "answers": {
+        "A": "Exhaust gases freeze into solid carbon",
+        "B": "Water vapour condenses and freezes into ice crystals",
+        "C": "Oxygen reacts with nitrogen in the atmosphere"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which technique involves shaping clay on a rotating wheel?",
+      "answers": {
+        "A": "Coiling",
+        "B": "Wheel throwing",
+        "C": "Slab building"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician introduced the concept of a Möbius strip, a surface with only one side?",
+      "answers": {
+        "A": "August Ferdinand Möbius",
+        "B": "Carl Friedrich Gauss",
+        "C": "Leonhard Euler"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is used to determine the precise wavelength of light by separating it into a spectrum?",
+      "answers": {
+        "A": "Spectrometer",
+        "B": "Barometer",
+        "C": "Caliper"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the distance between two bridge supports called?",
+      "answers": {
+        "A": "Span",
+        "B": "Tension",
+        "C": "Clearance"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous detective was created by Agatha Christie?",
+      "answers": {
+        "A": "Sherlock Holmes",
+        "B": "Hercule Poirot",
+        "C": "Philip Marlowe"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which castle is famously associated with King Richard the Lionheart and the Third Crusade?",
+      "answers": {
+        "A": "Leeds Castle",
+        "B": "Dover Castle",
+        "C": "Bodiam Castle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the word 'antediluvian' mean?",
+      "answers": {
+        "A": "Extremely old or outdated",
+        "B": "Occurring beneath the ocean",
+        "C": "Relating to ancient warfare"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the optical phenomenon that makes a straw appear bent when placed in a glass of water?",
+      "answers": {
+        "A": "Refraction",
+        "B": "Reflection",
+        "C": "Interference"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which plants convert atmospheric nitrogen into organic compounds?",
+      "answers": {
+        "A": "Nitrogen assimilation",
+        "B": "Transpiration",
+        "C": "Photosynthesis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I developed the first widely used smallpox vaccine in 1796 after observing that cowpox infection could protect against smallpox.",
+      "answers": {
+        "A": "Edward Jenner",
+        "B": "Louis Pasteur",
+        "C": "Alexander Fleming"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the smallest prime number that can be expressed as the sum of two different prime numbers?",
+      "answers": {
+        "A": "5",
+        "B": "7",
+        "C": "9"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal produces cube-shaped droppings because of the distinctive structure of its intestines?",
+      "answers": {
+        "A": "Wombat",
+        "B": "Koala",
+        "C": "Capybara"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary metal used in the manufacture of traditional solder for electronics?",
+      "answers": {
+        "A": "Tin",
+        "B": "Chromium",
+        "C": "Titanium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the boundary between the Earth's troposphere and stratosphere?",
+      "answers": {
+        "A": "Tropopause",
+        "B": "Stratopause",
+        "C": "Mesopause"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which natural phenomenon is responsible for the formation of stalactites in limestone caves?",
+      "answers": {
+        "A": "Deposition of calcium carbonate from dripping water",
+        "B": "Freezing of underground rivers",
+        "C": "Volcanic mineral crystallisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I designed the famous Sydney Opera House, but I never lived to see its completion.",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Jørn Utzon",
+        "C": "Antoni Gaudí"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sculptor created the statue of Perseus with the Head of Medusa?",
+      "answers": {
+        "A": "Donatello",
+        "B": "Benvenuto Cellini",
+        "C": "Bernini"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The study of ancient inscriptions carved or engraved on durable materials is called ____.",
+      "answers": {
+        "A": "Palaeography",
+        "B": "Numismatics",
+        "C": "Epigraphy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a context record intended to document?",
+      "answers": {
+        "A": "Only the monetary value of an artifact",
+        "B": "The relationships and circumstances surrounding an archaeological find",
+        "C": "The modern owner of a museum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal is capable of changing its skin texture as well as its colour for camouflage?",
+      "answers": {
+        "A": "Cuttlefish",
+        "B": "Blue whale",
+        "C": "Manta ray"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is widely regarded as the father of analytical geometry?",
+      "answers": {
+        "A": "Euclid",
+        "B": "René Descartes",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which space telescope was launched in 2021 to observe the universe primarily in infrared wavelengths?",
+      "answers": {
+        "A": "James Webb Space Telescope",
+        "B": "Kepler Space Telescope",
+        "C": "Chandra X-ray Observatory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a tooth contains blood vessels and nerves?",
+      "answers": {
+        "A": "Enamel",
+        "B": "Pulp",
+        "C": "Cementum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What important navigational contribution did Tupaia make during Cook's Pacific expedition?",
+      "answers": {
+        "A": "He invented the marine chronometer",
+        "B": "He shared extensive knowledge of Pacific islands and their relative locations",
+        "C": "He developed the first magnetic compass"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet's atmosphere contains a prominent hexagonal jet stream at its north pole?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Uranus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has a specialised organ called a statocyst that helps it maintain balance and orientation?",
+      "answers": {
+        "A": "Jellyfish",
+        "B": "Starfish",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why does the sky appear reddish or orange during sunrise and sunset?",
+      "answers": {
+        "A": "The atmosphere absorbs all blue light",
+        "B": "Longer atmospheric paths scatter shorter blue wavelengths more strongly",
+        "C": "The Sun emits more red light at the horizon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who developed the periodic table and published an early influential version in 1869?",
+      "answers": {
+        "A": "Dmitri Mendeleev",
+        "B": "Antoine Lavoisier",
+        "C": "John Dalton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which philosopher wrote The Republic, a work discussing justice and the ideal state?",
+      "answers": {
+        "A": "Aristotle",
+        "B": "Plato",
+        "C": "Socrates"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known for producing pearls?",
+      "answers": {
+        "A": "Oyster",
+        "B": "Lobster",
+        "C": "Starfish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the first pulsar in 1967, working with Antony Hewish?",
+      "answers": {
+        "A": "Vera Rubin",
+        "B": "Jocelyn Bell Burnell",
+        "C": "Cecilia Payne-Gaposchkin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the chemical symbol for manganese?",
+      "answers": {
+        "A": "Mg",
+        "B": "Mn",
+        "C": "Ma"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why does a metal spoon feel colder than a wooden spoon at the same room temperature?",
+      "answers": {
+        "A": "Metal has a lower actual temperature",
+        "B": "Wood generates heat",
+        "C": "Metal conducts heat away from your hand faster"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the process by which caterpillars become butterflies called?",
+      "answers": {
+        "A": "Metamorphosis",
+        "B": "Pollination",
+        "C": "Germination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic model describing how prices and quantities are determined in a market?",
+      "answers": {
+        "A": "Supply and demand",
+        "B": "Comparative advantage",
+        "C": "Quantity theory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is produced when human skin is exposed to sunlight?",
+      "answers": {
+        "A": "Vitamin C",
+        "B": "Vitamin D",
+        "C": "Vitamin B12"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist developed the concept of natural selection independently of Charles Darwin?",
+      "answers": {
+        "A": "Alfred Russel Wallace",
+        "B": "Gregor Mendel",
+        "C": "Thomas Huxley"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which painting series by Monet depicts the façade of a cathedral at different times of day?",
+      "answers": {
+        "A": "Rouen Cathedral",
+        "B": "Venice Canals",
+        "C": "Poplar Trees"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised vessel used to transport molten iron from a blast furnace?",
+      "answers": {
+        "A": "Torpedo ladle car",
+        "B": "Bulk carrier",
+        "C": "Dredger"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the optical phenomenon responsible for the shimmering appearance of distant objects above a hot road?",
+      "answers": {
+        "A": "Mirage",
+        "B": "Diffraction",
+        "C": "Polarisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Identify the phenomenon: Certain plants release chemicals into the soil that inhibit the growth of neighbouring plants.",
+      "answers": {
+        "A": "Allelopathy",
+        "B": "Phototropism",
+        "C": "Nitrogen fixation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary purpose of the small holes in the surface of a golf ball?",
+      "answers": {
+        "A": "To reduce its weight",
+        "B": "To improve aerodynamic lift and reduce drag",
+        "C": "To make it easier to grip"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the imaginary line around which a planet rotates?",
+      "answers": {
+        "A": "Orbital plane",
+        "B": "Equatorial line",
+        "C": "Axis"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is animal communication?",
+      "answers": {
+        "A": "The transfer of information between animals",
+        "B": "The movement of animals between habitats",
+        "C": "The digestion of food by animals"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has an atmosphere containing significant quantities of methane, giving it a blue-green appearance?",
+      "answers": {
+        "A": "Mars",
+        "B": "Uranus",
+        "C": "Venus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which protocol provides secure communication over a computer network by encrypting data in transit?",
+      "answers": {
+        "A": "FTP",
+        "B": "TLS",
+        "C": "DHCP"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the remainder when 100 is divided by 7?",
+      "answers": {
+        "A": "2",
+        "B": "3",
+        "C": "4"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who created the famous painting The Garden of Earthly Delights?",
+      "answers": {
+        "A": "Pieter Bruegel the Elder",
+        "B": "Hieronymus Bosch",
+        "C": "Jan van Eyck"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek mathematician is associated with the method of exhaustion for calculating areas and volumes?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Pythagoras",
+        "C": "Archimedes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the scientific name for the study of fungi?",
+      "answers": {
+        "A": "Bryology",
+        "B": "Phycology",
+        "C": "Mycology"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which material is traditionally used to make Japanese katana handles?",
+      "answers": {
+        "A": "Leather only",
+        "B": "Wood",
+        "C": "Stone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the blind spot?",
+      "answers": {
+        "A": "The area where the optic nerve exits the retina",
+        "B": "The darkest part of the iris",
+        "C": "The center of the cornea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has blue blood because its oxygen-carrying pigment contains copper?",
+      "answers": {
+        "A": "Octopus",
+        "B": "Jellyfish",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with originating the modern game of rugby union?",
+      "answers": {
+        "A": "Ireland",
+        "B": "England",
+        "C": "Scotland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is the national symbol of Scotland?",
+      "answers": {
+        "A": "Lion",
+        "B": "Eagle",
+        "C": "Unicorn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist pioneered the technique known as drip painting?",
+      "answers": {
+        "A": "Mark Rothko",
+        "B": "Willem de Kooning",
+        "C": "Jackson Pollock"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metal is the primary component of traditional bronze?",
+      "answers": {
+        "A": "Copper",
+        "B": "Iron",
+        "C": "Aluminium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was a Polish mathematician who helped break the German Enigma code before Alan Turing's later contributions at Bletchley Park.",
+      "answers": {
+        "A": "Marian Rejewski",
+        "B": "Claude Shannon",
+        "C": "John von Neumann"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these languages belongs to the Finno-Ugric branch of the Uralic language family?",
+      "answers": {
+        "A": "Hungarian",
+        "B": "Romanian",
+        "C": "Bulgarian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are soil pores important to plant roots?",
+      "answers": {
+        "A": "They provide spaces for air and water",
+        "B": "They prevent all microbial activity",
+        "C": "They eliminate the need for nutrients"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the technique used by forensic scientists to identify individuals through variations in DNA?",
+      "answers": {
+        "A": "DNA profiling",
+        "B": "Radiocarbon dating",
+        "C": "Chromatography"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical symbol represents the set of integers?",
+      "answers": {
+        "A": "ℤ",
+        "B": "ℝ",
+        "C": "ℂ"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chemical element is named after the asteroid Pallas?",
+      "answers": {
+        "A": "Palladium",
+        "B": "Platinum",
+        "C": "Rhodium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How were tens, hundreds and thousands generally represented on numerical quipus?",
+      "answers": {
+        "A": "By changing the colour of the primary cord",
+        "B": "By increasing the diameter of the pendant cords",
+        "C": "By positioning knots at different levels along a cord"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the instrument used by meteorologists to measure wind direction?",
+      "answers": {
+        "A": "Anemometer",
+        "B": "Wind vane",
+        "C": "Hygrometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the vertebral column commonly called?",
+      "answers": {
+        "A": "Rib cage",
+        "B": "Spinal cord",
+        "C": "Backbone"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the smallest independent country in South America by land area?",
+      "answers": {
+        "A": "Suriname",
+        "B": "Guyana",
+        "C": "Uruguay"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a material generates an electric charge when subjected to mechanical pressure?",
+      "answers": {
+        "A": "Magnetism",
+        "B": "Electrolysis",
+        "C": "Piezoelectric effect"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name for the gradual growth of continents through the addition of material?",
+      "answers": {
+        "A": "Erosion",
+        "B": "Accretion",
+        "C": "Deflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many major aqueducts were eventually constructed to supply ancient Rome?",
+      "answers": {
+        "A": "Eleven",
+        "B": "Three",
+        "C": "Twenty-five"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which empire constructed the extensive road network known as the Royal Road in antiquity?",
+      "answers": {
+        "A": "Achaemenid Persian Empire",
+        "B": "Mongol Empire",
+        "C": "Byzantine Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country was the first to introduce a nationwide public railway network?",
+      "answers": {
+        "A": "United Kingdom",
+        "B": "United States",
+        "C": "France"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer led the first successful expedition to reach the summit of Mount Everest in 1953 alongside Tenzing Norgay?",
+      "answers": {
+        "A": "Edmund Hillary",
+        "B": "George Mallory",
+        "C": "Reinhold Messner"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planetary bodies are considered promising places to investigate possible extraterrestrial hydrothermal activity?",
+      "answers": {
+        "A": "Mercury and Venus",
+        "B": "Europa and Enceladus",
+        "C": "The Moon and Mars' Phobos"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why do traditional mirrors appear silver?",
+      "answers": {
+        "A": "They contain silver-coloured paint",
+        "B": "A reflective metallic coating reflects visible light",
+        "C": "Glass naturally produces a silver glow"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist established the principle of uncertainty in quantum mechanics?",
+      "answers": {
+        "A": "Werner Heisenberg",
+        "B": "Erwin Schrödinger",
+        "C": "Max Born"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous scientist developed the first practical alternating-current electrical system?",
+      "answers": {
+        "A": "Thomas Edison",
+        "B": "Nikola Tesla",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why is helium commonly used to fill balloons intended to float?",
+      "answers": {
+        "A": "It is denser than air",
+        "B": "It is less dense than air and non-flammable",
+        "C": "It produces its own lifting force"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

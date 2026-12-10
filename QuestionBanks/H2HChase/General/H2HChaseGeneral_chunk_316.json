@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Who invented the printing press in Europe around 1440?",
+      "answers": {
+        "A": "Johannes Gutenberg",
+        "B": "Galileo Galilei",
+        "C": "Leonardo da Vinci"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Greek physician is traditionally associated with the oath taken by medical practitioners?",
+      "answers": {
+        "A": "Galen",
+        "B": "Hippocrates",
+        "C": "Herophilus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological period immediately preceded the Jurassic period?",
+      "answers": {
+        "A": "Triassic",
+        "B": "Cretaceous",
+        "C": "Permian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why were medieval castle walls sometimes built with a sloping base called a batter?",
+      "answers": {
+        "A": "To collect rainwater",
+        "B": "To improve the appearance of the castle",
+        "C": "To make undermining and climbing more difficult"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city was the capital of the ancient Byzantine Empire?",
+      "answers": {
+        "A": "Alexandria",
+        "B": "Constantinople",
+        "C": "Antioch"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a beam primarily designed to resist?",
+      "answers": {
+        "A": "Only temperature changes",
+        "B": "Bending and shear forces",
+        "C": "Only electrical current"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician introduced the concept of the imaginary unit i?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Carl Friedrich Gauss",
+        "C": "René Descartes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which exoplanet was discovered orbiting the Sun-like star 51 Pegasi in 1995?",
+      "answers": {
+        "A": "Proxima Centauri b",
+        "B": "Kepler-22b",
+        "C": "51 Pegasi b"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which programming language is primarily associated with Apple's iOS development?",
+      "answers": {
+        "A": "Ruby",
+        "B": "Swift",
+        "C": "PHP"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which novelist wrote the satirical book Catch-22?",
+      "answers": {
+        "A": "Kurt Vonnegut",
+        "B": "Philip Roth",
+        "C": "Joseph Heller"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which material is commonly used as an electrical conductor because of its high conductivity?",
+      "answers": {
+        "A": "Glass",
+        "B": "Rubber",
+        "C": "Copper"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the specialised cells that transmit electrical signals through the nervous system?",
+      "answers": {
+        "A": "Osteocytes",
+        "B": "Erythrocytes",
+        "C": "Neurons"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the traditional French pastry made from choux dough and filled with cream called?",
+      "answers": {
+        "A": "Croissant",
+        "B": "Macaron",
+        "C": "Éclair"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the small gland located at the base of the brain that regulates several other endocrine glands?",
+      "answers": {
+        "A": "Pineal gland",
+        "B": "Pituitary gland",
+        "C": "Thymus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is galvanization commonly used to protect?",
+      "answers": {
+        "A": "Steel or iron from corrosion",
+        "B": "Glass from cracking",
+        "C": "Copper from melting"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is known for having a large number of active volcanoes?",
+      "answers": {
+        "A": "Mars",
+        "B": "Io",
+        "C": "Mercury"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which work is often considered the first book printed in English?",
+      "answers": {
+        "A": "Le Morte d'Arthur",
+        "B": "The Recuyell of the Historyes of Troye",
+        "C": "The Canterbury Tales"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which board game originated in India and is an ancestor of modern chess?",
+      "answers": {
+        "A": "Go",
+        "B": "Shogi",
+        "C": "Chaturanga"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Arrange these historical periods in chronological order, earliest first: Bronze Age, Iron Age, Stone Age.",
+      "answers": {
+        "A": "Stone Age, Bronze Age, Iron Age",
+        "B": "Bronze Age, Stone Age, Iron Age",
+        "C": "Iron Age, Bronze Age, Stone Age"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which material was traditionally used to make the earliest Venetian mirrors?",
+      "answers": {
+        "A": "Glass with a reflective metal coating",
+        "B": "Polished granite",
+        "C": "Silver-plated wood"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the world's largest living species of penguin?",
+      "answers": {
+        "A": "King penguin",
+        "B": "Emperor penguin",
+        "C": "Gentoo penguin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with creating the first known university?",
+      "answers": {
+        "A": "Greece",
+        "B": "Italy",
+        "C": "Morocco"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical branch studies the properties of shapes and spaces?",
+      "answers": {
+        "A": "Algebra",
+        "B": "Geometry",
+        "C": "Statistics"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African lake is traditionally regarded as the primary source of the White Nile?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Victoria",
+        "C": "Lake Chad"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who designed the famous Barcelona church, the Sagrada Família?",
+      "answers": {
+        "A": "Santiago Calatrava",
+        "B": "Antoni Gaudí",
+        "C": "Josep Puig i Cadafalch"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which compound is responsible for the distinctive aroma of cinnamon?",
+      "answers": {
+        "A": "Vanillin",
+        "B": "Limonene",
+        "C": "Cinnamaldehyde"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which economic indicator measures the total market value of final goods and services produced within a country?",
+      "answers": {
+        "A": "Consumer Price Index",
+        "B": "Balance of trade",
+        "C": "Gross Domestic Product"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which observation helped support the idea that continents had once been joined?",
+      "answers": {
+        "A": "Matching fossils found on continents now separated by oceans",
+        "B": "Identical weather patterns everywhere",
+        "C": "The same ocean depth on every continent"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is credited with developing the first practical alternating-current induction motor?",
+      "answers": {
+        "A": "Nikola Tesla",
+        "B": "Thomas Edison",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the astronomical phenomenon in which a star suddenly increases greatly in brightness?",
+      "answers": {
+        "A": "Transit",
+        "B": "Nova",
+        "C": "Occultation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the intensity of sound?",
+      "answers": {
+        "A": "Thermometer",
+        "B": "Sound level meter",
+        "C": "Barometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon is the largest natural satellite in the Solar System?",
+      "answers": {
+        "A": "Titan",
+        "B": "Callisto",
+        "C": "Ganymede"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of the brain regulates body temperature, hunger and thirst?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hypothalamus",
+        "C": "Medulla oblongata"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which enzyme is responsible for breaking down starch into smaller sugar molecules in saliva?",
+      "answers": {
+        "A": "Pepsin",
+        "B": "Lipase",
+        "C": "Amylase"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a word or phrase that reads the same forwards and backwards?",
+      "answers": {
+        "A": "Anagram",
+        "B": "Acronym",
+        "C": "Palindrome"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the Japanese fermented soybean food traditionally used to make miso soup?",
+      "answers": {
+        "A": "Soba",
+        "B": "Miso",
+        "C": "Mochi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of cloud is characterised by a broad, flat, layered appearance?",
+      "answers": {
+        "A": "Stratus",
+        "B": "Cumulonimbus",
+        "C": "Lenticular"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indonesian technique of decorating fabric using wax-resist dyeing?",
+      "answers": {
+        "A": "Batik",
+        "B": "Ikat",
+        "C": "Brocade"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is essential for calcium absorption and healthy bone mineralisation?",
+      "answers": {
+        "A": "Vitamin C",
+        "B": "Vitamin B12",
+        "C": "Vitamin D"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sensory system allows humans to detect changes in blood oxygen and carbon dioxide levels?",
+      "answers": {
+        "A": "Auditory system",
+        "B": "Visual system",
+        "C": "Chemoreceptive system"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which technology translates domain names into numerical IP addresses?",
+      "answers": {
+        "A": "DNS",
+        "B": "HTTP",
+        "C": "SMTP"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is essential for healthy thyroid hormone production?",
+      "answers": {
+        "A": "Iodine",
+        "B": "Helium",
+        "C": "Neon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What are the names of Odin's two wolves?",
+      "answers": {
+        "A": "Geri and Freki",
+        "B": "Huginn and Muninn",
+        "C": "Sleipnir and Fenrir"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a coral polyp?",
+      "answers": {
+        "A": "A type of reef rock",
+        "B": "The individual animal that makes up a coral colony",
+        "C": "A microscopic fish living in coral"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which board game uses letter tiles to form words?",
+      "answers": {
+        "A": "Scrabble",
+        "B": "Risk",
+        "C": "Backgammon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language is a functional language developed by a team at Ericsson?",
+      "answers": {
+        "A": "Erlang",
+        "B": "Dart",
+        "C": "Lua"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are jack-o'-lantern mushrooms sometimes mistaken for edible chanterelles?",
+      "answers": {
+        "A": "They have a similar orange appearance and funnel-shaped caps",
+        "B": "They grow exclusively underground",
+        "C": "They have identical spore colours"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon where two organisms benefit from living in close association?",
+      "answers": {
+        "A": "Parasitism",
+        "B": "Mutualism",
+        "C": "Amensalism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which writer created the fictional region of Yoknapatawpha County?",
+      "answers": {
+        "A": "Ernest Hemingway",
+        "B": "John Steinbeck",
+        "C": "William Faulkner"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician developed the theory of game theory alongside his work in economics and mathematics?",
+      "answers": {
+        "A": "John von Neumann",
+        "B": "Benoit Mandelbrot",
+        "C": "Pierre-Simon Laplace"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has a tongue so long that it can extend beyond the length of its own body?",
+      "answers": {
+        "A": "Giant anteater",
+        "B": "Chameleon",
+        "C": "Pangolin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Turkish coffee preparation method in which finely ground coffee is boiled in a small long-handled pot?",
+      "answers": {
+        "A": "French press",
+        "B": "Pour-over",
+        "C": "Cezve method"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea separates Europe and Africa?",
+      "answers": {
+        "A": "Caribbean Sea",
+        "B": "Baltic Sea",
+        "C": "Mediterranean Sea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which numerical system was commonly used to encode quantities on Inca quipus?",
+      "answers": {
+        "A": "Base ten",
+        "B": "Base twelve",
+        "C": "Base sixty"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gemstone is traditionally associated with the month of October?",
+      "answers": {
+        "A": "Opal",
+        "B": "Ruby",
+        "C": "Garnet"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote the ballet music for 'The Rite of Spring'?",
+      "answers": {
+        "A": "Sergei Rachmaninoff",
+        "B": "Igor Stravinsky",
+        "C": "Pyotr Tchaikovsky"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the plant transports sugars from leaves to other parts of the organism?",
+      "answers": {
+        "A": "Phloem",
+        "B": "Xylem",
+        "C": "Epidermis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the first person to fly solo across the Atlantic Ocean nonstop, landing in Paris in 1927.",
+      "answers": {
+        "A": "Charles Lindbergh",
+        "B": "Amelia Earhart",
+        "C": "Howard Hughes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a triangular section of wall that supports a dome over a square space?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Entablature",
+        "C": "Pendentive"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country contains the world's largest natural underground cave chamber, Sarawak Chamber?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Malaysia",
+        "C": "Vietnam"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the microscopic organism that can survive extreme radiation, dehydration and temperatures?",
+      "answers": {
+        "A": "Amoeba",
+        "B": "Tardigrade",
+        "C": "Paramecium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which movement is Salvador Dalí most closely associated with?",
+      "answers": {
+        "A": "Surrealism",
+        "B": "Realism",
+        "C": "Baroque"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What can fossil pollen reveal about ancient environments?",
+      "answers": {
+        "A": "The exact speed of ancient animals",
+        "B": "The mass of extinct predators",
+        "C": "Past vegetation and environmental conditions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What material is traditionally used as the primary ingredient in porcelain?",
+      "answers": {
+        "A": "Kaolin clay",
+        "B": "Granite",
+        "C": "Limestone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the device that converts sound into electrical signals?",
+      "answers": {
+        "A": "Amplifier",
+        "B": "Microphone",
+        "C": "Speaker"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are transiting exoplanets particularly valuable for atmospheric research?",
+      "answers": {
+        "A": "Their atmospheres can absorb specific wavelengths of starlight passing through them",
+        "B": "They always produce visible auroras",
+        "C": "Their atmospheres emit stronger light than their host stars"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the word 'sushi' traditionally refer to?",
+      "answers": {
+        "A": "Raw fish",
+        "B": "Vinegared rice",
+        "C": "Seaweed"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Where are most nonmetals located on the periodic table?",
+      "answers": {
+        "A": "Upper right",
+        "B": "Lower left",
+        "C": "Center only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is commonly called the 'king of instruments' because of its size and versatility?",
+      "answers": {
+        "A": "Pipe organ",
+        "B": "Piano",
+        "C": "Tuba"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer disappeared during an expedition searching for the Northwest Passage in 1611?",
+      "answers": {
+        "A": "James Cook",
+        "B": "Henry Hudson",
+        "C": "John Cabot"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient mechanical device used heated air to open temple doors automatically?",
+      "answers": {
+        "A": "Antikythera Mechanism",
+        "B": "Hero's temple door mechanism",
+        "C": "Archimedes' screw"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which optical device separates incoming light into its component wavelengths for scientific analysis?",
+      "answers": {
+        "A": "Spectroscope",
+        "B": "Barometer",
+        "C": "Calorimeter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist is famously associated with the discovery of penicillin?",
+      "answers": {
+        "A": "Alexander Fleming",
+        "B": "Louis Pasteur",
+        "C": "Gregor Mendel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What process turns loose sediments into solid sedimentary rock?",
+      "answers": {
+        "A": "Compaction and cementation",
+        "B": "Evaporation and melting",
+        "C": "Fusion and crystallization"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the boundary beyond which a river begins to deposit sediment because it loses energy?",
+      "answers": {
+        "A": "Watershed",
+        "B": "Divide",
+        "C": "Base level"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which human organ contains the cochlea?",
+      "answers": {
+        "A": "Eye",
+        "B": "Ear",
+        "C": "Nose"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which substance is primarily responsible for the pungent heat of chilli peppers?",
+      "answers": {
+        "A": "Capsaicin",
+        "B": "Allicin",
+        "C": "Piperine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese art of repairing broken pottery with lacquer mixed with powdered gold or other metals?",
+      "answers": {
+        "A": "Kintsugi",
+        "B": "Origami",
+        "C": "Ikebana"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which traditional Japanese technique involves repairing broken pottery with lacquer mixed with precious metal powder?",
+      "answers": {
+        "A": "Kintsugi",
+        "B": "Sashiko",
+        "C": "Shodo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the hormone that helps regulate blood calcium levels by increasing calcium concentration in the blood?",
+      "answers": {
+        "A": "Parathyroid hormone",
+        "B": "Insulin",
+        "C": "Melatonin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why were many early wooden castle structures later replaced or reinforced with stone?",
+      "answers": {
+        "A": "Stone was lighter than timber",
+        "B": "Stone could float in flooded moats",
+        "C": "Stone was generally more durable and resistant to fire"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist developed the first successful rabies vaccine?",
+      "answers": {
+        "A": "Alexander Fleming",
+        "B": "Robert Koch",
+        "C": "Louis Pasteur"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: In photography, the aperture controls the amount of ______ entering the camera through the lens.",
+      "answers": {
+        "A": "Sound",
+        "B": "Colour",
+        "C": "Light"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which board game would you encounter the terms 'Boggle', 'Quackle' and 'triple-word score'?",
+      "answers": {
+        "A": "Scrabble",
+        "B": "Backgammon",
+        "C": "Cluedo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient archaeological site of Angkor Wat?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Thailand",
+        "C": "Vietnam"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of a capacitor in an electrical circuit?",
+      "answers": {
+        "A": "Convert alternating current into direct current",
+        "B": "Store electrical energy in an electric field",
+        "C": "Increase electrical resistance"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the architectural feature that transfers the weight of a dome onto supporting piers?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Cornice",
+        "C": "Balustrade"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is wave interference in ocean navigation?",
+      "answers": {
+        "A": "The complete disappearance of all ocean currents",
+        "B": "The interaction of waves that can produce changing patterns of wave height",
+        "C": "The conversion of waves into underwater earthquakes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the scientific principle: For every action, there is an equal and opposite ____.",
+      "answers": {
+        "A": "Acceleration",
+        "B": "Reaction",
+        "C": "Attraction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the traditional Japanese art of growing miniature trees?",
+      "answers": {
+        "A": "Bonsai",
+        "B": "Ikebana",
+        "C": "Origami"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a mathematical constant approximately equal to 2.71828, and I frequently appear in exponential growth and compound interest. What am I?",
+      "answers": {
+        "A": "Euler's number",
+        "B": "Pi",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has a specialised tongue that can extend a considerable distance to capture ants and termites?",
+      "answers": {
+        "A": "Armadillo",
+        "B": "Pangolin",
+        "C": "Meerkat"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What process turns loose sediment into sedimentary rock?",
+      "answers": {
+        "A": "Melting and crystallization",
+        "B": "Radioactive decay",
+        "C": "Compaction and cementation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet's largest moon, Ganymede, is actually larger in diameter than the planet Mercury?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Uranus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the membrane that regulates the movement of substances into and out of a cell?",
+      "answers": {
+        "A": "Nuclear envelope",
+        "B": "Cell wall",
+        "C": "Plasma membrane"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the fusion of male and female gametes in plants called?",
+      "answers": {
+        "A": "Fertilization",
+        "B": "Pollination",
+        "C": "Transpiration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the international organisation established in 1945 to promote international peace and cooperation?",
+      "answers": {
+        "A": "League of Nations",
+        "B": "United Nations",
+        "C": "European Union"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the amount of moisture in the atmosphere?",
+      "answers": {
+        "A": "Hygrometer",
+        "B": "Anemometer",
+        "C": "Seismometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the brain controls balance and coordination?",
+      "answers": {
+        "A": "Cerebrum",
+        "B": "Medulla",
+        "C": "Cerebellum"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the thin membrane that separates the middle ear from the external ear?",
+      "answers": {
+        "A": "Cochlea",
+        "B": "Tympanic membrane",
+        "C": "Eustachian tube"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

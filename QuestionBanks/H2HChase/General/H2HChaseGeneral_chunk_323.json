@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which marine animal is known for its ability to change colour and texture rapidly?",
+      "answers": {
+        "A": "Sea turtle",
+        "B": "Cuttlefish",
+        "C": "Manatee"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Japanese method of repairing lacquerware with gold or silver powder?",
+      "answers": {
+        "A": "Maki-e",
+        "B": "Urushi",
+        "C": "Raku"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country was formerly ruled by the dynasty known as the Qing?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has exceptionally long legs and a long neck for browsing vegetation?",
+      "answers": {
+        "A": "Giraffe",
+        "B": "Gorilla",
+        "C": "Wombat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Egyptian god was commonly depicted with a falcon head?",
+      "answers": {
+        "A": "Horus",
+        "B": "Osiris",
+        "C": "Ptah"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the purpose of a compass rose on a nautical chart?",
+      "answers": {
+        "A": "To indicate ocean temperatures",
+        "B": "To identify underwater hazards",
+        "C": "To display cardinal and intermediate directions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architect designed the Louvre Pyramid in Paris?",
+      "answers": {
+        "A": "I. M. Pei",
+        "B": "Renzo Piano",
+        "C": "Santiago Calatrava"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bacterial genus includes the species that causes tetanus?",
+      "answers": {
+        "A": "Staphylococcus",
+        "B": "Clostridium",
+        "C": "Lactobacillus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the transparent tissue covering the front of the human eye?",
+      "answers": {
+        "A": "Retina",
+        "B": "Cornea",
+        "C": "Sclera"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the traditional Indian art of applying decorative patterns with henna called?",
+      "answers": {
+        "A": "Rangoli",
+        "B": "Kolam",
+        "C": "Mehndi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which hormone regulates the body's metabolic rate?",
+      "answers": {
+        "A": "Insulin",
+        "B": "Cortisol",
+        "C": "Thyroxine"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process by which bacteria exchange genetic material through direct contact?",
+      "answers": {
+        "A": "Conjugation",
+        "B": "Budding",
+        "C": "Binary fission"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional African percussion instrument made from a hollowed-out wooden shell and a stretched animal-skin head?",
+      "answers": {
+        "A": "Djembe",
+        "B": "Mbira",
+        "C": "Kora"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What did the Hippocratic approach generally emphasize when explaining disease?",
+      "answers": {
+        "A": "Natural causes rather than solely supernatural explanations",
+        "B": "Astrological predictions",
+        "C": "Magical incantations alone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous painter created The Kiss?",
+      "answers": {
+        "A": "Edvard Munch",
+        "B": "Egon Schiele",
+        "C": "Gustav Klimt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the world's oldest surviving national flag design, dating back to the 13th century?",
+      "answers": {
+        "A": "Denmark",
+        "B": "Austria",
+        "C": "Switzerland"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bone is commonly called the breastbone?",
+      "answers": {
+        "A": "Clavicle",
+        "B": "Scapula",
+        "C": "Sternum"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the title of the Lumière brothers' 1895 film showing workers leaving a factory?",
+      "answers": {
+        "A": "The Arrival of a Train",
+        "B": "Workers Leaving the Lumière Factory",
+        "C": "The Sprinkler Sprinkled"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's oldest continuously inhabited city often cited as Damascus?",
+      "answers": {
+        "A": "Syria",
+        "B": "Lebanon",
+        "C": "Jordan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main reason glass appears transparent to visible light?",
+      "answers": {
+        "A": "Visible light is largely transmitted rather than absorbed or scattered",
+        "B": "Glass contains no atoms",
+        "C": "Light travels infinitely fast through glass"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has a large canyon system called Valles Marineris?",
+      "answers": {
+        "A": "Mars",
+        "B": "Mercury",
+        "C": "Venus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a human red blood cell contains the protein responsible for transporting oxygen?",
+      "answers": {
+        "A": "Cell membrane",
+        "B": "Mitochondria",
+        "C": "Haemoglobin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Shakespearean tragedy features the characters Iago, Desdemona and Cassio?",
+      "answers": {
+        "A": "King Lear",
+        "B": "Othello",
+        "C": "Macbeth"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the musical technique of rapidly alternating between two adjacent notes?",
+      "answers": {
+        "A": "Arpeggio",
+        "B": "Trill",
+        "C": "Glissando"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the protective layer of gas surrounding Earth that absorbs much of the Sun's harmful ultraviolet radiation?",
+      "answers": {
+        "A": "Troposphere",
+        "B": "Ionosphere",
+        "C": "Ozone layer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who created the painting The Night Watch?",
+      "answers": {
+        "A": "Rembrandt",
+        "B": "Johannes Vermeer",
+        "C": "Peter Paul Rubens"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What causes the characteristic reddish appearance of the planet Mars?",
+      "answers": {
+        "A": "Methane clouds",
+        "B": "Volcanic ash",
+        "C": "Iron oxide on its surface"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architect designed the distinctive Sydney Opera House, whose roof resembles a series of sails?",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Jørn Utzon",
+        "C": "Renzo Piano"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why is grog sometimes added to clay?",
+      "answers": {
+        "A": "To improve texture and reduce shrinkage",
+        "B": "To make the clay edible",
+        "C": "To prevent all firing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal is known for changing colour and texture to camouflage itself?",
+      "answers": {
+        "A": "Manatee",
+        "B": "Blue whale",
+        "C": "Cuttlefish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many knights does each player start with?",
+      "answers": {
+        "A": "2",
+        "B": "3",
+        "C": "4"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice is obtained from the dried bark of an evergreen tree?",
+      "answers": {
+        "A": "Nutmeg",
+        "B": "Cinnamon",
+        "C": "Clove"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the ancient city of Dubrovnik?",
+      "answers": {
+        "A": "Greece",
+        "B": "Slovenia",
+        "C": "Croatia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process by which a liquid turns into a gas at its surface below its boiling point?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Freezing",
+        "C": "Evaporation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for an animal that eats both plants and other animals?",
+      "answers": {
+        "A": "Carnivore",
+        "B": "Omnivore",
+        "C": "Herbivore"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the boundary between two air masses called?",
+      "answers": {
+        "A": "Jet stream",
+        "B": "Front",
+        "C": "Isobar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a tendril in many climbing plants?",
+      "answers": {
+        "A": "A slender structure that can coil around supports",
+        "B": "A specialized flower that produces nectar",
+        "C": "A type of underground bulb"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Greek mathematician famously calculated an approximation of pi using polygons?",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Thales",
+        "C": "Ptolemy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the cell is responsible for controlling the movement of substances into and out of the cell?",
+      "answers": {
+        "A": "Nucleus",
+        "B": "Cell membrane",
+        "C": "Cytoplasm"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese art of repairing broken pottery with lacquer mixed with precious metal powder?",
+      "answers": {
+        "A": "Kintsugi",
+        "B": "Ikebana",
+        "C": "Shibori"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many carbon atoms are present in a benzene ring?",
+      "answers": {
+        "A": "Four",
+        "B": "Five",
+        "C": "Six"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country invented the traditional fermented tea drink kombucha in its earliest known historical form?",
+      "answers": {
+        "A": "Japan",
+        "B": "India",
+        "C": "China"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the ancient city of Taxila?",
+      "answers": {
+        "A": "Pakistan",
+        "B": "India",
+        "C": "Afghanistan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the highest blood pressure of any living animal, largely because of its unusually tall body?",
+      "answers": {
+        "A": "Giraffe",
+        "B": "Elephant",
+        "C": "Hippopotamus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In aviation, what does the abbreviation 'VFR' stand for?",
+      "answers": {
+        "A": "Variable Flight Regulation",
+        "B": "Visual Flight Rules",
+        "C": "Vertical Flight Range"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with inventing the croissant in its modern form?",
+      "answers": {
+        "A": "Austria",
+        "B": "France",
+        "C": "Belgium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ship carried Charles Darwin on his voyage that helped inspire his theory of evolution?",
+      "answers": {
+        "A": "HMS Beagle",
+        "B": "HMS Victory",
+        "C": "HMS Endeavour"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which economic term describes a market dominated by a small number of large firms?",
+      "answers": {
+        "A": "Monopoly",
+        "B": "Oligopoly",
+        "C": "Monopsony"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist is famous for creating the comic strip Peanuts?",
+      "answers": {
+        "A": "Charles M. Schulz",
+        "B": "Jim Davis",
+        "C": "Bill Watterson"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Bagan, famous for thousands of Buddhist temples and pagodas?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Myanmar",
+        "C": "Laos"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient library was located in Alexandria?",
+      "answers": {
+        "A": "Library of Alexandria",
+        "B": "Library of Pergamon",
+        "C": "Library of Nineveh"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician introduced the concept of zero as a number in the Indian mathematical tradition?",
+      "answers": {
+        "A": "Brahmagupta",
+        "B": "Aryabhata",
+        "C": "Bhaskara II"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which sport is the Ryder Cup contested?",
+      "answers": {
+        "A": "Tennis",
+        "B": "Golf",
+        "C": "Cricket"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal has blue blood because its blood contains the copper-based protein haemocyanin?",
+      "answers": {
+        "A": "Great white shark",
+        "B": "Horseshoe crab",
+        "C": "Blue whale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a digital library?",
+      "answers": {
+        "A": "A collection of digital resources made accessible through electronic systems",
+        "B": "A library containing only printed newspapers",
+        "C": "A library without any catalog"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the smallest prime number greater than 50?",
+      "answers": {
+        "A": "51",
+        "B": "53",
+        "C": "57"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does Fermat's Last Theorem state for integer n greater than 2?",
+      "answers": {
+        "A": "Every number is prime",
+        "B": "Every integer has a unique factorization",
+        "C": "xⁿ + yⁿ = zⁿ has no positive integer solutions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which organelle is primarily responsible for modifying, sorting and packaging proteins in a cell?",
+      "answers": {
+        "A": "Lysosome",
+        "B": "Ribosome",
+        "C": "Golgi apparatus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which projection preserves angles locally and is traditionally useful for navigation?",
+      "answers": {
+        "A": "Mercator",
+        "B": "Mollweide",
+        "C": "Goode homolosine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a unit of measurement equal to one trillionth of a second. What am I?",
+      "answers": {
+        "A": "Picosecond",
+        "B": "Nanosecond",
+        "C": "Microsecond"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the mathematical term for a number divisible only by 1 and itself?",
+      "answers": {
+        "A": "Prime number",
+        "B": "Composite number",
+        "C": "Integer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the famous ancient road connecting Rome with southern Italy?",
+      "answers": {
+        "A": "Appian Way",
+        "B": "Silk Road",
+        "C": "Royal Road"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure in Paris was designed by Gustave Eiffel's company?",
+      "answers": {
+        "A": "Arc de Triomphe",
+        "B": "Eiffel Tower",
+        "C": "Louvre Pyramid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chemical element is commonly responsible for producing a deep blue colour in historical glass?",
+      "answers": {
+        "A": "Gold",
+        "B": "Manganese",
+        "C": "Cobalt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the tool used by artists to blend charcoal or pastel?",
+      "answers": {
+        "A": "Blending stump",
+        "B": "Palette knife",
+        "C": "Compass"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a government in which religious leaders hold political power?",
+      "answers": {
+        "A": "Oligarchy",
+        "B": "Theocracy",
+        "C": "Plutocracy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese powdered green tea?",
+      "answers": {
+        "A": "Sencha",
+        "B": "Oolong",
+        "C": "Matcha"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The smallest country in the world by land area is ______.",
+      "answers": {
+        "A": "Monaco",
+        "B": "Vatican City",
+        "C": "San Marino"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country invented paper during ancient times?",
+      "answers": {
+        "A": "Egypt",
+        "B": "China",
+        "C": "Greece"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which branch of linguistics studies the meaning of words and sentences?",
+      "answers": {
+        "A": "Phonetics",
+        "B": "Semantics",
+        "C": "Morphology"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a cell is primarily responsible for modifying, sorting and packaging proteins?",
+      "answers": {
+        "A": "Golgi apparatus",
+        "B": "Ribosome",
+        "C": "Lysosome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the principal advantage of woodblock printing when reproducing a complete Chinese text?",
+      "answers": {
+        "A": "It requires no carving",
+        "B": "An entire page can be printed from one prepared block",
+        "C": "It automatically corrects spelling errors"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which of these is classified as an ice giant?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Jupiter",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the largest organ inside the human body?",
+      "answers": {
+        "A": "Lungs",
+        "B": "Brain",
+        "C": "Liver"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the autonomous region of Bougainville?",
+      "answers": {
+        "A": "Fiji",
+        "B": "Papua New Guinea",
+        "C": "Solomon Islands"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a beacon in navigation?",
+      "answers": {
+        "A": "A type of ocean current",
+        "B": "A measurement of latitude",
+        "C": "A marked object or signal used as a navigational reference"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which musical instrument has a mouthpiece, a long cylindrical tube and a sliding section that changes its pitch?",
+      "answers": {
+        "A": "Trombone",
+        "B": "Trumpet",
+        "C": "French horn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation built the city of Teotihuacan?",
+      "answers": {
+        "A": "Maya",
+        "B": "Teotihuacanos",
+        "C": "Inca"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation developed the quipu, a system of recording information using knotted cords?",
+      "answers": {
+        "A": "Roman",
+        "B": "Inca",
+        "C": "Minoan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary function of a chameleon changing its colour?",
+      "answers": {
+        "A": "Only to camouflage itself",
+        "B": "To generate body heat",
+        "C": "Communication and temperature regulation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation constructed the Great Zimbabwe stone complex?",
+      "answers": {
+        "A": "Phoenicians",
+        "B": "Shona",
+        "C": "Minoans"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which desert covers much of Botswana?",
+      "answers": {
+        "A": "Kalahari",
+        "B": "Sahara",
+        "C": "Atacama"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument produces sound using a rotating wheel rubbed against strings?",
+      "answers": {
+        "A": "Hurdy-gurdy",
+        "B": "Lute",
+        "C": "Mandolin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is famous for its ability to change colour to blend into its surroundings?",
+      "answers": {
+        "A": "Chameleon",
+        "B": "Meerkat",
+        "C": "Capybara"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artery is commonly palpated in the neck to check a pulse?",
+      "answers": {
+        "A": "Radial artery",
+        "B": "Carotid artery",
+        "C": "Brachial artery"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the boundary in Earth's atmosphere where temperatures begin increasing with altitude above the troposphere?",
+      "answers": {
+        "A": "Stratosphere",
+        "B": "Mesosphere",
+        "C": "Thermosphere"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which phenomenon causes the apparent bending of light when it passes from one transparent medium into another?",
+      "answers": {
+        "A": "Refraction",
+        "B": "Diffraction",
+        "C": "Interference"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a substrate in an enzyme-catalyzed reaction?",
+      "answers": {
+        "A": "The molecule upon which the enzyme acts",
+        "B": "The final cell produced by mitosis",
+        "C": "A type of genetic mutation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A ship travels through the Panama Canal. Which two oceans does the canal connect?",
+      "answers": {
+        "A": "Atlantic and Pacific",
+        "B": "Indian and Pacific",
+        "C": "Atlantic and Indian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer completed the first circumnavigation of the world after Ferdinand Magellan's death?",
+      "answers": {
+        "A": "Francis Drake",
+        "B": "Juan Sebastián Elcano",
+        "C": "James Cook"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country operates the world's only rotating restaurant located inside a television tower in Berlin?",
+      "answers": {
+        "A": "Germany",
+        "B": "Austria",
+        "C": "Switzerland"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The process by which a solid changes directly into a gas is called ______.",
+      "answers": {
+        "A": "Sublimation",
+        "B": "Condensation",
+        "C": "Deposition"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element was discovered by Marie and Pierre Curie in 1898 and named after Marie Curie's homeland?",
+      "answers": {
+        "A": "Polonium",
+        "B": "Radium",
+        "C": "Francium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who discovered the circulation of blood through the lungs in the 13th century?",
+      "answers": {
+        "A": "William Harvey",
+        "B": "Ibn al-Nafis",
+        "C": "Galen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is commonly used to measure electrical resistance?",
+      "answers": {
+        "A": "Voltmeter",
+        "B": "Ohmmeter",
+        "C": "Ammeter"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "A fair six-sided die is rolled. What is the probability of rolling a 3?",
+      "answers": {
+        "A": "1/3",
+        "B": "1/2",
+        "C": "1/6"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the ancient underground churches of Lalibela carved directly into rock?",
+      "answers": {
+        "A": "Ethiopia",
+        "B": "Egypt",
+        "C": "Jordan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are hydrothermal vent ecosystems often described as temporary or ephemeral habitats?",
+      "answers": {
+        "A": "They disappear every lunar month",
+        "B": "They are destroyed whenever ocean tides change",
+        "C": "Their geological activity can change or cease over relatively short timescales"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is traditionally used to measure the depth of water beneath a ship using sound waves?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Gyroscope",
+        "C": "Echosounder"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which organelle contains chlorophyll and carries out photosynthesis in plant cells?",
+      "answers": {
+        "A": "Mitochondrion",
+        "B": "Chloroplast",
+        "C": "Vacuole"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

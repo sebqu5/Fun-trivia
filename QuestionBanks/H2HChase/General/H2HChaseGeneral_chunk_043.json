@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the name of the traditional instrument used by sailors to measure the angle between a celestial object and the horizon?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Theodolite",
+        "C": "Barograph"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ancient structure was built as a tomb for the Mughal emperor Shah Jahan's wife?",
+      "answers": {
+        "A": "Red Fort",
+        "B": "Taj Mahal",
+        "C": "Qutub Minar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I developed the first practical incandescent light bulb and founded the company that became General Electric.",
+      "answers": {
+        "A": "Thomas Edison",
+        "B": "George Westinghouse",
+        "C": "Nikola Tesla"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the plant absorbs most water and minerals from the soil?",
+      "answers": {
+        "A": "Stem",
+        "B": "Leaves",
+        "C": "Root hairs"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I was the first woman to sail around the world, completing the voyage in 1768 aboard the ship Dolphin.",
+      "answers": {
+        "A": "Jeanne Baret",
+        "B": "No woman completed this voyage",
+        "C": "Mary Kingsley"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of bridge uses a triangular framework to distribute structural loads?",
+      "answers": {
+        "A": "Truss bridge",
+        "B": "Suspension bridge",
+        "C": "Cantilever arch bridge"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the first person to fly solo across the Atlantic Ocean, landing in Paris in 1927.",
+      "answers": {
+        "A": "Charles Lindbergh",
+        "B": "Amelia Earhart",
+        "C": "Orville Wright"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal has a transparent body and belongs to the group known as comb jellies?",
+      "answers": {
+        "A": "Sea cucumber",
+        "B": "Portuguese man o' war",
+        "C": "Ctenophore"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary purpose of the Panama Canal's lock system?",
+      "answers": {
+        "A": "To raise and lower ships between different water levels",
+        "B": "To remove salt from seawater",
+        "C": "To prevent ocean currents entering the canal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the conversion of a solid directly into a gas without passing through the liquid phase?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Sublimation",
+        "C": "Deposition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilization built the city of Petra?",
+      "answers": {
+        "A": "Etruscans",
+        "B": "Minoans",
+        "C": "Nabataeans"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where a liquid forms a curved surface inside a narrow tube?",
+      "answers": {
+        "A": "Diffusion",
+        "B": "Osmosis",
+        "C": "Capillarity"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country contains the ancient city of Bagan, famous for its thousands of Buddhist temples?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Myanmar",
+        "C": "Cambodia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient writing material made from the processed stems of a river plant?",
+      "answers": {
+        "A": "Parchment",
+        "B": "Vellum",
+        "C": "Papyrus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist established the foundations of modern taxonomy and binomial nomenclature?",
+      "answers": {
+        "A": "Carl Linnaeus",
+        "B": "Gregor Mendel",
+        "C": "Alfred Russel Wallace"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ship carried Charles Darwin on his voyage that helped develop his theory of evolution?",
+      "answers": {
+        "A": "HMS Endeavour",
+        "B": "HMS Beagle",
+        "C": "HMS Victory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is an alloy?",
+      "answers": {
+        "A": "A material made by combining two or more elements, at least one usually being a metal",
+        "B": "A pure chemical element",
+        "C": "A naturally occurring crystal only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical constant is represented by the ratio of a circle's circumference to its diameter?",
+      "answers": {
+        "A": "Pi",
+        "B": "Euler's number",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has copper-based blood that appears blue because it uses haemocyanin to transport oxygen?",
+      "answers": {
+        "A": "Horseshoe crab",
+        "B": "Atlantic salmon",
+        "C": "Common octopus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer was known for his unfinished Requiem, completed after his death by other musicians?",
+      "answers": {
+        "A": "Wolfgang Amadeus Mozart",
+        "B": "Franz Schubert",
+        "C": "Johannes Brahms"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does ESC commonly stand for in modern vehicles?",
+      "answers": {
+        "A": "Electronic Stability Control",
+        "B": "Engine Speed Converter",
+        "C": "Emergency Steering Clutch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indian architectural structure used to collect and store rainwater, often with elaborate steps?",
+      "answers": {
+        "A": "Stepwell",
+        "B": "Stupa",
+        "C": "Gopuram"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure in India was built by Emperor Shah Jahan?",
+      "answers": {
+        "A": "Qutub Minar",
+        "B": "Taj Mahal",
+        "C": "India Gate"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Egyptian god was associated with chaos, deserts, and storms?",
+      "answers": {
+        "A": "Sobek",
+        "B": "Set",
+        "C": "Khnum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Indian string instrument with a long neck and movable frets?",
+      "answers": {
+        "A": "Sitar",
+        "B": "Sarangi",
+        "C": "Tabla"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed some of the earliest known systems of astronomical observation and star cataloguing?",
+      "answers": {
+        "A": "Babylonians",
+        "B": "Vikings",
+        "C": "Aztecs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature allows the Pantheon in Rome to illuminate its interior through a circular opening in its dome?",
+      "answers": {
+        "A": "Lantern",
+        "B": "Oculus",
+        "C": "Triforium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous monument is located in the city of Agra?",
+      "answers": {
+        "A": "Taj Mahal",
+        "B": "Golden Temple",
+        "C": "India Gate"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Roman structure was originally built as a temple dedicated to all the gods?",
+      "answers": {
+        "A": "Pantheon",
+        "B": "Colosseum",
+        "C": "Trajan's Column"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the principal language of ancient Athens?",
+      "answers": {
+        "A": "Greek",
+        "B": "Latin",
+        "C": "Egyptian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author wrote the novel Frankenstein?",
+      "answers": {
+        "A": "Jane Austen",
+        "B": "Mary Shelley",
+        "C": "Emily Brontë"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical method is used to approximate solutions to equations by repeatedly narrowing an interval containing a root?",
+      "answers": {
+        "A": "Bisection method",
+        "B": "Cramer's rule",
+        "C": "Gaussian elimination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Nobel Prize-winning author wrote One Hundred Years of Solitude?",
+      "answers": {
+        "A": "Jorge Luis Borges",
+        "B": "Gabriel García Márquez",
+        "C": "Mario Vargas Llosa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many bones are found in the human middle ear on each side?",
+      "answers": {
+        "A": "Two",
+        "B": "Three",
+        "C": "Four"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the word 'etymology' refer to?",
+      "answers": {
+        "A": "The study of sentence structure",
+        "B": "The study of word origins",
+        "C": "The study of handwriting"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which year was the first modern FIFA World Cup held?",
+      "answers": {
+        "A": "1924",
+        "B": "1930",
+        "C": "1938"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has the tallest known volcano in the solar system?",
+      "answers": {
+        "A": "Earth",
+        "B": "Venus",
+        "C": "Mars"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is credited with inventing the printing press using movable metal type?",
+      "answers": {
+        "A": "Germany",
+        "B": "Korea",
+        "C": "Italy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Indian architectural structure used to collect and store rainwater, often featuring descending steps?",
+      "answers": {
+        "A": "Stupa",
+        "B": "Gopuram",
+        "C": "Stepwell"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist pioneered the technique of photomontage in the Dada movement?",
+      "answers": {
+        "A": "Hannah Höch",
+        "B": "Piet Mondrian",
+        "C": "Paul Klee"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bridge type is generally considered the simplest structural form?",
+      "answers": {
+        "A": "Suspension bridge",
+        "B": "Cable-stayed bridge",
+        "C": "Beam bridge"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which nutrient is the body's main source of readily available energy?",
+      "answers": {
+        "A": "Protein",
+        "B": "Carbohydrate",
+        "C": "Minerals"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical branch focuses on the study of rates of change and accumulated quantities?",
+      "answers": {
+        "A": "Number theory",
+        "B": "Calculus",
+        "C": "Combinatorics"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet is often called Earth's sister planet because of its similar size and mass?",
+      "answers": {
+        "A": "Venus",
+        "B": "Mars",
+        "C": "Mercury"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the study of the origin and history of place names?",
+      "answers": {
+        "A": "Etymology",
+        "B": "Topography",
+        "C": "Toponymy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the scientific study of the relationship between organisms and their environment?",
+      "answers": {
+        "A": "Ecology",
+        "B": "Genetics",
+        "C": "Morphology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which literary work begins with the sentence 'Call me Ishmael'?",
+      "answers": {
+        "A": "Moby-Dick",
+        "B": "Treasure Island",
+        "C": "The Old Man and the Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I was the first person to circumnavigate the globe, although I died before the voyage was completed. Who am I?",
+      "answers": {
+        "A": "Ferdinand Magellan",
+        "B": "Francis Drake",
+        "C": "James Cook"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organelle is often described as the powerhouse of the cell because it produces most of its ATP?",
+      "answers": {
+        "A": "Mitochondrion",
+        "B": "Ribosome",
+        "C": "Golgi apparatus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the moon Europa, considered a candidate for a subsurface ocean?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Mars"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "During electrolysis, what happens at the anode?",
+      "answers": {
+        "A": "Oxidation",
+        "B": "Reduction",
+        "C": "Condensation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which historical figure was the first woman to win a Nobel Prize?",
+      "answers": {
+        "A": "Marie Curie",
+        "B": "Bertha von Suttner",
+        "C": "Selma Lagerlöf"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European country has the exclave of Nakhchivan separated from its main territory?",
+      "answers": {
+        "A": "Armenia",
+        "B": "Azerbaijan",
+        "C": "Georgia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which year was the first commercial compact disc player released?",
+      "answers": {
+        "A": "1982",
+        "B": "1975",
+        "C": "1990"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What causes the distinctive smell sometimes noticed after a rain shower?",
+      "answers": {
+        "A": "Ozone produced by lightning alone",
+        "B": "Petrichor, involving compounds including geosmin",
+        "C": "Evaporating atmospheric nitrogen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which noble gas is commonly used in illuminated advertising signs?",
+      "answers": {
+        "A": "Argon",
+        "B": "Krypton",
+        "C": "Neon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which musical instrument uses a double reed?",
+      "answers": {
+        "A": "Flute",
+        "B": "Oboe",
+        "C": "Trumpet"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process used by plants to convert atmospheric nitrogen into ammonia?",
+      "answers": {
+        "A": "Nitrogen fixation",
+        "B": "Photosynthesis",
+        "C": "Transpiration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician wrote the book Elements, a foundational work of geometry?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Pythagoras",
+        "C": "Apollonius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea lies between the Italian Peninsula and the Balkan Peninsula?",
+      "answers": {
+        "A": "Aegean Sea",
+        "B": "Adriatic Sea",
+        "C": "Tyrrhenian Sea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Phoenician city that is located in modern-day Lebanon and was famous for its purple dye?",
+      "answers": {
+        "A": "Byblos",
+        "B": "Tyre",
+        "C": "Sidon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which language was the original source of the word algebra?",
+      "answers": {
+        "A": "Greek",
+        "B": "Latin",
+        "C": "Arabic"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The conversion of liquid water into water vapour below its boiling point is called ______.",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the Japanese term 'tsunami' literally mean?",
+      "answers": {
+        "A": "Harbour wave",
+        "B": "Great earthquake",
+        "C": "Ocean storm"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the instrument used to observe distant stars and planets?",
+      "answers": {
+        "A": "Microscope",
+        "B": "Telescope",
+        "C": "Periscope"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the line that joins points of equal atmospheric pressure on a weather map?",
+      "answers": {
+        "A": "Isotherm",
+        "B": "Isohyet",
+        "C": "Isobar"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical constant representing the ratio of a circle's circumference to its diameter?",
+      "answers": {
+        "A": "Euler's number",
+        "B": "Golden ratio",
+        "C": "Pi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient region is particularly associated with the early development of glassblowing?",
+      "answers": {
+        "A": "The Syro-Palestinian region",
+        "B": "Scandinavia",
+        "C": "The British Isles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which modern-day country did the ancient Olympic Games originate?",
+      "answers": {
+        "A": "Greece",
+        "B": "Italy",
+        "C": "Turkey"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which historical figure was the first woman to win a Nobel Prize in Physics?",
+      "answers": {
+        "A": "Marie Curie",
+        "B": "Lise Meitner",
+        "C": "Maria Goeppert Mayer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient structure in India was built as a monumental mausoleum by Emperor Shah Jahan?",
+      "answers": {
+        "A": "Qutub Minar",
+        "B": "Taj Mahal",
+        "C": "Hawa Mahal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animated character was created by Otto Messmer for the Pat Sullivan studio?",
+      "answers": {
+        "A": "Felix the Cat",
+        "B": "Mickey Mouse",
+        "C": "Woody Woodpecker"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the world's only naturally occurring navigable river that flows both north and south along different sections of its course?",
+      "answers": {
+        "A": "Colombia",
+        "B": "Guatemala",
+        "C": "Peru"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are aircraft windows generally rounded rather than square?",
+      "answers": {
+        "A": "To improve visibility",
+        "B": "To reduce stress concentrations around the windows",
+        "C": "To reduce cabin noise"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the knotted-string recording system used by the Incas for administrative and numerical information?",
+      "answers": {
+        "A": "Codex",
+        "B": "Abacus",
+        "C": "Quipu"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical theorem states that every non-constant polynomial with complex coefficients has at least one complex root?",
+      "answers": {
+        "A": "Fundamental theorem of algebra",
+        "B": "Pythagorean theorem",
+        "C": "Fermat's last theorem"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which epic tells of the adventures of Odysseus after the Trojan War?",
+      "answers": {
+        "A": "Iliad",
+        "B": "Odyssey",
+        "C": "Aeneid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is famous for the traditional textile art known as batik, involving wax-resist dyeing?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Vietnam",
+        "C": "Indonesia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the extensive underground city of Derinkuyu?",
+      "answers": {
+        "A": "Romans",
+        "B": "Byzantines",
+        "C": "Hittites"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which city would you find the historic Hagia Sophia?",
+      "answers": {
+        "A": "Istanbul",
+        "B": "Athens",
+        "C": "Cairo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is traditionally associated with measuring the speed of a ship through water using a line and a weighted wooden board?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Astrolabe",
+        "C": "Chip log"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who painted the ceiling of the Sistine Chapel, including the famous Creation of Adam?",
+      "answers": {
+        "A": "Raphael",
+        "B": "Leonardo da Vinci",
+        "C": "Michelangelo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many players are on a volleyball team on court at one time?",
+      "answers": {
+        "A": "Five",
+        "B": "Seven",
+        "C": "Six"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional West African string instrument with a large calabash resonator?",
+      "answers": {
+        "A": "Kora",
+        "B": "Didgeridoo",
+        "C": "Balalaika"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which railway connects Moscow with the Russian Far East, ending at Vladivostok?",
+      "answers": {
+        "A": "Orient Express",
+        "B": "Trans-Siberian Railway",
+        "C": "Indian Pacific"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the Latin name for the concrete construction technique used extensively by the Romans?",
+      "answers": {
+        "A": "Opus reticulatum",
+        "B": "Opus caementicium",
+        "C": "Opus sectile"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the scientific term: The boundary around a black hole beyond which nothing can escape is called the event ____.",
+      "answers": {
+        "A": "Horizon",
+        "B": "Threshold",
+        "C": "Singularity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the abbreviation PDF stand for?",
+      "answers": {
+        "A": "Portable Document Format",
+        "B": "Personal Data File",
+        "C": "Programmed Document Function"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I designed the famous Barcelona church, the Sagrada Família, but died before its completion.",
+      "answers": {
+        "A": "Antoni Gaudí",
+        "B": "Frank Lloyd Wright",
+        "C": "Le Corbusier"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which light bends as it passes between materials of different optical densities?",
+      "answers": {
+        "A": "Reflection",
+        "B": "Diffraction",
+        "C": "Refraction"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is provenance research concerned with?",
+      "answers": {
+        "A": "Tracing the history and origin of an artifact or collection",
+        "B": "Determining the weather at an archaeological site",
+        "C": "Measuring the hardness of soil"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which group of trees commonly forms ectomycorrhizal associations?",
+      "answers": {
+        "A": "Pines, oaks and birches",
+        "B": "Cacti and most succulents",
+        "C": "Aquatic algae"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "The ancient city of Petra, famous for its rock-cut architecture, is located in which present-day country?",
+      "answers": {
+        "A": "Jordan",
+        "B": "Lebanon",
+        "C": "Egypt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the painting technique known as chiaroscuro?",
+      "answers": {
+        "A": "Caravaggio",
+        "B": "Claude Monet",
+        "C": "Jackson Pollock"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a spinning object resists changes to the direction of its rotation axis?",
+      "answers": {
+        "A": "Gyroscopic effect",
+        "B": "Doppler effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the largest known system of planetary rings?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Saturn",
+        "C": "Neptune"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was a mathematician from ancient Greece who calculated an remarkably accurate estimate of Earth's circumference using shadows and geometry.",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Eratosthenes",
+        "C": "Aristarchus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mountain range separates much of Europe from Asia in Russia?",
+      "answers": {
+        "A": "Caucasus Mountains",
+        "B": "Ural Mountains",
+        "C": "Carpathian Mountains"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Scottish garment usually worn as a knee-length pleated skirt?",
+      "answers": {
+        "A": "Kilt",
+        "B": "Dirndl",
+        "C": "Sarong"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician was born in Pisa and is associated with the sequence named after him?",
+      "answers": {
+        "A": "Fibonacci",
+        "B": "Euclid",
+        "C": "Pacioli"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

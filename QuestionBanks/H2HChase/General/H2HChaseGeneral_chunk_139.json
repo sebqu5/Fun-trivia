@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Complete the expression: The square root of 144 is ____.",
+      "answers": {
+        "A": "12",
+        "B": "14",
+        "C": "16"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the volume of a cube with side length 3?",
+      "answers": {
+        "A": "27",
+        "B": "9",
+        "C": "18"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist first proposed the concept of continental drift in the early twentieth century?",
+      "answers": {
+        "A": "Alfred Wegener",
+        "B": "Harry Hess",
+        "C": "Arthur Holmes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the basic structural and functional unit of the nervous system?",
+      "answers": {
+        "A": "Neuron",
+        "B": "Alveolus",
+        "C": "Nephron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is the only one capable of flying backwards for sustained periods?",
+      "answers": {
+        "A": "Swift",
+        "B": "Kingfisher",
+        "C": "Hummingbird"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the Japanese monetary unit?",
+      "answers": {
+        "A": "Won",
+        "B": "Yen",
+        "C": "Baht"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known for changing its colour to communicate and camouflage?",
+      "answers": {
+        "A": "Iguana",
+        "B": "Gecko",
+        "C": "Chameleon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the sentence: The study of fungi is known as ____.",
+      "answers": {
+        "A": "Mycology",
+        "B": "Entomology",
+        "C": "Bryology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the tiny pores on the surface of leaves that regulate gas exchange?",
+      "answers": {
+        "A": "Stomata",
+        "B": "Xylem",
+        "C": "Chloroplasts"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which whale has the largest brain of any known animal?",
+      "answers": {
+        "A": "Sperm whale",
+        "B": "Humpback whale",
+        "C": "Gray whale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the world's largest underground salt mine at Sifto?",
+      "answers": {
+        "A": "Canada",
+        "B": "Poland",
+        "C": "Germany"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which two major island destinations were connected by Hōkūleʻa's famous traditional-navigation voyage in 1976?",
+      "answers": {
+        "A": "Hawaii and New Zealand",
+        "B": "Hawaii and Tahiti",
+        "C": "Samoa and Fiji"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the architectural feature that channels rainwater from a roof through a projecting spout, often decorated with a grotesque face?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Gargoyle",
+        "C": "Cornice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is famous for the traditional dance called the tarantella?",
+      "answers": {
+        "A": "Italy",
+        "B": "Spain",
+        "C": "France"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process used to convert sunlight directly into electricity?",
+      "answers": {
+        "A": "Electrolysis",
+        "B": "Photovoltaic conversion",
+        "C": "Geothermal conversion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the enzyme that unwinds DNA during replication?",
+      "answers": {
+        "A": "DNA ligase",
+        "B": "Helicase",
+        "C": "DNA polymerase"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are karakuri ningyō historically important to the development of Japanese engineering?",
+      "answers": {
+        "A": "They introduced computer programming to Japan",
+        "B": "They eliminated the need for mechanical craftsmanship",
+        "C": "They helped develop traditions of precision craftsmanship, mechanical design and automation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea separates the Scandinavian Peninsula from Denmark?",
+      "answers": {
+        "A": "Adriatic Sea",
+        "B": "Skagerrak",
+        "C": "Aegean Sea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the psychological phenomenon where people see patterns in random information?",
+      "answers": {
+        "A": "Habituation",
+        "B": "Apophenia",
+        "C": "Priming"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which escapement became an important improvement for pendulum clocks during the 17th century?",
+      "answers": {
+        "A": "Verge escapement",
+        "B": "Grasshopper escapement",
+        "C": "Anchor escapement"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "The Treaty of Tordesillas in 1494 divided newly explored lands outside Europe between which two countries?",
+      "answers": {
+        "A": "England and France",
+        "B": "Spain and Portugal",
+        "C": "Netherlands and Spain"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are traditional Venetian buildings often constructed on wooden piles?",
+      "answers": {
+        "A": "To anchor foundations in the soft, waterlogged ground",
+        "B": "To protect buildings from earthquakes",
+        "C": "To provide underground ventilation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who sculpted the famous statue The Thinker?",
+      "answers": {
+        "A": "Auguste Rodin",
+        "B": "Michelangelo",
+        "C": "Donatello"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which space telescope discovered thousands of exoplanet candidates by monitoring stellar brightness?",
+      "answers": {
+        "A": "Kepler Space Telescope",
+        "B": "Chandra X-ray Observatory",
+        "C": "Hubble Space Telescope exclusively"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a word or phrase borrowed from another language with little or no translation?",
+      "answers": {
+        "A": "Loanword",
+        "B": "Onomatopoeia",
+        "C": "Neologism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist developed the first effective polio vaccine for widespread use in 1955?",
+      "answers": {
+        "A": "Albert Sabin",
+        "B": "Alexander Fleming",
+        "C": "Jonas Salk"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What scale is commonly used to categorize hurricane intensity?",
+      "answers": {
+        "A": "Fujita scale",
+        "B": "Beaufort scale",
+        "C": "Saffir-Simpson scale"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist created the famous painting The Garden of Earthly Delights?",
+      "answers": {
+        "A": "Pieter Bruegel the Elder",
+        "B": "Jan van Eyck",
+        "C": "Hieronymus Bosch"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature allows the dome of the Pantheon in Rome to have a large circular opening at its centre?",
+      "answers": {
+        "A": "Oculus",
+        "B": "Flying buttress",
+        "C": "Spandrel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Taxila, an important centre of Gandharan civilisation?",
+      "answers": {
+        "A": "Pakistan",
+        "B": "Afghanistan",
+        "C": "Nepal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of number is the square root of a negative number represented by?",
+      "answers": {
+        "A": "Rational number",
+        "B": "Irrational real number",
+        "C": "Imaginary number"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I painted The Garden of Earthly Delights, a triptych depicting fantastical scenes of humanity.",
+      "answers": {
+        "A": "Hieronymus Bosch",
+        "B": "Pieter Bruegel the Elder",
+        "C": "Jan van Eyck"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Japanese garment with wide sleeves?",
+      "answers": {
+        "A": "Sari",
+        "B": "Hanbok",
+        "C": "Kimono"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is famous for changing its skin color to aid camouflage?",
+      "answers": {
+        "A": "Chameleon",
+        "B": "Zebra",
+        "C": "Penguin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is the father of Cordelia in King Lear?",
+      "answers": {
+        "A": "King Duncan",
+        "B": "King Lear",
+        "C": "Duke Orsino"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet is known for having a faint ring system and 27 known major moons?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Portuguese music genre known for its melancholic style?",
+      "answers": {
+        "A": "Flamenco",
+        "B": "Tango",
+        "C": "Fado"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The scientific study of ancient human societies through material remains is called ____.",
+      "answers": {
+        "A": "Anthropology",
+        "B": "Archaeology",
+        "C": "Sociology"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The ancient Greek philosopher who taught Alexander the Great was ______.",
+      "answers": {
+        "A": "Aristotle",
+        "B": "Socrates",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature allows the dome of Rome's Pantheon to have a circular opening at its centre?",
+      "answers": {
+        "A": "Architrave",
+        "B": "Flying buttress",
+        "C": "Oculus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In traditional Japanese theatre, what is the name of the dramatic art form featuring elaborate costumes, stylised movements and distinctive makeup?",
+      "answers": {
+        "A": "Noh",
+        "B": "Kabuki",
+        "C": "Bunraku"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of a vehicle's seat belt?",
+      "answers": {
+        "A": "Improve engine efficiency",
+        "B": "Restrain occupants during sudden deceleration or a crash",
+        "C": "Reduce tire wear"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which vitamin is synthesised in human skin following exposure to ultraviolet B radiation?",
+      "answers": {
+        "A": "Vitamin D",
+        "B": "Vitamin C",
+        "C": "Vitamin K"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which natural substance is traditionally used as the standard for measuring the hardness of minerals at the top of the Mohs scale?",
+      "answers": {
+        "A": "Diamond",
+        "B": "Corundum",
+        "C": "Quartz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument has 88 keys in its standard modern form?",
+      "answers": {
+        "A": "Organ",
+        "B": "Piano",
+        "C": "Harpsichord"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical object has exactly one continuous surface and one edge?",
+      "answers": {
+        "A": "Klein bottle",
+        "B": "Möbius strip",
+        "C": "Torus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has a hexagon-shaped atmospheric storm surrounding its north pole?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Saturn",
+        "C": "Jupiter"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What Japanese term refers to the Mongol invasions of 1274 and 1281?",
+      "answers": {
+        "A": "Onin",
+        "B": "Genko",
+        "C": "Sengoku"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a country experiences stagflation, which two economic conditions occur simultaneously?",
+      "answers": {
+        "A": "High inflation and high unemployment",
+        "B": "Low inflation and rapid economic growth",
+        "C": "Falling prices and low unemployment"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I was developed by Tim Berners-Lee at CERN and became the foundation of the modern World Wide Web. What am I?",
+      "answers": {
+        "A": "The World Wide Web",
+        "B": "The Linux operating system",
+        "C": "The first email protocol"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blues guitarist was known for the song 'Killing Floor'?",
+      "answers": {
+        "A": "Muddy Waters",
+        "B": "Howlin' Wolf",
+        "C": "Son House"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which fictional detective was created by author Raymond Chandler?",
+      "answers": {
+        "A": "Philip Marlowe",
+        "B": "Sam Spade",
+        "C": "Nero Wolfe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese currency's smallest commonly used unit?",
+      "answers": {
+        "A": "Sen",
+        "B": "Yen",
+        "C": "Rin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main gas absorbed by plants during photosynthesis?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Nitrogen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Egyptian writing system deciphered using the Rosetta Stone?",
+      "answers": {
+        "A": "Demotic only",
+        "B": "Coptic",
+        "C": "Hieroglyphic writing"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which country would you find the Salar de Uyuni, the world's largest salt flat?",
+      "answers": {
+        "A": "Bolivia",
+        "B": "Chile",
+        "C": "Argentina"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese theatre tradition featuring elaborate costumes, stylised movement and dramatic makeup?",
+      "answers": {
+        "A": "Noh",
+        "B": "Bunraku",
+        "C": "Kabuki"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sugar has been associated with desiccation protection in certain anhydrobiotic organisms, although its importance varies among tardigrade species?",
+      "answers": {
+        "A": "Sucrose exclusively",
+        "B": "Trehalose",
+        "C": "Lactose"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country was the birthplace of the modern printing press developed by Johannes Gutenberg?",
+      "answers": {
+        "A": "Germany",
+        "B": "Italy",
+        "C": "Netherlands"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which medieval African kingdom was renowned for its extensive network of stone-walled settlements and trading centres around Lake Mutirikwe?",
+      "answers": {
+        "A": "Kingdom of Great Zimbabwe",
+        "B": "Kingdom of Benin",
+        "C": "Mali Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the optical phenomenon that creates a spectrum of colours when sunlight passes through raindrops?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Dispersion",
+        "C": "Interference"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does high turbidity in water generally indicate?",
+      "answers": {
+        "A": "Very high oxygen concentration",
+        "B": "A high concentration of suspended particles",
+        "C": "Complete absence of microorganisms"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is obtained from the dried flower buds of a tropical evergreen tree?",
+      "answers": {
+        "A": "Nutmeg",
+        "B": "Cinnamon",
+        "C": "Cloves"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which novel features the character Captain Ahab?",
+      "answers": {
+        "A": "Treasure Island",
+        "B": "Moby-Dick",
+        "C": "The Call of the Wild"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher famously wrote the phrase 'I think, therefore I am'?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "John Locke",
+        "C": "Immanuel Kant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which board game would you encounter the fictional locations Park Place and Boardwalk?",
+      "answers": {
+        "A": "Cluedo",
+        "B": "Monopoly",
+        "C": "Risk"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The scientific study of mosses is called ______.",
+      "answers": {
+        "A": "Lichenology",
+        "B": "Bryology",
+        "C": "Mycology"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the rate of rotation of a spinning object?",
+      "answers": {
+        "A": "Gyroscope",
+        "B": "Caliper",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What animation medium is especially associated with Wallace & Gromit?",
+      "answers": {
+        "A": "Computer-generated animation",
+        "B": "Clay or plasticine stop motion",
+        "C": "Hand-painted film"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European country has the city of Ghent?",
+      "answers": {
+        "A": "Netherlands",
+        "B": "Luxembourg",
+        "C": "Belgium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gas is used in many fire suppression systems because it can displace oxygen?",
+      "answers": {
+        "A": "Argon",
+        "B": "Helium",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is primarily responsible for the fizz in carbonated drinks?",
+      "answers": {
+        "A": "Carbon dioxide",
+        "B": "Oxygen",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sedimentary structure consists of inclined layers within a larger bed?",
+      "answers": {
+        "A": "Mud cracks",
+        "B": "Ripple marks",
+        "C": "Cross-bedding"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which pituitary hormone stimulates ovarian follicles?",
+      "answers": {
+        "A": "Follicle-stimulating hormone",
+        "B": "Luteinizing hormone",
+        "C": "Antidiuretic hormone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which structure in the brain plays a central role in forming and consolidating new memories?",
+      "answers": {
+        "A": "Amygdala",
+        "B": "Hippocampus",
+        "C": "Thalamus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which two different species benefit from living in close association?",
+      "answers": {
+        "A": "Mutualism",
+        "B": "Parasitism",
+        "C": "Amensalism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the value of the Roman numeral XLIX?",
+      "answers": {
+        "A": "39",
+        "B": "49",
+        "C": "59"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has a specialised organ called an ampullae of Lorenzini that detects electrical fields in water?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Swordfish",
+        "C": "Shark"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist is famous for creating the monumental sculpture Cloud Gate in Chicago?",
+      "answers": {
+        "A": "Antony Gormley",
+        "B": "Anish Kapoor",
+        "C": "Jeff Koons"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure was originally built as a mausoleum for Shah Jahan's wife?",
+      "answers": {
+        "A": "Red Fort",
+        "B": "Taj Mahal",
+        "C": "Qutub Minar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which experimental technique can help researchers trace the movement of carbon between plants and fungal networks?",
+      "answers": {
+        "A": "Measuring leaf colour alone",
+        "B": "Counting visible fungal mushrooms",
+        "C": "Using isotopically labelled carbon such as carbon-13"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous equation expresses the equivalence of mass and energy?",
+      "answers": {
+        "A": "F = ma",
+        "B": "PV = nRT",
+        "C": "E = mc²"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does PM traditionally indicate?",
+      "answers": {
+        "A": "Before midday",
+        "B": "After midday",
+        "C": "Before sunrise"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical constant is the unique positive solution to the equation x = e⁻ˣ?",
+      "answers": {
+        "A": "Omega constant",
+        "B": "Golden ratio",
+        "C": "Euler's number"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the boundary separating the Earth's troposphere from the stratosphere?",
+      "answers": {
+        "A": "Stratopause",
+        "B": "Mesopause",
+        "C": "Tropopause"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician and computer scientist is widely regarded as the founder of modern computer science and artificial intelligence?",
+      "answers": {
+        "A": "Claude Shannon",
+        "B": "John von Neumann",
+        "C": "Alan Turing"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which region did Gothic architecture first develop?",
+      "answers": {
+        "A": "Northern France",
+        "B": "Southern Spain",
+        "C": "Eastern Europe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which board game was originally invented in India and is an ancestor of modern chess?",
+      "answers": {
+        "A": "Go",
+        "B": "Chaturanga",
+        "C": "Backgammon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In traditional Japanese cuisine, what is the main ingredient used to make miso?",
+      "answers": {
+        "A": "Fermented soybeans",
+        "B": "Fermented rice",
+        "C": "Dried seaweed"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the name of the first human-made object to land on the Moon?",
+      "answers": {
+        "A": "Luna 2",
+        "B": "Apollo 11",
+        "C": "Luna 9"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure that transfers the weight of a dome onto supporting piers?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Transept"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea is the saltiest major body of water commonly recognised as a sea?",
+      "answers": {
+        "A": "Red Sea",
+        "B": "Dead Sea",
+        "C": "Black Sea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which nutrient commonly contributes to eutrophication when present in excess?",
+      "answers": {
+        "A": "Phosphorus",
+        "B": "Helium",
+        "C": "Silicon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the chemical symbol for neon?",
+      "answers": {
+        "A": "N",
+        "B": "No",
+        "C": "Ne"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which jazz saxophonist recorded the album 'Giant Steps'?",
+      "answers": {
+        "A": "Sonny Rollins",
+        "B": "John Coltrane",
+        "C": "Dexter Gordon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological feature is formed when magma solidifies beneath Earth's surface?",
+      "answers": {
+        "A": "Pluton",
+        "B": "Lava flow",
+        "C": "Volcanic ash"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physicist is credited with discovering the neutron in 1932?",
+      "answers": {
+        "A": "James Chadwick",
+        "B": "Ernest Rutherford",
+        "C": "Niels Bohr"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which novel begins with the famous line, 'It was the best of times, it was the worst of times'?",
+      "answers": {
+        "A": "Great Expectations",
+        "B": "A Tale of Two Cities",
+        "C": "Oliver Twist"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a brown dwarf?",
+      "answers": {
+        "A": "A cooled white dwarf",
+        "B": "A planet orbiting a red giant",
+        "C": "A substellar object too low in mass for sustained hydrogen fusion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of rock is formed from the accumulation and compression of organic material?",
+      "answers": {
+        "A": "Sedimentary",
+        "B": "Igneous",
+        "C": "Metamorphic"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

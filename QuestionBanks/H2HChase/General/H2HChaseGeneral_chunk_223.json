@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which country hosted the 1992 Summer Olympics?",
+      "answers": {
+        "A": "Italy",
+        "B": "Spain",
+        "C": "France"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The 38th parallel became particularly significant in dividing which peninsula after the Second World War?",
+      "answers": {
+        "A": "Korean Peninsula",
+        "B": "Malay Peninsula",
+        "C": "Sinai Peninsula"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the first successful programmable electronic general-purpose computer?",
+      "answers": {
+        "A": "ENIAC",
+        "B": "Colossus",
+        "C": "UNIVAC I"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which extinct marine reptiles had streamlined bodies resembling fish?",
+      "answers": {
+        "A": "Plesiosaurs",
+        "B": "Ichthyosaurs",
+        "C": "Trilobites"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does vitrification mean in ceramics?",
+      "answers": {
+        "A": "The addition of decorative paint",
+        "B": "The formation of a glassy phase during firing",
+        "C": "The drying of wet clay"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a distinctive feature of the Catalan Atlas of 1375?",
+      "answers": {
+        "A": "It contains only astronomical observations",
+        "B": "It is entirely printed using movable type",
+        "C": "It combines geographical information with elaborate illustrations and cultural details"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a word borrowed from another language while retaining its original form or spelling?",
+      "answers": {
+        "A": "Neologism",
+        "B": "Loanword",
+        "C": "Onomatopoeia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the origin of the traditional martial art Muay Thai?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Cambodia",
+        "C": "Vietnam"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon of Jupiter is particularly known for its subsurface ocean beneath an icy crust?",
+      "answers": {
+        "A": "Io",
+        "B": "Europa",
+        "C": "Amalthea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is capable of sleeping while flying during long migratory journeys?",
+      "answers": {
+        "A": "Frigatebird",
+        "B": "Kiwi",
+        "C": "Peacock"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which process allows plants to absorb mineral ions from soil against a concentration gradient?",
+      "answers": {
+        "A": "Diffusion",
+        "B": "Active transport",
+        "C": "Osmosis"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek philosopher founded the Academy in Athens?",
+      "answers": {
+        "A": "Plato",
+        "B": "Aristotle",
+        "C": "Socrates"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the minimum energy required to initiate a chemical reaction?",
+      "answers": {
+        "A": "Activation energy",
+        "B": "Potential energy",
+        "C": "Ionization energy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the Norwegian explorer who led the first confirmed expedition to reach the South Pole in December 1911.",
+      "answers": {
+        "A": "Roald Amundsen",
+        "B": "Ernest Shackleton",
+        "C": "Robert Falcon Scott"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name for the fear of long words?",
+      "answers": {
+        "A": "Hippopotomonstrosesquipedaliophobia",
+        "B": "Trypanophobia",
+        "C": "Nyctophobia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the fear of being buried alive?",
+      "answers": {
+        "A": "Thanatophobia",
+        "B": "Taphephobia",
+        "C": "Necrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the main ingredient in traditional guacamole?",
+      "answers": {
+        "A": "Cucumber",
+        "B": "Avocado",
+        "C": "Green pepper"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African lake is the world's second-deepest freshwater lake?",
+      "answers": {
+        "A": "Lake Victoria",
+        "B": "Lake Tanganyika",
+        "C": "Lake Malawi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mineral is an important source of manganese?",
+      "answers": {
+        "A": "Pyrolusite",
+        "B": "Galena",
+        "C": "Fluorite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has fingerprints remarkably similar in appearance to human fingerprints?",
+      "answers": {
+        "A": "Gorilla",
+        "B": "Chimpanzee",
+        "C": "Koala"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which element has the highest electrical conductivity among pure metals at room temperature?",
+      "answers": {
+        "A": "Copper",
+        "B": "Gold",
+        "C": "Silver"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who wrote the philosophical novel Thus Spoke Zarathustra?",
+      "answers": {
+        "A": "Friedrich Nietzsche",
+        "B": "Arthur Schopenhauer",
+        "C": "Søren Kierkegaard"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the prime meridian located at?",
+      "answers": {
+        "A": "0 degrees longitude",
+        "B": "90 degrees longitude",
+        "C": "180 degrees longitude"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional term for the left side of a vessel when facing forward?",
+      "answers": {
+        "A": "Port",
+        "B": "Starboard",
+        "C": "Stern"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional name of the annual Hindu festival of lights?",
+      "answers": {
+        "A": "Holi",
+        "B": "Navratri",
+        "C": "Diwali"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Antarctic research project recovered an ice core recording approximately 800,000 years of climate history?",
+      "answers": {
+        "A": "Apollo",
+        "B": "Voyager",
+        "C": "EPICA"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the city of Dubrovnik on its Adriatic coastline?",
+      "answers": {
+        "A": "Montenegro",
+        "B": "Croatia",
+        "C": "Albania"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element gives the gemstone ruby its characteristic red colour?",
+      "answers": {
+        "A": "Iron",
+        "B": "Copper",
+        "C": "Chromium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Indian garment commonly worn as a long piece of draped fabric?",
+      "answers": {
+        "A": "Kimono",
+        "B": "Sari",
+        "C": "Hanbok"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is capable of hovering in mid-air by rapidly beating its wings in a figure-eight motion?",
+      "answers": {
+        "A": "Kingfisher",
+        "B": "Hummingbird",
+        "C": "Albatross"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which is the smallest country in the world by area?",
+      "answers": {
+        "A": "Monaco",
+        "B": "San Marino",
+        "C": "Vatican City"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main ingredient in traditional marzipan?",
+      "answers": {
+        "A": "Hazelnuts",
+        "B": "Cashews",
+        "C": "Almonds"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea is the saltiest major body of water among these options?",
+      "answers": {
+        "A": "Baltic Sea",
+        "B": "Red Sea",
+        "C": "North Sea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which protein in tubeworm blood helps transport oxygen and hydrogen sulfide to symbiotic bacteria?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Hemoglobin",
+        "C": "Collagen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which condition generally allows more light to penetrate freshwater?",
+      "answers": {
+        "A": "Low turbidity",
+        "B": "High sediment concentration",
+        "C": "Dense suspended particles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many beats does a quarter note typically receive in common time?",
+      "answers": {
+        "A": "1",
+        "B": "2",
+        "C": "4"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous explorer reached the Americas in 1492?",
+      "answers": {
+        "A": "Christopher Columbus",
+        "B": "Ferdinand Magellan",
+        "C": "James Cook"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the culinary term for the mixture of diced carrots, onions and celery used as a flavour base in French cooking?",
+      "answers": {
+        "A": "Mirepoix",
+        "B": "Roux",
+        "C": "Bouquet garni"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist formulated the uncertainty principle, stating that certain pairs of physical properties cannot both be known with arbitrary precision?",
+      "answers": {
+        "A": "Niels Bohr",
+        "B": "Werner Heisenberg",
+        "C": "Erwin Schrödinger"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with inventing the modern mechanical clock?",
+      "answers": {
+        "A": "England",
+        "B": "Italy",
+        "C": "Germany"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the Roman name for the Greek god Zeus?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Vulcan",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chemical element was first isolated by Marie Curie and André-Louis Debierne?",
+      "answers": {
+        "A": "Radium",
+        "B": "Actinium",
+        "C": "Polonium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a blizzard primarily characterized by?",
+      "answers": {
+        "A": "Heavy snow or blowing snow combined with strong winds and low visibility",
+        "B": "Extreme heat and high humidity",
+        "C": "Continuous thunderstorms"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a raster dataset in GIS generally composed of?",
+      "answers": {
+        "A": "Only latitude and longitude labels",
+        "B": "Connected line segments without areas",
+        "C": "A grid of cells or pixels containing values"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal has the scientific name Giraffa camelopardalis?",
+      "answers": {
+        "A": "Okapi",
+        "B": "Giraffe",
+        "C": "Bactrian camel"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What generally happens to dissolved oxygen when water becomes heavily polluted with biodegradable organic matter?",
+      "answers": {
+        "A": "It necessarily rises",
+        "B": "It can decrease as decomposers consume oxygen",
+        "C": "It becomes chemically identical to carbon dioxide"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the optical phenomenon that makes a spoon appear bent when placed in water?",
+      "answers": {
+        "A": "Interference",
+        "B": "Refraction",
+        "C": "Polarisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a language that develops from prolonged contact between languages and becomes the native language of a community called?",
+      "answers": {
+        "A": "Pidgin",
+        "B": "Dialect",
+        "C": "Creole"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why does the Moon appear larger near the horizon than when it is high in the sky?",
+      "answers": {
+        "A": "It moves closer to Earth",
+        "B": "Atmospheric refraction magnifies it",
+        "C": "The Moon illusion is a perceptual effect"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ceramic tradition is strongly associated with blue-and-white porcelain?",
+      "answers": {
+        "A": "Ancient Celtic pottery",
+        "B": "Chinese porcelain",
+        "C": "Viking pottery"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea is the saltiest large body of water in the world?",
+      "answers": {
+        "A": "Dead Sea",
+        "B": "Black Sea",
+        "C": "Red Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of cuisine traditionally uses a fermented fish sauce called nam pla?",
+      "answers": {
+        "A": "Thai",
+        "B": "Mexican",
+        "C": "Moroccan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who was the legendary king associated with the ancient city of Troy in Greek mythology?",
+      "answers": {
+        "A": "Priam",
+        "B": "Leonidas",
+        "C": "Pericles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist is associated with the discovery of the neutron?",
+      "answers": {
+        "A": "Ernest Rutherford",
+        "B": "James Chadwick",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese art of repairing broken objects using visible staples?",
+      "answers": {
+        "A": "Sashiko",
+        "B": "Kintsugi",
+        "C": "Yobitsugi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous artist created the painting Girl with a Pearl Earring?",
+      "answers": {
+        "A": "Johannes Vermeer",
+        "B": "Rembrandt",
+        "C": "Edvard Munch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European city is famous for its leaning tower?",
+      "answers": {
+        "A": "Rome",
+        "B": "Pisa",
+        "C": "Milan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which metal was historically common in alloys used for movable type?",
+      "answers": {
+        "A": "Lead",
+        "B": "Aluminum",
+        "C": "Titanium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Indian mathematical text that contains early rules for arithmetic and algebra?",
+      "answers": {
+        "A": "Bakhshali Manuscript",
+        "B": "Iliad",
+        "C": "Epic of Gilgamesh"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which component oscillates in many mechanical wristwatches to regulate time?",
+      "answers": {
+        "A": "Balance wheel",
+        "B": "Hour hand",
+        "C": "Mainspring barrel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the largest species of seal?",
+      "answers": {
+        "A": "Harbour seal",
+        "B": "Leopard seal",
+        "C": "Southern elephant seal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which geometry studies curved spaces and surfaces rather than only flat Euclidean space?",
+      "answers": {
+        "A": "Projective geometry",
+        "B": "Coordinate geometry",
+        "C": "Differential geometry"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary function of an oscillator in a synthesizer?",
+      "answers": {
+        "A": "To store musical recordings",
+        "B": "To control the room temperature",
+        "C": "To generate repeating electrical waveforms that produce sound"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician developed the Cartesian coordinate system, named after his Latinised surname?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "Blaise Pascal",
+        "C": "Pierre de Fermat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a deletion mutation?",
+      "answers": {
+        "A": "Duplication of a gene",
+        "B": "Addition of a nucleotide",
+        "C": "Removal of one or more nucleotides"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which astronomical phenomenon causes a star's apparent position to shift because of Earth's movement around the Sun?",
+      "answers": {
+        "A": "Stellar parallax",
+        "B": "Gravitational redshift",
+        "C": "Solar aberration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which letter begins the Greek alphabet?",
+      "answers": {
+        "A": "Beta",
+        "B": "Alpha",
+        "C": "Gamma"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the eye controls the amount of light entering by changing the size of the pupil?",
+      "answers": {
+        "A": "Retina",
+        "B": "Iris",
+        "C": "Cornea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which author wrote the novel Invisible Cities?",
+      "answers": {
+        "A": "Italo Calvino",
+        "B": "Jorge Luis Borges",
+        "C": "Milan Kundera"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The study of the origin and history of words is called ______.",
+      "answers": {
+        "A": "Syntax",
+        "B": "Etymology",
+        "C": "Phonetics"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country invented the printing technique known as movable type using metal characters in Europe?",
+      "answers": {
+        "A": "Germany",
+        "B": "England",
+        "C": "Italy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which plant hormone is primarily associated with fruit ripening?",
+      "answers": {
+        "A": "Auxin",
+        "B": "Ethylene",
+        "C": "Cytokinin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous novel features the character Atticus Finch?",
+      "answers": {
+        "A": "Of Mice and Men",
+        "B": "The Catcher in the Rye",
+        "C": "To Kill a Mockingbird"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What weather is commonly associated with high-pressure systems?",
+      "answers": {
+        "A": "Generally settled and clearer conditions",
+        "B": "Persistent thunderstorms everywhere",
+        "C": "Constant snowfall"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Ethiopian flatbread made from teff flour?",
+      "answers": {
+        "A": "Chapati",
+        "B": "Injera",
+        "C": "Pita"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has fingerprints so similar to humans' that they can potentially be confused?",
+      "answers": {
+        "A": "Koala",
+        "B": "Giant panda",
+        "C": "Sloth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Baalbek, famous for its enormous Roman temples?",
+      "answers": {
+        "A": "Lebanon",
+        "B": "Syria",
+        "C": "Jordan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is known to have the longest gestation period?",
+      "answers": {
+        "A": "Blue whale",
+        "B": "African elephant",
+        "C": "Rhinoceros"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which component of blood is primarily responsible for forming clots at the site of an injury?",
+      "answers": {
+        "A": "Red blood cells",
+        "B": "Plasma",
+        "C": "Platelets"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I was the African-American mathematician whose calculations helped make early US crewed spaceflight possible, as portrayed in Hidden Figures.",
+      "answers": {
+        "A": "Katherine Johnson",
+        "B": "Mae Jemison",
+        "C": "Dorothy Vaughan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a guitar is used to adjust the tension of its strings?",
+      "answers": {
+        "A": "Tuning pegs",
+        "B": "Sound hole",
+        "C": "Bridge pins"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the smallest planet in our Solar System?",
+      "answers": {
+        "A": "Mars",
+        "B": "Venus",
+        "C": "Mercury"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which physical quantity is measured in pascals?",
+      "answers": {
+        "A": "Pressure",
+        "B": "Energy",
+        "C": "Electric charge"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for using sticks or other tools to extract insects from tree bark?",
+      "answers": {
+        "A": "Woodpecker finch",
+        "B": "Albatross",
+        "C": "Flamingo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation constructed the archaeological site of Göbekli Tepe?",
+      "answers": {
+        "A": "Prehistoric communities of Anatolia",
+        "B": "Ancient Egyptians",
+        "C": "Mycenaeans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer reached the North Pole in 1909 according to his widely disputed contemporary claim?",
+      "answers": {
+        "A": "Roald Amundsen",
+        "B": "Robert Peary",
+        "C": "Frederick Cook"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which peripheral is primarily used to produce a physical copy of a digital document?",
+      "answers": {
+        "A": "Scanner",
+        "B": "Webcam",
+        "C": "Printer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who designed the famous Barcelona church Sagrada Família?",
+      "answers": {
+        "A": "Santiago Calatrava",
+        "B": "Antoni Gaudí",
+        "C": "Frank Gehry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which cementitious compound is commonly formed during the pozzolanic reaction?",
+      "answers": {
+        "A": "Sodium bicarbonate",
+        "B": "Calcium silicate hydrate",
+        "C": "Potassium nitrate"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Roman emperor made Christianity the official religion of the Roman Empire through an edict issued in 380 CE?",
+      "answers": {
+        "A": "Augustus",
+        "B": "Theodosius I",
+        "C": "Constantine I"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of the Olympic Games?",
+      "answers": {
+        "A": "Roman",
+        "B": "Minoan",
+        "C": "Ancient Greek"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous ancient structure was built as a tomb for an Egyptian pharaoh?",
+      "answers": {
+        "A": "Colosseum",
+        "B": "Parthenon",
+        "C": "Great Pyramid of Giza"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Gothic architectural style became particularly prominent in England and is recognised by its elaborate vertical window tracery?",
+      "answers": {
+        "A": "Rayonnant",
+        "B": "Early English",
+        "C": "Perpendicular Gothic"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic principle stating that countries benefit by specialising in goods they produce at lower opportunity cost?",
+      "answers": {
+        "A": "Absolute advantage",
+        "B": "Comparative advantage",
+        "C": "Economies of scope"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which number has exactly four positive divisors?",
+      "answers": {
+        "A": "10",
+        "B": "7",
+        "C": "11"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the British cryptanalyst whose work at Bletchley Park helped break the German Enigma code during the Second World War.",
+      "answers": {
+        "A": "Alan Turing",
+        "B": "Tim Berners-Lee",
+        "C": "Charles Babbage"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is porcelain primarily known for?",
+      "answers": {
+        "A": "Extreme ductility",
+        "B": "Its hard, dense, often white ceramic body",
+        "C": "Its high electrical conductivity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which economic term describes a sustained general decline in the prices of goods and services?",
+      "answers": {
+        "A": "Inflation",
+        "B": "Deflation",
+        "C": "Stagflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country was the first to introduce compulsory universal primary education through a national law in 1717?",
+      "answers": {
+        "A": "Prussia",
+        "B": "Scotland",
+        "C": "Sweden"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ocean region contains the world's largest coral reef system?",
+      "answers": {
+        "A": "Caribbean Sea",
+        "B": "Red Sea",
+        "C": "Coral Sea"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

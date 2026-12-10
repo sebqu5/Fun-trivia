@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which bone is the longest in the human body?",
+      "answers": {
+        "A": "Tibia",
+        "B": "Femur",
+        "C": "Humerus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Rotation around an aircraft's longitudinal axis is called what?",
+      "answers": {
+        "A": "Pitch",
+        "B": "Yaw",
+        "C": "Roll"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which of these is a suffix in English?",
+      "answers": {
+        "A": "re- in rewrite",
+        "B": "-ness in kindness",
+        "C": "un- in unfair"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known system of written laws associated with Hammurabi?",
+      "answers": {
+        "A": "Babylonian",
+        "B": "Assyrian",
+        "C": "Persian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which cold current flows southward along the western coast of southern Africa?",
+      "answers": {
+        "A": "Agulhas Current",
+        "B": "Benguela Current",
+        "C": "East Australian Current"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many players are on court for one volleyball team during standard indoor play?",
+      "answers": {
+        "A": "Five",
+        "B": "Six",
+        "C": "Seven"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which particle carries the electromagnetic force in the Standard Model of particle physics?",
+      "answers": {
+        "A": "Gluon",
+        "B": "Photon",
+        "C": "W boson"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous novelist wrote The Old Man and the Sea?",
+      "answers": {
+        "A": "Ernest Hemingway",
+        "B": "John Steinbeck",
+        "C": "F. Scott Fitzgerald"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon in our Solar System has a dense nitrogen-rich atmosphere and lakes of liquid methane and ethane?",
+      "answers": {
+        "A": "Europa",
+        "B": "Ganymede",
+        "C": "Titan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who is widely regarded as a pioneer of early animated films featuring hand-drawn characters?",
+      "answers": {
+        "A": "Hayao Miyazaki",
+        "B": "Walt Disney",
+        "C": "Émile Cohl"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is cant, or superelevation, on a railway curve?",
+      "answers": {
+        "A": "The thickness of the rail head",
+        "B": "The intentional difference in elevation between the two rails",
+        "C": "The distance between stations"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist designed the iconic 1958 I Love New York campaign logo?",
+      "answers": {
+        "A": "Milton Glaser",
+        "B": "Paul Rand",
+        "C": "Saul Bass"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a projecting support built into a wall to resist lateral forces?",
+      "answers": {
+        "A": "Buttress",
+        "B": "Pediment",
+        "C": "Entablature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the first pulsar, using observations made in 1967?",
+      "answers": {
+        "A": "Jocelyn Bell Burnell",
+        "B": "Vera Rubin",
+        "C": "Cecilia Payne-Gaposchkin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a liquid passes directly into a gas without first becoming solid?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Deposition",
+        "C": "Condensation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural feature formed by the triangular upper part of a classical building's façade?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Pediment",
+        "C": "Pilaster"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has rectangular pupils that provide a wide panoramic field of vision?",
+      "answers": {
+        "A": "Eagle",
+        "B": "Cheetah",
+        "C": "Goat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary ingredient in traditional Italian polenta?",
+      "answers": {
+        "A": "Cornmeal",
+        "B": "Rice flour",
+        "C": "Semolina"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon where an observer perceives a frequency change due to relative motion?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the ancient rock formation known as the Twelve Apostles?",
+      "answers": {
+        "A": "South Africa",
+        "B": "Australia",
+        "C": "New Zealand"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where certain insects produce light through a chemical reaction?",
+      "answers": {
+        "A": "Fluorescence",
+        "B": "Bioluminescence",
+        "C": "Phosphorescence"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature has a siphon that allows it to move by expelling water?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Squid",
+        "C": "Sea urchin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal uses specialised cells called chromatophores to change its skin colour?",
+      "answers": {
+        "A": "Great white shark",
+        "B": "Octopus",
+        "C": "Bluefin tuna"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country hosted the 2018 FIFA World Cup?",
+      "answers": {
+        "A": "Germany",
+        "B": "France",
+        "C": "Russia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many players from each team are on the court in a standard netball match?",
+      "answers": {
+        "A": "Seven",
+        "B": "Six",
+        "C": "Eight"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Czech artist was famous for Art Nouveau posters featuring Sarah Bernhardt?",
+      "answers": {
+        "A": "Alphonse Mucha",
+        "B": "Paul Signac",
+        "C": "Henri Rousseau"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical constant is the smallest positive solution to the equation cos(x) = x?",
+      "answers": {
+        "A": "The golden ratio",
+        "B": "Dottie number",
+        "C": "Euler's number"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a hot Jupiter?",
+      "answers": {
+        "A": "A gas giant orbiting very close to its host star",
+        "B": "A rocky planet covered in molten iron",
+        "C": "A moon orbiting Jupiter at high temperatures"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the minimum speed needed for an object to escape a celestial body's gravitational pull?",
+      "answers": {
+        "A": "Terminal velocity",
+        "B": "Escape velocity",
+        "C": "Orbital velocity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where certain animals enter a state of reduced metabolic activity during hot, dry conditions?",
+      "answers": {
+        "A": "Hibernation",
+        "B": "Aestivation",
+        "C": "Migration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the principal purpose of the ancient Roman device known as a hypocaust?",
+      "answers": {
+        "A": "Underfloor heating",
+        "B": "Water filtration",
+        "C": "Grain storage"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What popular nickname is often given to underground networks of mycorrhizal fungi connecting plants?",
+      "answers": {
+        "A": "Wood Wide Web",
+        "B": "Green Internet",
+        "C": "Root Railway"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist proposed a famous theory explaining how coral atolls develop around sinking volcanic islands?",
+      "answers": {
+        "A": "Alfred Wegener",
+        "B": "Charles Lyell",
+        "C": "Charles Darwin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The Japanese art of repairing broken pottery with lacquer mixed with precious metal powder is called ______.",
+      "answers": {
+        "A": "Ikebana",
+        "B": "Kintsugi",
+        "C": "Origami"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal has a radula, a rasping feeding structure?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Jellyfish",
+        "C": "Snail"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the scientific name: The natural satellite of Mars named after the Greek god of fear is ______.",
+      "answers": {
+        "A": "Phobos",
+        "B": "Deimos",
+        "C": "Europa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which freshwater plant is well known for its large floating leaves?",
+      "answers": {
+        "A": "Duckweed",
+        "B": "Hornwort",
+        "C": "Water lily"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which liquid changes into gas?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organisation awarded John Harrison's work recognition for solving the longitude problem?",
+      "answers": {
+        "A": "Royal Astronomical Society",
+        "B": "British Museum",
+        "C": "Board of Longitude"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of telescope primarily collects and focuses light using mirrors?",
+      "answers": {
+        "A": "Reflecting telescope",
+        "B": "Refracting telescope",
+        "C": "Radio telescope"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which plants convert atmospheric nitrogen into ammonia through specialised bacteria living in their roots?",
+      "answers": {
+        "A": "Biological nitrogen fixation",
+        "B": "Photosynthesis",
+        "C": "Transpiration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why do the leaves of the sensitive plant, Mimosa pudica, fold when touched?",
+      "answers": {
+        "A": "Rapid changes in water pressure within specialised cells",
+        "B": "A sudden increase in photosynthesis",
+        "C": "The release of pollen from the leaves"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the principal function of a car's catalytic converter?",
+      "answers": {
+        "A": "Increase engine compression",
+        "B": "Reduce harmful exhaust emissions",
+        "C": "Improve fuel storage capacity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Indonesian instrument made from bamboo tubes and played by shaking?",
+      "answers": {
+        "A": "Angklung",
+        "B": "Gamelan",
+        "C": "Sasando"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is represented by the symbol O?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Osmium",
+        "C": "Oxalium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A triangle has angles measuring 35° and 65°. What is the third angle?",
+      "answers": {
+        "A": "70°",
+        "B": "90°",
+        "C": "80°"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous explorer was the first to circumnavigate the globe?",
+      "answers": {
+        "A": "James Cook",
+        "B": "Ferdinand Magellan's expedition",
+        "C": "Marco Polo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which medieval civilisation constructed the vast stone city of Great Zimbabwe?",
+      "answers": {
+        "A": "Shona civilisation",
+        "B": "Swahili civilisation",
+        "C": "Aksumite civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which island was the natural home of the now-extinct dodo?",
+      "answers": {
+        "A": "Madagascar",
+        "B": "Mauritius",
+        "C": "Réunion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the traditional musical instrument called the didgeridoo associated with its Indigenous cultures?",
+      "answers": {
+        "A": "Papua New Guinea",
+        "B": "New Zealand",
+        "C": "Australia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for the conversion of a solid directly into a gas without passing through a liquid phase?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Sublimation",
+        "C": "Deposition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which historical development helped transform European cartography during the 15th and 16th centuries?",
+      "answers": {
+        "A": "European maritime exploration and the expansion of overseas trade",
+        "B": "The disappearance of all Mediterranean shipping",
+        "C": "The invention of photography"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organelle is responsible for breaking down damaged cellular components through digestive enzymes?",
+      "answers": {
+        "A": "Lysosome",
+        "B": "Ribosome",
+        "C": "Chloroplast"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure distributes the weight of a dome onto supporting walls or pillars using triangular curved sections?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Cornice",
+        "C": "Pediment"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which naturally occurring metal has the highest electrical conductivity at room temperature?",
+      "answers": {
+        "A": "Copper",
+        "B": "Silver",
+        "C": "Gold"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which a cell engulfs and digests solid particles?",
+      "answers": {
+        "A": "Phagocytosis",
+        "B": "Osmosis",
+        "C": "Exocytosis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which treaty, signed in 1648, ended the Thirty Years' War?",
+      "answers": {
+        "A": "Treaty of Utrecht",
+        "B": "Peace of Westphalia",
+        "C": "Treaty of Tordesillas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which three scripts appear on the Rosetta Stone?",
+      "answers": {
+        "A": "Latin, Greek and Arabic",
+        "B": "Hieroglyphic, Demotic and Ancient Greek",
+        "C": "Hebrew, Sanskrit and Egyptian"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which company created the Firefox web browser?",
+      "answers": {
+        "A": "Google",
+        "B": "Apple",
+        "C": "Mozilla"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mammal has the highest recorded bite force?",
+      "answers": {
+        "A": "Lion",
+        "B": "Hippopotamus",
+        "C": "Spotted hyena"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which playwright wrote the drama A Doll's House?",
+      "answers": {
+        "A": "Henrik Ibsen",
+        "B": "August Strindberg",
+        "C": "Anton Chekhov"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the process by which sound waves bounce back from a surface called?",
+      "answers": {
+        "A": "Refraction",
+        "B": "Diffraction",
+        "C": "Reflection"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who wrote the novel The Brothers Karamazov?",
+      "answers": {
+        "A": "Fyodor Dostoevsky",
+        "B": "Leo Tolstoy",
+        "C": "Anton Chekhov"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous Roman building contains the largest surviving unreinforced concrete dome from antiquity?",
+      "answers": {
+        "A": "The Colosseum",
+        "B": "The Pantheon",
+        "C": "The Baths of Caracalla"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is famous for inventing the traditional art of origami?",
+      "answers": {
+        "A": "South Korea",
+        "B": "Japan",
+        "C": "Thailand"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous explorer completed the first circumnavigation of the globe expedition, although he died before it was completed?",
+      "answers": {
+        "A": "Christopher Columbus",
+        "B": "Ferdinand Magellan",
+        "C": "James Cook"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What are the small bones of the ankle called?",
+      "answers": {
+        "A": "Carpals",
+        "B": "Tarsals",
+        "C": "Phalanges"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which gas is used in many traditional incandescent light bulbs to reduce evaporation of the tungsten filament?",
+      "answers": {
+        "A": "Argon",
+        "B": "Oxygen",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient archaeological site of Leptis Magna?",
+      "answers": {
+        "A": "Tunisia",
+        "B": "Libya",
+        "C": "Algeria"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the device used to measure the electrical potential difference between two points?",
+      "answers": {
+        "A": "Voltmeter",
+        "B": "Ammeter",
+        "C": "Ohmmeter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who created the painting Guernica?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "Joan Miró",
+        "C": "Pablo Picasso"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the largest species of deer native to North America?",
+      "answers": {
+        "A": "White-tailed deer",
+        "B": "Moose",
+        "C": "Mule deer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which literary work features the fictional character Raskolnikov?",
+      "answers": {
+        "A": "Crime and Punishment",
+        "B": "The Brothers Karamazov",
+        "C": "The Trial"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process through which plants produce seeds after fertilisation?",
+      "answers": {
+        "A": "Germination",
+        "B": "Seed development",
+        "C": "Transpiration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why do male peacocks display their elaborate tails?",
+      "answers": {
+        "A": "Primarily to improve their hearing",
+        "B": "As a visual signal involved in courtship",
+        "C": "To store food"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European capital city is divided by the River Vltava?",
+      "answers": {
+        "A": "Budapest",
+        "B": "Vienna",
+        "C": "Prague"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which number is divisible by both 2 and 3?",
+      "answers": {
+        "A": "8",
+        "B": "12",
+        "C": "25"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which certain bacteria produce light?",
+      "answers": {
+        "A": "Bioluminescence",
+        "B": "Photosynthesis",
+        "C": "Chemotaxis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which inventor is associated with the development of the first commercially successful practical incandescent light bulb?",
+      "answers": {
+        "A": "Nikola Tesla",
+        "B": "Alexander Graham Bell",
+        "C": "Thomas Edison"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a device that converts alternating current into direct current. What am I?",
+      "answers": {
+        "A": "Transformer",
+        "B": "Rectifier",
+        "C": "Oscillator"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was the first person to circumnavigate the Earth, although I died before the expedition returned to Spain.",
+      "answers": {
+        "A": "Christopher Columbus",
+        "B": "Francis Drake",
+        "C": "Ferdinand Magellan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the tiny opening in the surface of a leaf through which gases enter and leave?",
+      "answers": {
+        "A": "Stoma",
+        "B": "Lenticel",
+        "C": "Vacuole"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the largest species of living crocodilian?",
+      "answers": {
+        "A": "Nile crocodile",
+        "B": "American alligator",
+        "C": "Saltwater crocodile"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What causes the northern and southern lights?",
+      "answers": {
+        "A": "Reflected moonlight",
+        "B": "Charged particles interacting with Earth's atmosphere",
+        "C": "Volcanic gases in the upper atmosphere"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known to possess a specialised organ called the Jacobson's organ for detecting chemical signals?",
+      "answers": {
+        "A": "Snake",
+        "B": "Eagle",
+        "C": "Dolphin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: A group of flamingos is traditionally known as a flamboyance or a ____.",
+      "answers": {
+        "A": "Murder",
+        "B": "Parliament",
+        "C": "Pat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why are the leaves of many deciduous trees shed during autumn?",
+      "answers": {
+        "A": "To conserve water and energy during unfavourable conditions",
+        "B": "To absorb more sunlight",
+        "C": "To increase mineral production"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of electromagnetic radiation has the longest wavelength?",
+      "answers": {
+        "A": "Radio waves",
+        "B": "Ultraviolet",
+        "C": "X-rays"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A person who studies ancient coins is known as what?",
+      "answers": {
+        "A": "Epigraphist",
+        "B": "Numismatist",
+        "C": "Palaeographer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is an assist?",
+      "answers": {
+        "A": "A pass that directly leads to a made basket",
+        "B": "A defensive rebound",
+        "C": "A blocked shot"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European city is famous for its historic Charles Bridge spanning the Vltava River?",
+      "answers": {
+        "A": "Budapest",
+        "B": "Prague",
+        "C": "Vienna"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who directed the film The Grand Budapest Hotel?",
+      "answers": {
+        "A": "Christopher Nolan",
+        "B": "Wes Anderson",
+        "C": "Quentin Tarantino"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country contains the archaeological site of Sukhothai, a former capital of the Thai kingdom?",
+      "answers": {
+        "A": "Myanmar",
+        "B": "Thailand",
+        "C": "Cambodia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the modern sandwich's name?",
+      "answers": {
+        "A": "England",
+        "B": "France",
+        "C": "Germany"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician is famous for the theorem concerning the impossibility of trisecting an arbitrary angle using only a compass and straightedge?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Pierre Wantzel",
+        "C": "René Descartes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the force that powers the Sun's energy production?",
+      "answers": {
+        "A": "Chemical combustion",
+        "B": "Nuclear fission",
+        "C": "Nuclear fusion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city was historically known as Byzantium before becoming Constantinople?",
+      "answers": {
+        "A": "Istanbul",
+        "B": "Athens",
+        "C": "Antalya"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which country did the artistic movement known as Impressionism originate?",
+      "answers": {
+        "A": "France",
+        "B": "Italy",
+        "C": "Netherlands"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mountain range contains Machu Picchu?",
+      "answers": {
+        "A": "Alps",
+        "B": "Andes",
+        "C": "Himalayas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which literary movement is associated with writers such as André Breton and automatic writing?",
+      "answers": {
+        "A": "Surrealism",
+        "B": "Naturalism",
+        "C": "Classicism"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

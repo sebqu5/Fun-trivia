@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is tidal volume?",
+      "answers": {
+        "A": "The maximum amount of air the lungs can hold",
+        "B": "The amount of air moved during a normal breath",
+        "C": "The amount of air remaining after maximal exhalation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The phrase 'The medium is the message' is most closely associated with which communications theorist?",
+      "answers": {
+        "A": "Marshall McLuhan",
+        "B": "Noam Chomsky",
+        "C": "Umberto Eco"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese monetary policy concept involving deliberately keeping interest rates very low to stimulate economic activity?",
+      "answers": {
+        "A": "Yield curve control",
+        "B": "Fiscal austerity",
+        "C": "Currency pegging"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which sound waves change frequency because of relative motion between source and observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spice is traditionally used to flavour Indian biryani?",
+      "answers": {
+        "A": "Cinnamon",
+        "B": "Cardamom",
+        "C": "Allspice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which greenhouse gas is also released from decomposing organic matter in thawing tundra soils?",
+      "answers": {
+        "A": "Carbon dioxide",
+        "B": "Argon",
+        "C": "Ozone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the highest brain-to-body mass ratio among living vertebrates?",
+      "answers": {
+        "A": "Human",
+        "B": "Dolphin",
+        "C": "Hummingbird"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is compression ratio?",
+      "answers": {
+        "A": "The ratio of fuel to coolant",
+        "B": "The ratio of cylinder volume before compression to volume after compression",
+        "C": "The ratio of wheel diameter to tire width"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek mathematician is traditionally associated with the famous theorem concerning the sides of a right-angled triangle?",
+      "answers": {
+        "A": "Pythagoras",
+        "B": "Archimedes",
+        "C": "Euclid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many degrees are there in the interior angles of a triangle?",
+      "answers": {
+        "A": "90",
+        "B": "270",
+        "C": "180"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the architectural technique involving coloured pieces of glass arranged into pictures?",
+      "answers": {
+        "A": "Stained glass",
+        "B": "Intarsia",
+        "C": "Fresco"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the largest heart of any living animal?",
+      "answers": {
+        "A": "African elephant",
+        "B": "Giraffe",
+        "C": "Blue whale"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why do some deep-sea creatures produce their own light?",
+      "answers": {
+        "A": "To regulate their body temperature",
+        "B": "For communication, attracting prey and defence",
+        "C": "To increase oxygen absorption"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "A musical composition performed without any instruments or accompaniment is described as what?",
+      "answers": {
+        "A": "Chamber music",
+        "B": "A cappella",
+        "C": "Recitative"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of flour contains the entire wheat kernel, including the bran and germ?",
+      "answers": {
+        "A": "Whole wheat flour",
+        "B": "White flour",
+        "C": "Cake flour"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the ancient Greek mathematician who calculated the circumference of Earth using shadows at two locations.",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Pythagoras",
+        "C": "Eratosthenes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I was a French chemist who discovered radium and polonium alongside Marie Curie. Who am I?",
+      "answers": {
+        "A": "Pierre Curie",
+        "B": "Antoine Lavoisier",
+        "C": "Henri Becquerel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European capital is divided into Buda and Pest by the River Danube?",
+      "answers": {
+        "A": "Belgrade",
+        "B": "Budapest",
+        "C": "Bratislava"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature is specifically designed to transfer the outward thrust of a cathedral's roof and vaults to external supports?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Corbel",
+        "C": "Pediment"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fruit is used to make traditional guacamole?",
+      "answers": {
+        "A": "Mango",
+        "B": "Papaya",
+        "C": "Avocado"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the ancient city of Bukhara, once a major centre of Islamic scholarship and Silk Road trade?",
+      "answers": {
+        "A": "Uzbekistan",
+        "B": "Afghanistan",
+        "C": "Azerbaijan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which atmospheric layer contains the ozone layer?",
+      "answers": {
+        "A": "Troposphere",
+        "B": "Stratosphere",
+        "C": "Thermosphere"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which legal concept refers to a person's legal obligation to take reasonable care to avoid causing harm to others?",
+      "answers": {
+        "A": "Strict liability",
+        "B": "Duty of care",
+        "C": "Habeas corpus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which botanical garden is recognised as a UNESCO World Heritage Site?",
+      "answers": {
+        "A": "Royal Botanic Gardens, Kew",
+        "B": "Chelsea Physic Garden",
+        "C": "Oxford Botanic Garden"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which braking system became especially important for improving safety and allowing centralized control on trains?",
+      "answers": {
+        "A": "Compressed-air braking",
+        "B": "Hand-operated wooden braking",
+        "C": "Sail braking"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure was originally designed to collect rainwater in ancient Nabataean cities?",
+      "answers": {
+        "A": "Cistern",
+        "B": "Ziggurat",
+        "C": "Aqueduct"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is an astronomical unit approximately equal to?",
+      "answers": {
+        "A": "The average distance between Earth and the Sun",
+        "B": "The distance between Earth and the Moon",
+        "C": "The diameter of the Sun"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who developed the first successful practical steam locomotive?",
+      "answers": {
+        "A": "George Stephenson",
+        "B": "James Watt",
+        "C": "Richard Trevithick"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which empire used Constantinople as its capital for more than a thousand years?",
+      "answers": {
+        "A": "Byzantine Empire",
+        "B": "Mongol Empire",
+        "C": "Ottoman Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician and philosopher developed the Cartesian coordinate system?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "Isaac Newton",
+        "C": "Gottfried Leibniz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which biological group contains all currently confirmed bioluminescent mushroom species?",
+      "answers": {
+        "A": "Ascomycota",
+        "B": "Basidiomycota",
+        "C": "Chytridiomycota"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical method is used to estimate unknown values between two known data points?",
+      "answers": {
+        "A": "Extrapolation",
+        "B": "Interpolation",
+        "C": "Differentiation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which brass instrument has a characteristic large circular coil of tubing?",
+      "answers": {
+        "A": "French horn",
+        "B": "Trumpet",
+        "C": "Trombone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which traditional Japanese instrument is a bamboo flute played vertically?",
+      "answers": {
+        "A": "Koto",
+        "B": "Biwa",
+        "C": "Shakuhachi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the smallest independent unit of a chemical element that retains its properties?",
+      "answers": {
+        "A": "Atom",
+        "B": "Molecule",
+        "C": "Compound"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the Great Red Spot, a giant atmospheric storm?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Neptune"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist formulated the principle of competitive exclusion in ecology?",
+      "answers": {
+        "A": "Charles Elton",
+        "B": "Georgy Gause",
+        "C": "Eugene Odum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Greek philosopher was the teacher of Alexander the Great?",
+      "answers": {
+        "A": "Aristotle",
+        "B": "Socrates",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the musical West Side Story?",
+      "answers": {
+        "A": "Leonard Bernstein",
+        "B": "Andrew Lloyd Webber",
+        "C": "Stephen Sondheim"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal can regenerate lost arms and has a water vascular system?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Jellyfish",
+        "C": "Sea cucumber"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was a mathematician who developed the first widely recognised mechanical computer algorithm, making me an early pioneer of computing.",
+      "answers": {
+        "A": "Ada Lovelace",
+        "B": "Grace Hopper",
+        "C": "Katherine Johnson"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician introduced the concept of imaginary numbers in his work on cubic equations?",
+      "answers": {
+        "A": "Gerolamo Cardano",
+        "B": "Euclid",
+        "C": "Pierre de Fermat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ship was discovered by Robert Ballard in 1985?",
+      "answers": {
+        "A": "HMS Victory",
+        "B": "RMS Titanic",
+        "C": "Lusitania"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which layer of a stratified lake is the warm surface layer?",
+      "answers": {
+        "A": "Epilimnion",
+        "B": "Hypolimnion",
+        "C": "Benthic layer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which exoplanet detection technique involves measuring tiny changes in a star's apparent position in the sky?",
+      "answers": {
+        "A": "Transit photometry",
+        "B": "Direct imaging",
+        "C": "Astrometry"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process by which cells divide to produce two identical daughter cells?",
+      "answers": {
+        "A": "Meiosis",
+        "B": "Mitosis",
+        "C": "Fertilisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the statistical technique used to estimate relationships between variables?",
+      "answers": {
+        "A": "Sampling",
+        "B": "Regression analysis",
+        "C": "Randomisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous fictional character lives in the Hundred Acre Wood?",
+      "answers": {
+        "A": "Paddington Bear",
+        "B": "Winnie-the-Pooh",
+        "C": "Baloo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I developed the first widely used smallpox vaccine after observing that cowpox infection could protect against smallpox.",
+      "answers": {
+        "A": "Louis Pasteur",
+        "B": "Edward Jenner",
+        "C": "Robert Koch"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the boundary beyond which a river or stream's drainage water flows into a different basin?",
+      "answers": {
+        "A": "Watershed",
+        "B": "Estuary",
+        "C": "Delta"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language was used extensively in the original scientific works of Isaac Newton?",
+      "answers": {
+        "A": "French",
+        "B": "Greek",
+        "C": "Latin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the 260-day ritual calendar used by the ancient Maya?",
+      "answers": {
+        "A": "Tzolk'in",
+        "B": "Haab'",
+        "C": "Long Count"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the amount of dissolved salt in water?",
+      "answers": {
+        "A": "Anemometer",
+        "B": "Salinometer",
+        "C": "Pyranometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Peruvian crop that produces edible tubers and belongs to the nightshade family?",
+      "answers": {
+        "A": "Potato",
+        "B": "Quinoa",
+        "C": "Cassava"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal was historically used to make mirrors before glass-backed silver mirrors became widespread?",
+      "answers": {
+        "A": "Polished copper",
+        "B": "Aluminium",
+        "C": "Zinc"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural feature that transfers the weight of a dome onto supporting walls?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Cornice",
+        "C": "Balustrade"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a midden?",
+      "answers": {
+        "A": "A deposit containing accumulated refuse from past human activity",
+        "B": "A type of ancient writing system",
+        "C": "A prehistoric hunting weapon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African lake is the largest by surface area?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Malawi",
+        "C": "Lake Victoria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which reptile is the largest living species of lizard?",
+      "answers": {
+        "A": "Green iguana",
+        "B": "Komodo dragon",
+        "C": "Gila monster"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which structure in the inner ear converts mechanical vibrations into electrical signals?",
+      "answers": {
+        "A": "Eustachian tube",
+        "B": "Cochlea",
+        "C": "Semicircular canal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher founded the school of thought known as Stoicism in ancient Athens?",
+      "answers": {
+        "A": "Zeno of Citium",
+        "B": "Epicurus",
+        "C": "Diogenes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a zoom lens?",
+      "answers": {
+        "A": "A lens with a variable focal length",
+        "B": "A lens that always magnifies digitally",
+        "C": "A lens without glass elements"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas makes up approximately 78 percent of Earth's atmosphere?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Nitrogen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is home to the ancient astronomical observatory of Chichén Itzá, known as El Caracol?",
+      "answers": {
+        "A": "Mexico",
+        "B": "Guatemala",
+        "C": "Honduras"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient writing material made from pressed strips of a plant growing along the Nile?",
+      "answers": {
+        "A": "Parchment",
+        "B": "Papyrus",
+        "C": "Vellum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which literary character famously lives at 221B Baker Street?",
+      "answers": {
+        "A": "Hercule Poirot",
+        "B": "Sherlock Holmes",
+        "C": "Philip Marlowe"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known alphabetic writing system, around the second millennium BCE?",
+      "answers": {
+        "A": "Phoenicians",
+        "B": "Romans",
+        "C": "Ancient Egyptians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which natural substance is traditionally used as the primary source of the blue dye indigo?",
+      "answers": {
+        "A": "Indigofera plant",
+        "B": "Saffron crocus",
+        "C": "Madder root"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which factor primarily determines the period of an ideal simple pendulum undergoing small oscillations?",
+      "answers": {
+        "A": "The colour of the pendulum bob",
+        "B": "The length of the pendulum and local gravitational acceleration",
+        "C": "The material's electrical conductivity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the study of maps and map-making?",
+      "answers": {
+        "A": "Topography",
+        "B": "Cartography",
+        "C": "Geodesy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of muscle is responsible for voluntary movement of the skeleton?",
+      "answers": {
+        "A": "Cardiac muscle",
+        "B": "Smooth muscle",
+        "C": "Skeletal muscle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African lake is traditionally recognised as the principal source region of the White Nile?",
+      "answers": {
+        "A": "Lake Victoria",
+        "B": "Lake Chad",
+        "C": "Lake Tanganyika"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the largest moon relative to its own planetary size?",
+      "answers": {
+        "A": "Earth",
+        "B": "Saturn",
+        "C": "Neptune"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which international agreement established the legal framework for protecting the ozone layer?",
+      "answers": {
+        "A": "Kyoto Protocol",
+        "B": "Montreal Protocol",
+        "C": "Paris Agreement"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who created the land artwork Running Fence?",
+      "answers": {
+        "A": "Christo and Jeanne-Claude",
+        "B": "Andy Goldsworthy",
+        "C": "Richard Long"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which novel by Chinua Achebe explores the effects of colonialism on an Igbo community?",
+      "answers": {
+        "A": "Things Fall Apart",
+        "B": "The Famished Road",
+        "C": "Arrow of God"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who developed the World Wide Web?",
+      "answers": {
+        "A": "Bill Gates",
+        "B": "Tim Berners-Lee",
+        "C": "Steve Wozniak"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am a geological feature where tectonic plates move apart. What am I?",
+      "answers": {
+        "A": "Subduction zone",
+        "B": "Transform fault",
+        "C": "Divergent boundary"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which writer created the fictional character Hercule Poirot?",
+      "answers": {
+        "A": "Arthur Conan Doyle",
+        "B": "Agatha Christie",
+        "C": "Wilkie Collins"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was a 14th-century Moroccan traveller whose account, the Rihla, describes journeys across Africa, Asia and Europe.",
+      "answers": {
+        "A": "Ibn Battuta",
+        "B": "Al-Idrisi",
+        "C": "Ibn Khaldun"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a market situation dominated by a small number of large firms?",
+      "answers": {
+        "A": "Monopoly",
+        "B": "Oligopoly",
+        "C": "Perfect competition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I developed the printing press with movable metal type in Europe during the 15th century.",
+      "answers": {
+        "A": "Leonardo da Vinci",
+        "B": "Johannes Gutenberg",
+        "C": "Galileo Galilei"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What are the microscopic thread-like structures that form fungal networks called?",
+      "answers": {
+        "A": "Hyphae",
+        "B": "Stomata",
+        "C": "Rhizoids"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the term 'latency' generally describe in computer networking?",
+      "answers": {
+        "A": "The delay before data begins to transfer",
+        "B": "The total storage capacity",
+        "C": "The maximum number of connected devices"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physicist introduced the concept of the expanding universe through observations of galactic redshift?",
+      "answers": {
+        "A": "Edwin Hubble",
+        "B": "Erwin Schrödinger",
+        "C": "Enrico Fermi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is an oxidizing agent?",
+      "answers": {
+        "A": "A species that accepts electrons",
+        "B": "A species that always loses protons",
+        "C": "A species that cannot undergo reduction"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has a moon called Charon, which is unusually large relative to its parent body?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Uranus",
+        "C": "Pluto"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical theorem states that every integer greater than 1 can be expressed uniquely as a product of prime numbers?",
+      "answers": {
+        "A": "Fundamental Theorem of Arithmetic",
+        "B": "Fermat's Last Theorem",
+        "C": "Chinese Remainder Theorem"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organ produces most of the body's red blood cells before birth?",
+      "answers": {
+        "A": "Heart",
+        "B": "Kidney",
+        "C": "Liver"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the geological process in which rocks are broken down by chemical reactions?",
+      "answers": {
+        "A": "Chemical weathering",
+        "B": "Metamorphism",
+        "C": "Sedimentation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the technique used to preserve food by removing moisture through freezing and reduced pressure?",
+      "answers": {
+        "A": "Pasteurisation",
+        "B": "Lyophilisation",
+        "C": "Fermentation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why does adding salt to icy roads help melt the ice?",
+      "answers": {
+        "A": "It increases the freezing point of water",
+        "B": "It lowers the freezing point of water",
+        "C": "It generates heat through friction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which fish is commonly known for its elongated body and horse-like head?",
+      "answers": {
+        "A": "Seahorse",
+        "B": "Flying fish",
+        "C": "Pipefish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A musical composition performed without any accompanying instruments is described by which Italian term?",
+      "answers": {
+        "A": "A cappella",
+        "B": "Adagio",
+        "C": "Fortissimo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which painter is generally considered a precursor to Impressionism rather than a member of the movement itself?",
+      "answers": {
+        "A": "Edouard Manet",
+        "B": "Claude Monet",
+        "C": "Alfred Sisley"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The ancient Egyptian writing material made from a plant growing along the Nile was called ____.",
+      "answers": {
+        "A": "Parchment",
+        "B": "Papyrus",
+        "C": "Vellum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine mammal uses bubble-net feeding to concentrate schools of fish before eating?",
+      "answers": {
+        "A": "Beluga whale",
+        "B": "Narwhal",
+        "C": "Humpback whale"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why did lighthouse keepers have to wind early lens-rotation mechanisms regularly?",
+      "answers": {
+        "A": "To replenish the glass prisms",
+        "B": "To maintain the energy needed to rotate the optical assembly",
+        "C": "To adjust the chemical composition of the lamp fuel"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the traditional Scottish musical instrument with a bag and pipes?",
+      "answers": {
+        "A": "Bagpipes",
+        "B": "Accordion",
+        "C": "Hurdy-gurdy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which galaxy is classified as a spiral galaxy?",
+      "answers": {
+        "A": "M87",
+        "B": "Large Magellanic Cloud",
+        "C": "Andromeda Galaxy"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

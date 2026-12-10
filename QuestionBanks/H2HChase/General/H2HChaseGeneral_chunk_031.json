@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which bird is famous for its ability to imitate sounds, including human speech?",
+      "answers": {
+        "A": "Lyrebird",
+        "B": "Albatross",
+        "C": "Pelican"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ancient Greek structure was dedicated to the goddess Athena and stands on the Acropolis of Athens?",
+      "answers": {
+        "A": "Temple of Hephaestus",
+        "B": "Parthenon",
+        "C": "Temple of Apollo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is capable of using polarised light patterns to help navigate?",
+      "answers": {
+        "A": "Domestic cat",
+        "B": "Giant panda",
+        "C": "Dung beetle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the architectural structure that supports a dome and transitions from a square base to a circular dome?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Architrave",
+        "C": "Entablature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main structural component of plant cell walls?",
+      "answers": {
+        "A": "Glycogen",
+        "B": "Chitin",
+        "C": "Cellulose"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ocean current flows northwards along the eastern coast of Japan?",
+      "answers": {
+        "A": "Humboldt Current",
+        "B": "California Current",
+        "C": "Kuroshio Current"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the geological process that creates caves through the dissolution of limestone?",
+      "answers": {
+        "A": "Karstification",
+        "B": "Metamorphism",
+        "C": "Subduction"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon of Jupiter is famous for its active volcanoes?",
+      "answers": {
+        "A": "Europa",
+        "B": "Ganymede",
+        "C": "Io"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a government policy of selling state-owned businesses to private owners?",
+      "answers": {
+        "A": "Nationalisation",
+        "B": "Privatisation",
+        "C": "Collectivisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main component of the mineral talc?",
+      "answers": {
+        "A": "Hydrated magnesium silicate",
+        "B": "Calcium carbonate",
+        "C": "Sodium chloride"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon is covered with a heavily cratered surface and is thought to have a deep subsurface ocean?",
+      "answers": {
+        "A": "Callisto",
+        "B": "Io",
+        "C": "Enceladus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a covered passage supported by a series of arches?",
+      "answers": {
+        "A": "Dormer",
+        "B": "Arcade",
+        "C": "Cupola"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist developed the first widely used periodic table arranged by atomic properties?",
+      "answers": {
+        "A": "Antoine Lavoisier",
+        "B": "John Dalton",
+        "C": "Dmitri Mendeleev"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which civilisation built the ancient city of Monte Albán?",
+      "answers": {
+        "A": "Zapotec",
+        "B": "Maya",
+        "C": "Inca"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The study of ancient coins is known as ____.",
+      "answers": {
+        "A": "Palaeontology",
+        "B": "Numismatics",
+        "C": "Epigraphy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which modern-day country would you find the ancient city of Petra?",
+      "answers": {
+        "A": "Egypt",
+        "B": "Lebanon",
+        "C": "Jordan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the approximate length of a Maya baktun?",
+      "answers": {
+        "A": "400 days",
+        "B": "144,000 days",
+        "C": "1,872,000 days"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many bones are normally present in an adult human skull, excluding the auditory ossicles?",
+      "answers": {
+        "A": "22",
+        "B": "28",
+        "C": "30"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming paradigm organizes programs around objects and classes?",
+      "answers": {
+        "A": "Object-oriented programming",
+        "B": "Procedural programming",
+        "C": "Logic programming"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which sediment is transported and deposited by wind?",
+      "answers": {
+        "A": "Metamorphism",
+        "B": "Subduction",
+        "C": "Aeolian deposition"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the scale used to measure the intensity of tropical cyclones in the Atlantic and northeastern Pacific?",
+      "answers": {
+        "A": "Saffir-Simpson scale",
+        "B": "Beaufort scale",
+        "C": "Fujita scale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Roman emperor is associated with the construction of a famous wall across northern Britain?",
+      "answers": {
+        "A": "Hadrian",
+        "B": "Trajan",
+        "C": "Claudius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous painter created the artwork American Gothic?",
+      "answers": {
+        "A": "Grant Wood",
+        "B": "Edward Hopper",
+        "C": "Andrew Wyeth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blues singer was known for the song 'I'd Rather Go Blind'?",
+      "answers": {
+        "A": "Bessie Smith",
+        "B": "Etta James",
+        "C": "Ma Rainey"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country contains the ancient city of Nineveh?",
+      "answers": {
+        "A": "Iraq",
+        "B": "Iran",
+        "C": "Turkey"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the relative hardness of minerals?",
+      "answers": {
+        "A": "Mohs scale",
+        "B": "Richter scale",
+        "C": "Beaufort scale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the circumference of a circle with radius r?",
+      "answers": {
+        "A": "πr²",
+        "B": "r²",
+        "C": "2πr"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name for the fear of being buried alive?",
+      "answers": {
+        "A": "Acrophobia",
+        "B": "Taphophobia",
+        "C": "Claustrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European river passes through four capital cities: Vienna, Bratislava, Budapest and Belgrade?",
+      "answers": {
+        "A": "Rhine",
+        "B": "Danube",
+        "C": "Vistula"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous mathematician was born with the name Amalie Emmy Noether?",
+      "answers": {
+        "A": "Emmy Noether",
+        "B": "Sophie Germain",
+        "C": "Ada Lovelace"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the Great Dark Spot, a famous storm system observed by Voyager 2?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Neptune"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the time and place in which a story occurs called?",
+      "answers": {
+        "A": "Conflict",
+        "B": "Setting",
+        "C": "Resolution"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is apnea?",
+      "answers": {
+        "A": "Temporary cessation of breathing",
+        "B": "Abnormally rapid heartbeat",
+        "C": "Excessive oxygen production"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I was the ancient trade route connecting China with the Mediterranean world. What am I commonly called?",
+      "answers": {
+        "A": "Spice Route",
+        "B": "Silk Road",
+        "C": "Amber Road"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Approximately when did printing on paper first emerge in China according to modern scholarship?",
+      "answers": {
+        "A": "Around 200 BCE",
+        "B": "Around 1200 CE",
+        "C": "Around 700 CE"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which group of plants produces flowers and fruits?",
+      "answers": {
+        "A": "Angiosperms",
+        "B": "Gymnosperms",
+        "C": "Ferns"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A geologist identifies a mineral with a hardness of 7 on the Mohs scale. Which mineral has that exact reference hardness?",
+      "answers": {
+        "A": "Calcite",
+        "B": "Corundum",
+        "C": "Quartz"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which inventor is known for creating the first successful practical type of barbed wire?",
+      "answers": {
+        "A": "Samuel Colt",
+        "B": "Eli Whitney",
+        "C": "Joseph Glidden"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of a traditional mechanical clock oscillates to regulate its timekeeping?",
+      "answers": {
+        "A": "Balance wheel",
+        "B": "Mainspring",
+        "C": "Escapement wheel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the scientific classification sequence: Kingdom, Phylum, Class, Order, Family, Genus, ______.",
+      "answers": {
+        "A": "Species",
+        "B": "Domain",
+        "C": "Population"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote ''Norma''?",
+      "answers": {
+        "A": "Vincenzo Bellini",
+        "B": "Donizetti",
+        "C": "Rossini"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which aircraft is widely regarded as the first successful mass-produced airliner?",
+      "answers": {
+        "A": "Douglas DC-3",
+        "B": "Boeing 747",
+        "C": "Concorde"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The study of ancient inscriptions is called ____.",
+      "answers": {
+        "A": "Palaeontology",
+        "B": "Epigraphy",
+        "C": "Ethnography"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which language family includes English, German, and Dutch?",
+      "answers": {
+        "A": "Romance",
+        "B": "Germanic",
+        "C": "Slavic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for an economic situation characterised by high inflation combined with stagnant economic growth?",
+      "answers": {
+        "A": "Stagflation",
+        "B": "Deflation",
+        "C": "Hypergrowth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In music notation, what does the Italian instruction 'pianissimo' mean?",
+      "answers": {
+        "A": "Very softly",
+        "B": "Very quickly",
+        "C": "Very loudly"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist developed the first widely used periodic table?",
+      "answers": {
+        "A": "Antoine Lavoisier",
+        "B": "Dmitri Mendeleev",
+        "C": "John Dalton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is commonly used to measure atmospheric temperature?",
+      "answers": {
+        "A": "Thermometer",
+        "B": "Barometer",
+        "C": "Anemometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal possesses a specialised tongue covered in tiny backward-facing spines for catching ants?",
+      "answers": {
+        "A": "Armadillo",
+        "B": "Meerkat",
+        "C": "Pangolin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the deepest known point in Earth's oceans called?",
+      "answers": {
+        "A": "Mariana Trench",
+        "B": "Puerto Rico Trench",
+        "C": "Tonga Trench"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist created the famous painting The Persistence of Memory, featuring melting clocks?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Salvador Dalí",
+        "C": "Joan Miró"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which city is home to the headquarters of the International Olympic Committee?",
+      "answers": {
+        "A": "Lausanne",
+        "B": "Geneva",
+        "C": "Zurich"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist created the painting Guernica in response to the bombing of a Spanish town?",
+      "answers": {
+        "A": "Pablo Picasso",
+        "B": "Salvador Dalí",
+        "C": "Francisco Goya"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What type of rock is marble?",
+      "answers": {
+        "A": "Metamorphic",
+        "B": "Sedimentary",
+        "C": "Igneous"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main reason the Dead Sea is exceptionally salty?",
+      "answers": {
+        "A": "It receives water from underground salt springs only",
+        "B": "High evaporation and the lack of an outlet concentrate dissolved salts",
+        "C": "It is directly connected to a volcanic magma chamber"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The Treaty of Versailles, signed in 1919, formally ended which conflict between Germany and the Allied Powers?",
+      "answers": {
+        "A": "The Crimean War",
+        "B": "The First World War",
+        "C": "The Second World War"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological process causes the gradual breakdown of rocks through exposure to atmospheric conditions?",
+      "answers": {
+        "A": "Erosion",
+        "B": "Weathering",
+        "C": "Subduction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African country was never formally colonised by a European power, although it was occupied by Italy?",
+      "answers": {
+        "A": "Ghana",
+        "B": "Kenya",
+        "C": "Ethiopia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist painted The Great Wave off Kanagawa?",
+      "answers": {
+        "A": "Utagawa Hiroshige",
+        "B": "Katsushika Hokusai",
+        "C": "Kitagawa Utamaro"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which Italian city did Bartolomeo Cristofori develop the first piano?",
+      "answers": {
+        "A": "Florence",
+        "B": "Venice",
+        "C": "Rome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal uses echolocation clicks to navigate and hunt in murky water?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Manatee",
+        "C": "Walrus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What form of government replaced the Roman Kingdom?",
+      "answers": {
+        "A": "The Roman Republic",
+        "B": "The Byzantine Empire",
+        "C": "The Holy Roman Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary respiratory pigment in many mollusks and some arthropods?",
+      "answers": {
+        "A": "Hemoglobin",
+        "B": "Myoglobin",
+        "C": "Hemocyanin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation constructed the monumental city of Petra, famous for its rock-cut architecture?",
+      "answers": {
+        "A": "Nabataeans",
+        "B": "Phoenicians",
+        "C": "Assyrians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is famous for the traditional dance called the haka?",
+      "answers": {
+        "A": "Fiji",
+        "B": "Australia",
+        "C": "New Zealand"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is an amino acid classified as when the human body cannot synthesize enough of it?",
+      "answers": {
+        "A": "Catalytic",
+        "B": "Nonpolar",
+        "C": "Essential"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was a ziggurat?",
+      "answers": {
+        "A": "A stepped monumental temple structure",
+        "B": "A type of royal tomb",
+        "C": "A military chariot"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which unusual feature distinguishes the Greenland shark from most other vertebrates?",
+      "answers": {
+        "A": "It can live for several centuries",
+        "B": "It has no functioning heart",
+        "C": "It breathes through its skin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the larval stage of a typical frog called?",
+      "answers": {
+        "A": "Nymph",
+        "B": "Tadpole",
+        "C": "Grub"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the ancient city of Bagan, famous for its Buddhist temples?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Myanmar",
+        "C": "Thailand"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which international organisation maintains the global system of maritime distress and safety communications?",
+      "answers": {
+        "A": "International Telecommunication Union",
+        "B": "International Maritime Organization",
+        "C": "World Meteorological Organization"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which London skyscraper was designed by Renzo Piano?",
+      "answers": {
+        "A": "The Shard",
+        "B": "30 St Mary Axe",
+        "C": "BT Tower"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician is associated with the famous last theorem stating that no three positive integers satisfy a certain equation for powers greater than two?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Carl Friedrich Gauss",
+        "C": "Pierre de Fermat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African lake is traditionally recognised as the principal source of the White Nile?",
+      "answers": {
+        "A": "Lake Chad",
+        "B": "Lake Tanganyika",
+        "C": "Lake Victoria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sport uses a pommel horse as an apparatus?",
+      "answers": {
+        "A": "Equestrian",
+        "B": "Pole vault",
+        "C": "Artistic gymnastics"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the name of the first spacecraft to land successfully on the surface of Mars?",
+      "answers": {
+        "A": "Viking 1",
+        "B": "Mars Pathfinder",
+        "C": "Mariner 9"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilization used the Phoenician alphabet as an important precursor to later alphabets?",
+      "answers": {
+        "A": "Phoenicians",
+        "B": "Romans",
+        "C": "Inca"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek vessel with three banks of oars?",
+      "answers": {
+        "A": "Galley",
+        "B": "Bireme",
+        "C": "Trireme"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician introduced the concept of a finite-state machine in his work on logic?",
+      "answers": {
+        "A": "John von Neumann",
+        "B": "Alan Turing",
+        "C": "Claude Shannon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African country contains the ancient pyramids of Meroë?",
+      "answers": {
+        "A": "Egypt",
+        "B": "Ethiopia",
+        "C": "Sudan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which period came immediately before the Jurassic?",
+      "answers": {
+        "A": "Cretaceous",
+        "B": "Triassic",
+        "C": "Permian"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the Renaissance?",
+      "answers": {
+        "A": "France",
+        "B": "Germany",
+        "C": "Italy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic indicator that measures the average change in prices paid by consumers for a basket of goods and services?",
+      "answers": {
+        "A": "Consumer Price Index",
+        "B": "Gross Domestic Product",
+        "C": "Producer Confidence Index"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine mammal uses echolocation to navigate?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Manatee",
+        "C": "Sea otter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote Swan Lake?",
+      "answers": {
+        "A": "Pyotr Ilyich Tchaikovsky",
+        "B": "Claude Debussy",
+        "C": "Gustav Mahler"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a projecting structure that supports a wall from the outside?",
+      "answers": {
+        "A": "Buttress",
+        "B": "Cornice",
+        "C": "Pilaster"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the play The Crucible?",
+      "answers": {
+        "A": "Arthur Miller",
+        "B": "Tennessee Williams",
+        "C": "Samuel Beckett"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which board game was originally marketed in 1949 as a way to teach children about polio prevention?",
+      "answers": {
+        "A": "Operation",
+        "B": "Candy Land",
+        "C": "Cluedo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African lake is generally recognised as the source of the White Nile?",
+      "answers": {
+        "A": "Lake Chad",
+        "B": "Lake Victoria",
+        "C": "Lake Tanganyika"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the SI derived unit of magnetic flux?",
+      "answers": {
+        "A": "Tesla",
+        "B": "Henry",
+        "C": "Weber"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "A person who can write equally well with both hands is described by which term?",
+      "answers": {
+        "A": "Ambivalent",
+        "B": "Ambidextrous",
+        "C": "Bilingual"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient writing system used by the Minoans that remains undeciphered?",
+      "answers": {
+        "A": "Linear B",
+        "B": "Cuneiform",
+        "C": "Linear A"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician introduced the infinity symbol (∞) in mathematical notation in 1655?",
+      "answers": {
+        "A": "John Wallis",
+        "B": "Isaac Newton",
+        "C": "Leonhard Euler"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the moon Miranda, famous for its unusually varied and fractured landscape?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Neptune",
+        "C": "Uranus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the phrase: In computing, ASCII originally stands for American Standard Code for Information ____.",
+      "answers": {
+        "A": "Integration",
+        "B": "Interchange",
+        "C": "Interpretation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What instrument measures the concentration of dissolved salts in water?",
+      "answers": {
+        "A": "Salinometer",
+        "B": "Calorimeter",
+        "C": "Manometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chess piece can move any number of squares diagonally?",
+      "answers": {
+        "A": "Bishop",
+        "B": "Knight",
+        "C": "King"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the chemical reaction in which an acid and a base produce salt and water?",
+      "answers": {
+        "A": "Oxidation",
+        "B": "Polymerisation",
+        "C": "Neutralisation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the ancient landmark Machu Picchu?",
+      "answers": {
+        "A": "Chile",
+        "B": "Bolivia",
+        "C": "Peru"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the chess piece that can move any number of squares diagonally?",
+      "answers": {
+        "A": "Rook",
+        "B": "Bishop",
+        "C": "Knight"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which martial art originated in Thailand?",
+      "answers": {
+        "A": "Aikido",
+        "B": "Muay Thai",
+        "C": "Taekwondo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous ancient library founded by the Ptolemaic dynasty in Egypt?",
+      "answers": {
+        "A": "Library of Pergamum",
+        "B": "House of Wisdom",
+        "C": "Library of Alexandria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient city was famous for its Hanging Gardens, traditionally associated with the Babylonian king Nebuchadnezzar II?",
+      "answers": {
+        "A": "Babylon",
+        "B": "Nineveh",
+        "C": "Ur"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the quotation: 'The only thing we have to fear is ...'",
+      "answers": {
+        "A": "The unknown",
+        "B": "Fear itself",
+        "C": "Our own imagination"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist is famous for the painting The Persistence of Memory?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Pablo Picasso",
+        "C": "Salvador Dalí"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the limnetic zone?",
+      "answers": {
+        "A": "The open, well-lit surface-water region of a lake",
+        "B": "The lakebed sediment only",
+        "C": "The surrounding terrestrial forest"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What material was commonly used for the core blocks of Egyptian pyramids?",
+      "answers": {
+        "A": "Limestone",
+        "B": "Granite exclusively",
+        "C": "Marble"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What instrument is traditionally used to determine a ship's magnetic heading?",
+      "answers": {
+        "A": "Barometer",
+        "B": "Compass",
+        "C": "Sextant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the instrument used to detect and record variations in Earth's magnetic field?",
+      "answers": {
+        "A": "Magnetometer",
+        "B": "Gravimeter",
+        "C": "Seismometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has rectangular pupils that help it see a wide horizontal field?",
+      "answers": {
+        "A": "Domestic cat",
+        "B": "Eagle",
+        "C": "Goat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which structure in the inner ear converts sound vibrations into electrical signals?",
+      "answers": {
+        "A": "Cochlea",
+        "B": "Semicircular canals",
+        "C": "Eustachian tube"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist sculpted the Renaissance masterpiece David, completed around 1504?",
+      "answers": {
+        "A": "Michelangelo",
+        "B": "Donatello",
+        "C": "Bernini"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why can amber be especially valuable to paleontologists?",
+      "answers": {
+        "A": "It can preserve small organisms in fine detail",
+        "B": "It always contains dinosaur bones",
+        "C": "It is the hardest known fossil"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the smallest bone in the human ear?",
+      "answers": {
+        "A": "Incus",
+        "B": "Malleus",
+        "C": "Stapes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the enzyme in pineapple that breaks down proteins and can make your mouth feel sore?",
+      "answers": {
+        "A": "Amylase",
+        "B": "Bromelain",
+        "C": "Pepsin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who was the English fossil collector credited with discovering the first correctly identified ichthyosaur skeleton?",
+      "answers": {
+        "A": "Mary Anning",
+        "B": "Dorothy Hodgkin",
+        "C": "Caroline Herschel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which structure was built as a tomb for the Mughal emperor Shah Jahan's wife?",
+      "answers": {
+        "A": "Taj Mahal",
+        "B": "Red Fort",
+        "C": "Charminar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is essential for the production of collagen and the prevention of scurvy?",
+      "answers": {
+        "A": "Vitamin D",
+        "B": "Vitamin C",
+        "C": "Vitamin K"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological period is associated with the first appearance of birds?",
+      "answers": {
+        "A": "Jurassic",
+        "B": "Permian",
+        "C": "Devonian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which 1648 agreement brought an end to the Thirty Years' War in Europe?",
+      "answers": {
+        "A": "Peace of Westphalia",
+        "B": "Treaty of Paris",
+        "C": "Treaty of Augsburg"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does baking soda require to release carbon dioxide effectively in many recipes?",
+      "answers": {
+        "A": "An acidic ingredient",
+        "B": "A freezing temperature",
+        "C": "A large amount of oil"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which German city was the Bauhaus school founded?",
+      "answers": {
+        "A": "Weimar",
+        "B": "Berlin",
+        "C": "Hamburg"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which a solid changes directly into a gas without becoming liquid?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Deposition",
+        "C": "Sublimation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bread is traditionally associated with the city of Naples?",
+      "answers": {
+        "A": "Pane di Napoli",
+        "B": "Ciabatta",
+        "C": "Naan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A ship's kitchen is traditionally known by which nautical term?",
+      "answers": {
+        "A": "Galley",
+        "B": "Berth",
+        "C": "Bridge"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language is generally classified as a language isolate, with no established relationship to any other living language?",
+      "answers": {
+        "A": "Basque",
+        "B": "Catalan",
+        "C": "Romanian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What humorous response is assigned to HTTP status code 418?",
+      "answers": {
+        "A": "Server is sleeping",
+        "B": "Connection refused",
+        "C": "I'm a teapot"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is home to the world's oldest known continuously inhabited city, Damascus, according to a commonly cited historical tradition?",
+      "answers": {
+        "A": "Lebanon",
+        "B": "Syria",
+        "C": "Iraq"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary challenge mangrove trees face when growing in coastal mud?",
+      "answers": {
+        "A": "Low oxygen availability in waterlogged soil",
+        "B": "Excessive atmospheric oxygen",
+        "C": "Extremely low gravity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a vessel's course?",
+      "answers": {
+        "A": "Its distance from shore",
+        "B": "Its speed through water",
+        "C": "The direction in which it is intended to travel"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal has the largest brain among living land animals?",
+      "answers": {
+        "A": "Rhinoceros",
+        "B": "Giraffe",
+        "C": "African elephant"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature is specifically designed to transfer the weight of a structure outward and downward to supporting piers?",
+      "answers": {
+        "A": "Corbel",
+        "B": "Flying buttress",
+        "C": "Pediment"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a number is multiplied by zero and then increased by 17, what is the result?",
+      "answers": {
+        "A": "0",
+        "B": "17",
+        "C": "The original number"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the fear of open or crowded spaces, particularly situations where escape might be difficult?",
+      "answers": {
+        "A": "Claustrophobia",
+        "B": "Acrophobia",
+        "C": "Agoraphobia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the primary writing system of ancient Mesopotamia called?",
+      "answers": {
+        "A": "Cuneiform",
+        "B": "Hieroglyphics",
+        "C": "Latin script"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the currency used in Denmark?",
+      "answers": {
+        "A": "Euro",
+        "B": "Krone",
+        "C": "Franc"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation developed the Linear B writing system?",
+      "answers": {
+        "A": "Mycenaean Greeks",
+        "B": "Etruscans",
+        "C": "Hittites"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the study of ancient inscriptions engraved on materials such as stone or metal?",
+      "answers": {
+        "A": "Palaeography",
+        "B": "Epigraphy",
+        "C": "Archaeometry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What do symbiotic algae provide corals with through photosynthesis?",
+      "answers": {
+        "A": "Organic nutrients and energy",
+        "B": "Calcium skeletons directly",
+        "C": "Protective scales"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which fungi obtain nutrients by secreting enzymes outside their bodies?",
+      "answers": {
+        "A": "External digestion",
+        "B": "Photosynthesis",
+        "C": "Chemosynthesis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which nutrient is represented by the N in the common N-P-K fertilizer notation?",
+      "answers": {
+        "A": "Nickel",
+        "B": "Nitrogen",
+        "C": "Neon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the first animal sent into orbit around Earth?",
+      "answers": {
+        "A": "Laika the dog",
+        "B": "Ham the chimpanzee",
+        "C": "Albert II the monkey"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is commonly used as the anode material in traditional lead-acid car batteries?",
+      "answers": {
+        "A": "Lead",
+        "B": "Nickel",
+        "C": "Zinc"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: In computing, a byte traditionally consists of _____ bits.",
+      "answers": {
+        "A": "4",
+        "B": "16",
+        "C": "8"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the approximate shape of planetary orbits around the Sun?",
+      "answers": {
+        "A": "Perfect circles",
+        "B": "Ellipses",
+        "C": "Triangles"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organisation was established in 1945 with the primary purpose of maintaining international peace and security?",
+      "answers": {
+        "A": "League of Nations",
+        "B": "United Nations",
+        "C": "European Union"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the concentration of dissolved salts in water?",
+      "answers": {
+        "A": "Salinometer",
+        "B": "Barometer",
+        "C": "Calorimeter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the statistical method used to estimate relationships between variables?",
+      "answers": {
+        "A": "Randomisation",
+        "B": "Regression analysis",
+        "C": "Sampling"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which insect is known for building nests from chewed plant material?",
+      "answers": {
+        "A": "Paper wasp",
+        "B": "Dragonfly",
+        "C": "Grasshopper"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city is home to the ancient library traditionally associated with Ptolemy I and Ptolemy II?",
+      "answers": {
+        "A": "Alexandria",
+        "B": "Athens",
+        "C": "Pergamon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of writing?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Romans",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical constant is defined as the sum of the reciprocals of all positive integers squared?",
+      "answers": {
+        "A": "Euler–Mascheroni constant",
+        "B": "Apéry's constant",
+        "C": "Catalan's constant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which empire used the administrative system known as the satrapy?",
+      "answers": {
+        "A": "Achaemenid Persian Empire",
+        "B": "Mali Empire",
+        "C": "Mughal Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the mathematician who introduced the concept of imaginary numbers in the sixteenth century.",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "René Descartes",
+        "C": "Rafael Bombelli"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who developed an early movable-type printing system using baked clay characters in China?",
+      "answers": {
+        "A": "Wang Zhen",
+        "B": "Shen Kuo",
+        "C": "Bi Sheng"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architect-engineer designed the original structural framework of the Statue of Liberty before its construction?",
+      "answers": {
+        "A": "Gustave Eiffel",
+        "B": "Antoni Gaudí",
+        "C": "Joseph Paxton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea is the saltiest large body of water on Earth, with no natural outlet?",
+      "answers": {
+        "A": "Caspian Sea",
+        "B": "Dead Sea",
+        "C": "Black Sea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the protein responsible for carrying oxygen in the muscles of diving mammals?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Collagen",
+        "C": "Myoglobin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the capital of Malaysia?",
+      "answers": {
+        "A": "Penang",
+        "B": "Johor Bahru",
+        "C": "Kuala Lumpur"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has a prominent moon called Titan?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Uranus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the constitutional principle that prevents government from exercising powers not granted by law?",
+      "answers": {
+        "A": "Rule of law",
+        "B": "Unlimited sovereignty",
+        "C": "Executive privilege"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal possesses a specialised organ called a statocyst that helps it maintain balance?",
+      "answers": {
+        "A": "Sea turtle",
+        "B": "Dolphin",
+        "C": "Jellyfish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the Japanese technique for cultivating miniature trees in containers?",
+      "answers": {
+        "A": "Bonsai",
+        "B": "Ikebana",
+        "C": "Kokedama"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is associated with traditional Andean music?",
+      "answers": {
+        "A": "Pan flute",
+        "B": "Bagpipes",
+        "C": "Balalaika"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which natural phenomenon causes the apparent bending of light when it passes through Earth's atmosphere near the horizon?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Atmospheric refraction",
+        "C": "Polarisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which atmospheric gas is the second most abundant in Earth's dry atmosphere?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Argon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous author wrote One Hundred Years of Solitude?",
+      "answers": {
+        "A": "Jorge Luis Borges",
+        "B": "Mario Vargas Llosa",
+        "C": "Gabriel García Márquez"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which medieval ruler introduced the first permanent English postal service in 1516?",
+      "answers": {
+        "A": "Henry VIII",
+        "B": "Henry VII",
+        "C": "Edward VI"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the famous city of Caral in Peru?",
+      "answers": {
+        "A": "Norte Chico civilisation",
+        "B": "Maya civilisation",
+        "C": "Chimu civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Roman structure was primarily built as a triumphal arch?",
+      "answers": {
+        "A": "Pantheon",
+        "B": "Colosseum",
+        "C": "Arch of Constantine"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What feature allowed Roman aqueducts to maintain a gradual flow of water?",
+      "answers": {
+        "A": "A perfectly level channel",
+        "B": "A gentle downward gradient",
+        "C": "A series of water pumps"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the traditional dance and music style tango?",
+      "answers": {
+        "A": "Argentina and Uruguay",
+        "B": "Spain and Portugal",
+        "C": "Brazil and Paraguay"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Phoenician city that became a major centre of Carthaginian power?",
+      "answers": {
+        "A": "Carthage",
+        "B": "Tyre",
+        "C": "Byblos"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas was first identified in the Sun's spectrum before it was discovered on Earth?",
+      "answers": {
+        "A": "Neon",
+        "B": "Helium",
+        "C": "Argon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which painter created the artwork The Treachery of Images, featuring a painted pipe?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Salvador Dalí",
+        "C": "Max Ernst"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the purpose of railway points?",
+      "answers": {
+        "A": "To measure train speed",
+        "B": "To power the locomotive",
+        "C": "To guide a train from one track to another"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the specialised organ in sharks that detects electrical fields produced by other animals?",
+      "answers": {
+        "A": "Lateral line",
+        "B": "Ampullae of Lorenzini",
+        "C": "Swim bladder"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country's flag features a cedar tree?",
+      "answers": {
+        "A": "Lebanon",
+        "B": "Cyprus",
+        "C": "Jordan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ocean is the deepest?",
+      "answers": {
+        "A": "Atlantic Ocean",
+        "B": "Indian Ocean",
+        "C": "Pacific Ocean"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which element has the chemical symbol Rn?",
+      "answers": {
+        "A": "Radon",
+        "B": "Rhodium",
+        "C": "Rubidium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who discovered the circulation of blood through the human body?",
+      "answers": {
+        "A": "William Harvey",
+        "B": "Louis Pasteur",
+        "C": "Edward Jenner"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Japanese garment with wide sleeves and a wraparound design?",
+      "answers": {
+        "A": "Kimono",
+        "B": "Hanbok",
+        "C": "Cheongsam"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist painted the surrealist work 'The Persistence of Memory'?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "René Magritte",
+        "C": "Joan Miró"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the famous ancient city of Samarkand?",
+      "answers": {
+        "A": "Uzbekistan",
+        "B": "Tajikistan",
+        "C": "Kyrgyzstan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the largest desert in Europe?",
+      "answers": {
+        "A": "Oleshky Sands",
+        "B": "Tabernas Desert",
+        "C": "Błędów Desert"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which computer scientist is widely regarded as the father of theoretical computer science and artificial intelligence?",
+      "answers": {
+        "A": "John von Neumann",
+        "B": "Alan Turing",
+        "C": "Claude Shannon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was the architect responsible for designing Brasília, Brazil's purpose-built capital city.",
+      "answers": {
+        "A": "Oscar Niemeyer",
+        "B": "Antoni Gaudí",
+        "C": "Le Corbusier"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist formulated the three laws of motion?",
+      "answers": {
+        "A": "Isaac Newton",
+        "B": "Albert Einstein",
+        "C": "Niels Bohr"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known system of writing using hieroglyphic symbols in Mesoamerica?",
+      "answers": {
+        "A": "Maya",
+        "B": "Inca",
+        "C": "Aztec"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African lake is the deepest freshwater lake on the continent?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Victoria",
+        "C": "Lake Chad"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What materials were traditionally used to construct Marshallese stick charts?",
+      "answers": {
+        "A": "Palm ribs, coconut fibre and shells",
+        "B": "Iron rods and glass",
+        "C": "Bamboo, leather and clay"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the medical term: The surgical removal of the appendix is called an ______.",
+      "answers": {
+        "A": "Arthroscopy",
+        "B": "Gastrectomy",
+        "C": "Appendectomy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient writing system was primarily used by the Mycenaean Greeks?",
+      "answers": {
+        "A": "Linear A",
+        "B": "Linear B",
+        "C": "Phoenician"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with inventing the croissant's modern predecessor?",
+      "answers": {
+        "A": "France",
+        "B": "Belgium",
+        "C": "Austria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a technical foul generally associated with?",
+      "answers": {
+        "A": "A legal screen",
+        "B": "Certain unsportsmanlike or non-contact violations",
+        "C": "A made basket"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the modern sauna tradition?",
+      "answers": {
+        "A": "Sweden",
+        "B": "Finland",
+        "C": "Iceland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which fruit is traditionally used to make traditional French calvados?",
+      "answers": {
+        "A": "Apples",
+        "B": "Grapes",
+        "C": "Cherries"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which branch of mathematics studies the properties of networks consisting of vertices and edges?",
+      "answers": {
+        "A": "Graph theory",
+        "B": "Differential geometry",
+        "C": "Number theory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient Greek mathematician is associated with the theorem about the sides of a right-angled triangle?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Pythagoras",
+        "C": "Archimedes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country was the first to introduce compulsory primary education through a nationwide system in the 18th century?",
+      "answers": {
+        "A": "France",
+        "B": "England",
+        "C": "Prussia"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which ancient structure in Rome was designed to distribute water across the city using gravity?",
+      "answers": {
+        "A": "Amphitheatre",
+        "B": "Aqueduct",
+        "C": "Basilica"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many players are on the court for one netball team?",
+      "answers": {
+        "A": "Six",
+        "B": "Seven",
+        "C": "Eight"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In the metric system, how many metres are there in one kilometre?",
+      "answers": {
+        "A": "100",
+        "B": "10,000",
+        "C": "1,000"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist introduced the term 'cell' after examining cork under a microscope?",
+      "answers": {
+        "A": "Robert Hooke",
+        "B": "Antonie van Leeuwenhoek",
+        "C": "Matthias Schleiden"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is famous for the artwork Love is in the Bin?",
+      "answers": {
+        "A": "Damien Hirst",
+        "B": "Banksy",
+        "C": "Jeff Koons"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the legal principle that prevents someone from being tried twice for the same offence after a final acquittal or conviction?",
+      "answers": {
+        "A": "Double jeopardy",
+        "B": "Habeas corpus",
+        "C": "Res ipsa loquitur"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient library that was one of the most significant centres of learning in the ancient world?",
+      "answers": {
+        "A": "Library of Pergamum",
+        "B": "Library of Alexandria",
+        "C": "Library of Celsus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which institution was the principal advisory body of the Roman Republic?",
+      "answers": {
+        "A": "Comitia Centuriata",
+        "B": "Tribunes' Council",
+        "C": "Senate"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which natural material is traditionally used to make the writing surface known as parchment?",
+      "answers": {
+        "A": "Animal skin",
+        "B": "Tree bark",
+        "C": "Pressed cotton fibres"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is language revitalization?",
+      "answers": {
+        "A": "Simplifying a language's grammar",
+        "B": "Replacing a language's vocabulary",
+        "C": "Efforts to strengthen or restore use of a language that has declined"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is famous for laying its eggs in the nests of other bird species, leaving them to raise its offspring?",
+      "answers": {
+        "A": "Albatross",
+        "B": "Cuckoo",
+        "C": "Kingfisher"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which metal is commonly used in galvanising steel?",
+      "answers": {
+        "A": "Zinc",
+        "B": "Aluminium",
+        "C": "Nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language is widely used for querying and managing relational databases?",
+      "answers": {
+        "A": "SQL",
+        "B": "HTML",
+        "C": "CSS"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised structure in bacteria that enables some species to survive extreme environmental conditions?",
+      "answers": {
+        "A": "Endospore",
+        "B": "Flagellum",
+        "C": "Capsule"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is known for its extreme axial tilt of approximately 98 degrees?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Mars",
+        "C": "Venus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which statistical distribution is commonly used to model the number of events occurring within a fixed interval?",
+      "answers": {
+        "A": "Poisson distribution",
+        "B": "Uniform distribution",
+        "C": "Binomial distribution"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In computing, what does SQL stand for?",
+      "answers": {
+        "A": "System Query Logic",
+        "B": "Structured Query Language",
+        "C": "Sequential Question Language"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who was the Greek philosopher who taught Alexander the Great?",
+      "answers": {
+        "A": "Aristotle",
+        "B": "Plato",
+        "C": "Socrates"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the scientific principle stating that energy cannot be created or destroyed?",
+      "answers": {
+        "A": "Conservation of energy",
+        "B": "Uncertainty principle",
+        "C": "Equivalence principle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical theorem relates the lengths of the sides of a right-angled triangle?",
+      "answers": {
+        "A": "Binomial theorem",
+        "B": "Fermat's theorem",
+        "C": "Pythagorean theorem"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient Roman public square used for political, commercial and social activities?",
+      "answers": {
+        "A": "Amphitheatre",
+        "B": "Basilica",
+        "C": "Forum"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which medieval ruler introduced the first comprehensive written law code in the Kingdom of England after the Norman Conquest?",
+      "answers": {
+        "A": "Henry II",
+        "B": "William the Conqueror",
+        "C": "Edward the Confessor"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the pigment that allows red blood cells to transport oxygen?",
+      "answers": {
+        "A": "Melanin",
+        "B": "Myoglobin",
+        "C": "Haemoglobin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which traditional textile technique uses resist dyeing to create patterns on fabric?",
+      "answers": {
+        "A": "Batik",
+        "B": "Knitting",
+        "C": "Felting"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient site contains thousands of clay tablets written in cuneiform discovered in the Library of Ashurbanipal?",
+      "answers": {
+        "A": "Nineveh",
+        "B": "Memphis",
+        "C": "Sparta"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In typography, what is the name for the small decorative strokes at the ends of letters?",
+      "answers": {
+        "A": "Kerning",
+        "B": "Leading",
+        "C": "Serifs"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which city is the International Court of Justice headquartered?",
+      "answers": {
+        "A": "Geneva",
+        "B": "The Hague",
+        "C": "Brussels"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The Galápagos Islands belong to which country?",
+      "answers": {
+        "A": "Peru",
+        "B": "Ecuador",
+        "C": "Chile"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientific unit is used to measure the frequency of sound waves?",
+      "answers": {
+        "A": "Decibel",
+        "B": "Hertz",
+        "C": "Pascal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the opera cycle known as 'The Ring of the Nibelung'?",
+      "answers": {
+        "A": "Richard Strauss",
+        "B": "Giuseppe Verdi",
+        "C": "Richard Wagner"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the world's earliest known system of writing, using wedge-shaped marks on clay tablets?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Phoenicians",
+        "C": "Minoans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the first person to reach the South Pole, arriving there in December 1911 with a Norwegian expedition.",
+      "answers": {
+        "A": "Ernest Shackleton",
+        "B": "Robert Falcon Scott",
+        "C": "Roald Amundsen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who is credited with developing the influential movable-type printing system in Europe around 1450?",
+      "answers": {
+        "A": "Johannes Gutenberg",
+        "B": "Leonardo da Vinci",
+        "C": "Galileo Galilei"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who discovered the first antibiotic, penicillin, in 1928?",
+      "answers": {
+        "A": "Alexander Fleming",
+        "B": "Howard Florey",
+        "C": "Louis Pasteur"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country hosted the first Rugby World Cup in 1987?",
+      "answers": {
+        "A": "New Zealand and Australia",
+        "B": "England and Wales",
+        "C": "South Africa and Zimbabwe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which field of science studies the movement, distribution and properties of Earth's water?",
+      "answers": {
+        "A": "Hydrology",
+        "B": "Meteorology",
+        "C": "Seismology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a population's genetic composition changes through random sampling effects?",
+      "answers": {
+        "A": "Genetic drift",
+        "B": "Artificial selection",
+        "C": "Gene expression"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the tiny pores on a leaf that regulate gas exchange and water loss?",
+      "answers": {
+        "A": "Stomata",
+        "B": "Xylem",
+        "C": "Lenticels"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the sophisticated city of Mohenjo-daro, featuring an advanced drainage system?",
+      "answers": {
+        "A": "Indus Valley Civilisation",
+        "B": "Sumerian Civilisation",
+        "C": "Ancient Egyptian Civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The legal principle that prevents a person from being tried twice for the same offence is called ______.",
+      "answers": {
+        "A": "Habeas corpus",
+        "B": "Double jeopardy",
+        "C": "Mens rea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous library of the ancient world was located in Alexandria, Egypt?",
+      "answers": {
+        "A": "Library of Pergamum",
+        "B": "Library of Alexandria",
+        "C": "Library of Celsus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does an air conditioner primarily do?",
+      "answers": {
+        "A": "Increase water pressure",
+        "B": "Cool and condition indoor air",
+        "C": "Print digital documents"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the sophisticated water-management systems of the city of Mohenjo-daro?",
+      "answers": {
+        "A": "Minoan",
+        "B": "Indus Valley",
+        "C": "Hittite"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In film production, what does CGI stand for?",
+      "answers": {
+        "A": "Cinematic Graphic Integration",
+        "B": "Computer-Generated Imagery",
+        "C": "Creative Graphics Interface"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a government in which religious leaders hold political authority?",
+      "answers": {
+        "A": "Plutocracy",
+        "B": "Meritocracy",
+        "C": "Theocracy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the original purpose of the Eiffel Tower when it was constructed for the 1889 World's Fair?",
+      "answers": {
+        "A": "To serve as a permanent royal residence",
+        "B": "To demonstrate engineering and iron construction",
+        "C": "To function as a lighthouse for the River Seine"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the brain is primarily responsible for processing visual information?",
+      "answers": {
+        "A": "Temporal lobe",
+        "B": "Frontal lobe",
+        "C": "Occipital lobe"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bacterium is responsible for causing Lyme disease?",
+      "answers": {
+        "A": "Borrelia burgdorferi",
+        "B": "Salmonella enterica",
+        "C": "Clostridium tetani"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is traditionally credited with developing the game of chess from the earlier game chaturanga?",
+      "answers": {
+        "A": "India",
+        "B": "China",
+        "C": "Persia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the Circus Maximus primarily used for?",
+      "answers": {
+        "A": "Chariot racing",
+        "B": "Gladiator training only",
+        "C": "Water storage"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How might lime clasts contribute to the self-healing properties observed in some Roman concrete?",
+      "answers": {
+        "A": "They generate electricity that repairs cracks",
+        "B": "Dissolved calcium can react and precipitate new minerals that fill cracks",
+        "C": "They permanently prevent all water from entering the concrete"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is RAW in digital photography?",
+      "answers": {
+        "A": "A file containing relatively unprocessed sensor data",
+        "B": "A file that contains only black-and-white pixels",
+        "C": "A compressed audio format"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous bridge spans the Golden Gate Strait?",
+      "answers": {
+        "A": "Bay Bridge",
+        "B": "Golden Gate Bridge",
+        "C": "Richmond Bridge"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which law of 287 BCE gave plebeian assembly decisions binding force over Roman citizens?",
+      "answers": {
+        "A": "Lex Canuleia",
+        "B": "Twelve Tables",
+        "C": "Lex Hortensia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist discovered the pulsar, initially receiving less recognition than her supervisor Antony Hewish?",
+      "answers": {
+        "A": "Jocelyn Bell Burnell",
+        "B": "Vera Rubin",
+        "C": "Cecilia Payne-Gaposchkin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient Nabataean settlement of Petra?",
+      "answers": {
+        "A": "Jordan",
+        "B": "Egypt",
+        "C": "Lebanon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for its ability to imitate a wide variety of sounds, including chainsaws and camera shutters?",
+      "answers": {
+        "A": "Lyrebird",
+        "B": "Kingfisher",
+        "C": "Puffin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Alexandrian astronomer proposed a geocentric model that placed Earth at the centre of the universe?",
+      "answers": {
+        "A": "Aristarchus of Samos",
+        "B": "Claudius Ptolemy",
+        "C": "Nicolaus Copernicus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek physician who described the four humours?",
+      "answers": {
+        "A": "Hippocrates",
+        "B": "Galen",
+        "C": "Herophilus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which human organ produces bile?",
+      "answers": {
+        "A": "Liver",
+        "B": "Pancreas",
+        "C": "Gallbladder"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the legal process through which a person is formally accused of a crime?",
+      "answers": {
+        "A": "Indictment",
+        "B": "Arbitration",
+        "C": "Mediation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is traditionally associated with the invention of the croissant?",
+      "answers": {
+        "A": "Austria",
+        "B": "France",
+        "C": "Belgium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year was the first email sent?",
+      "answers": {
+        "A": "1969",
+        "B": "1971",
+        "C": "1975"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a drawloom?",
+      "answers": {
+        "A": "A specialised loom allowing the production of complex woven patterns",
+        "B": "A machine used to extract dye from sea snails",
+        "C": "A device used to spin wool into rope"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure is designed to transfer the outward thrust of a roof or vault to an external support?",
+      "answers": {
+        "A": "Dome",
+        "B": "Cornice",
+        "C": "Flying buttress"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature allows a dome to rest on a square-shaped room?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Corbel",
+        "C": "Pendentive"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country became the first independent African colony to gain independence from European colonial rule in 1957?",
+      "answers": {
+        "A": "Ghana",
+        "B": "Kenya",
+        "C": "Nigeria"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the abbreviation VPN stand for?",
+      "answers": {
+        "A": "Virtual Public Network",
+        "B": "Virtual Private Network",
+        "C": "Verified Personal Network"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the chemical symbol for zinc?",
+      "answers": {
+        "A": "Zi",
+        "B": "Zn",
+        "C": "Zc"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the largest species of deer native to North America?",
+      "answers": {
+        "A": "White-tailed deer",
+        "B": "Moose",
+        "C": "Mule deer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Arrange these metals in order of increasing density: aluminium, iron and lead.",
+      "answers": {
+        "A": "Lead, iron, aluminium",
+        "B": "Aluminium, iron, lead",
+        "C": "Iron, aluminium, lead"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure is designed to support a bridge by using a triangular framework?",
+      "answers": {
+        "A": "Arch",
+        "B": "Cantilever",
+        "C": "Truss"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a material returns to its original shape after being deformed by heat?",
+      "answers": {
+        "A": "Thermal expansion",
+        "B": "Shape-memory effect",
+        "C": "Piezoelectric effect"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organelle is known as the powerhouse of the cell because it generates much of its ATP?",
+      "answers": {
+        "A": "Nucleus",
+        "B": "Golgi apparatus",
+        "C": "Mitochondrion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What determines the approximate length of a star's main sequence lifetime?",
+      "answers": {
+        "A": "Its mass",
+        "B": "Its number of planets",
+        "C": "Its distance from Earth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the capital of Latvia?",
+      "answers": {
+        "A": "Vilnius",
+        "B": "Tallinn",
+        "C": "Riga"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which instrument is traditionally used to observe distant celestial objects?",
+      "answers": {
+        "A": "Microscope",
+        "B": "Periscope",
+        "C": "Telescope"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematical field studies networks of connected vertices and edges?",
+      "answers": {
+        "A": "Topology",
+        "B": "Graph theory",
+        "C": "Number theory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the naturally occurring substance that gives flamingos their pink colour?",
+      "answers": {
+        "A": "Carotenoids",
+        "B": "Melanin",
+        "C": "Chlorophyll"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the international court based in The Hague that prosecutes individuals for genocide and war crimes?",
+      "answers": {
+        "A": "International Court of Justice",
+        "B": "European Court of Human Rights",
+        "C": "International Criminal Court"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which European city is famous for its historic canals and gondolas?",
+      "answers": {
+        "A": "Venice",
+        "B": "Prague",
+        "C": "Vienna"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which plants convert atmospheric carbon dioxide into organic compounds?",
+      "answers": {
+        "A": "Carbon fixation",
+        "B": "Transpiration",
+        "C": "Fermentation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of the bacterial symbionts inside giant tubeworms?",
+      "answers": {
+        "A": "Producing calcium carbonate shells",
+        "B": "Generating mechanical movement",
+        "C": "Fixing carbon dioxide into organic compounds using chemical energy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for the scientific study of flags?",
+      "answers": {
+        "A": "Heraldry",
+        "B": "Vexillology",
+        "C": "Genealogy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the economic concept describing the additional cost of producing one more unit?",
+      "answers": {
+        "A": "Sunk cost",
+        "B": "Marginal cost",
+        "C": "Opportunity cost"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the international agreement adopted in 2015 to address climate change?",
+      "answers": {
+        "A": "Kyoto Protocol",
+        "B": "Paris Agreement",
+        "C": "Montreal Protocol"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which phenomenon causes a mirage to appear on a hot road?",
+      "answers": {
+        "A": "Refraction of light through layers of air at different temperatures",
+        "B": "Magnetic interference",
+        "C": "Sound-wave reflection"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which major river flows through Baghdad?",
+      "answers": {
+        "A": "Euphrates",
+        "B": "Jordan",
+        "C": "Tigris"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous artist was associated with the Impressionist movement?",
+      "answers": {
+        "A": "Salvador Dalí",
+        "B": "Claude Monet",
+        "C": "Pablo Picasso"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is obtained from the bark of a tree?",
+      "answers": {
+        "A": "Cinnamon",
+        "B": "Saffron",
+        "C": "Clove"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural feature that forms a triangular upper section above a classical building's columns?",
+      "answers": {
+        "A": "Pediment",
+        "B": "Cornice",
+        "C": "Pilaster"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural style characterised by exposed structural elements, industrial materials and functional design?",
+      "answers": {
+        "A": "Rococo",
+        "B": "Brutalism",
+        "C": "Neoclassicism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has the largest known system of natural satellites in the Solar System as of 2026?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is 15 percent of 200?",
+      "answers": {
+        "A": "30",
+        "B": "25",
+        "C": "35"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In music notation, what does the Italian term 'fortissimo' instruct a musician to do?",
+      "answers": {
+        "A": "Play very softly",
+        "B": "Play very loudly",
+        "C": "Gradually slow down"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is a key ingredient in many Mexican mole sauces?",
+      "answers": {
+        "A": "Cinnamon",
+        "B": "Dill seed",
+        "C": "Caraway"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which compound is a primary alcohol?",
+      "answers": {
+        "A": "Propan-2-ol",
+        "B": "Propan-1-ol",
+        "C": "2-methylpropan-2-ol"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which city is famous for the Sagrada Família basilica?",
+      "answers": {
+        "A": "Lisbon",
+        "B": "Barcelona",
+        "C": "Seville"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is traditionally credited with developing the martial art of taekwondo?",
+      "answers": {
+        "A": "Japan",
+        "B": "Thailand",
+        "C": "South Korea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the smallest positive integer that is divisible by both 12 and 18?",
+      "answers": {
+        "A": "36",
+        "B": "24",
+        "C": "72"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

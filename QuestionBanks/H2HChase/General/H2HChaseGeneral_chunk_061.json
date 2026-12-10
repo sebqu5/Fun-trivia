@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is an aneurysm?",
+      "answers": {
+        "A": "A temporary increase in heart rate",
+        "B": "A blockage of a capillary",
+        "C": "An abnormal bulging or dilation of a blood vessel wall"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What ocean phenomenon did the curved sticks on traditional Marshallese charts primarily represent?",
+      "answers": {
+        "A": "Tidal temperature changes",
+        "B": "Ocean swell patterns",
+        "C": "Underwater earthquakes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the scientific study of place names and their origins?",
+      "answers": {
+        "A": "Toponymy",
+        "B": "Palaeography",
+        "C": "Numismatics"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which space telescope discovered thousands of exoplanets using the transit method?",
+      "answers": {
+        "A": "Hubble Space Telescope",
+        "B": "Kepler Space Telescope",
+        "C": "Chandra X-ray Observatory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which animals enter a prolonged state of reduced metabolic activity during winter?",
+      "answers": {
+        "A": "Hibernation",
+        "B": "Migration",
+        "C": "Mimicry"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In printing and typography, what is a 'serif'?",
+      "answers": {
+        "A": "A small decorative stroke at the end of a letter's main strokes",
+        "B": "The empty space between two paragraphs",
+        "C": "A type of handwritten italic script"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer became almost completely deaf but continued composing major works?",
+      "answers": {
+        "A": "Wolfgang Amadeus Mozart",
+        "B": "Ludwig van Beethoven",
+        "C": "Frédéric Chopin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The boundary between Earth's inner and outer core is called the ______ discontinuity.",
+      "answers": {
+        "A": "Lehmann",
+        "B": "Mohorovičić",
+        "C": "Gutenberg"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral is a major source of titanium?",
+      "answers": {
+        "A": "Rutile",
+        "B": "Halite",
+        "C": "Talc"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does a railway gauge measure?",
+      "answers": {
+        "A": "The length of a train",
+        "B": "The distance between the inner faces of the rails",
+        "C": "The height of the overhead wires"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Neptune is known for having a highly unusual, captured retrograde orbit?",
+      "answers": {
+        "A": "Triton",
+        "B": "Proteus",
+        "C": "Nereid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the gradual change in the frequency of a sound due to relative motion between source and observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Resonance",
+        "C": "Interference"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist created the sculpture The Kiss, first modelled in 1882?",
+      "answers": {
+        "A": "Auguste Rodin",
+        "B": "Camille Claudel",
+        "C": "Antoine Bourdelle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who is traditionally credited with inventing movable-type printing in Europe?",
+      "answers": {
+        "A": "Johannes Gutenberg",
+        "B": "William Caxton",
+        "C": "Aldus Manutius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What happens to the diaphragm during normal inhalation?",
+      "answers": {
+        "A": "It relaxes and moves upward",
+        "B": "It contracts and moves downward",
+        "C": "It contracts and moves upward"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who was the first woman to win an Olympic gold medal?",
+      "answers": {
+        "A": "Charlotte Cooper",
+        "B": "Fanny Blankers-Koen",
+        "C": "Babe Didrikson"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the optical illusion in which two identical lines appear different in length because of arrow-like endings?",
+      "answers": {
+        "A": "Müller-Lyer illusion",
+        "B": "Ponzo illusion",
+        "C": "Ebbinghaus illusion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral is the main component of natural pearls?",
+      "answers": {
+        "A": "Calcium carbonate",
+        "B": "Silicon dioxide",
+        "C": "Calcium sulfate"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Scottish garment worn as a knee-length pleated skirt?",
+      "answers": {
+        "A": "Tunic",
+        "B": "Sari",
+        "C": "Kilt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Approximately how deep was the EPICA Dome C ice core?",
+      "answers": {
+        "A": "500 metres",
+        "B": "1,200 metres",
+        "C": "3,270 metres"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the sentence: The Treaty of Tordesillas, signed in 1494, divided newly discovered lands outside Europe between Spain and ______.",
+      "answers": {
+        "A": "France",
+        "B": "Portugal",
+        "C": "England"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous clock tower in London commonly called Big Ben?",
+      "answers": {
+        "A": "Elizabeth Tower",
+        "B": "Victoria Tower",
+        "C": "Westminster Tower"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is specifically designed to redirect water away from the walls of a building, often in the form of a carved animal?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Finial",
+        "C": "Gargoyle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chess piece moves horizontally, vertically and diagonally?",
+      "answers": {
+        "A": "Bishop",
+        "B": "Queen",
+        "C": "Rook"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has an axial tilt of approximately 98 degrees, causing it to rotate almost on its side?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is another name for antidiuretic hormone?",
+      "answers": {
+        "A": "Aldosterone",
+        "B": "Renin",
+        "C": "Vasopressin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which element is used as the standard reference for atomic mass measurements?",
+      "answers": {
+        "A": "Carbon-12",
+        "B": "Oxygen-16",
+        "C": "Hydrogen-1"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which unusual property makes water expand when it freezes, unlike most other substances?",
+      "answers": {
+        "A": "Its molecules form an open crystalline structure",
+        "B": "Its molecules lose all electrical charge",
+        "C": "Its atoms become significantly heavier"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which branch of linguistics studies the structure and formation of words?",
+      "answers": {
+        "A": "Morphology",
+        "B": "Phonetics",
+        "C": "Pragmatics"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bread is traditionally made from cornmeal and is especially associated with the United States?",
+      "answers": {
+        "A": "Cornbread",
+        "B": "Challah",
+        "C": "Lavash"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gemstone is a variety of the mineral beryl and is typically blue?",
+      "answers": {
+        "A": "Aquamarine",
+        "B": "Garnet",
+        "C": "Peridot"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which condition generally causes the kidneys to conserve more water?",
+      "answers": {
+        "A": "Excessive hydration",
+        "B": "Very low ADH levels",
+        "C": "Dehydration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which marine animal has a skeleton made primarily of cartilage?",
+      "answers": {
+        "A": "Tuna",
+        "B": "Shark",
+        "C": "Seahorse"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who created the fictional character James Bond?",
+      "answers": {
+        "A": "Ian Fleming",
+        "B": "John le Carré",
+        "C": "Frederick Forsyth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is used in the production of the semiconductor silicon carbide?",
+      "answers": {
+        "A": "Boron",
+        "B": "Germanium",
+        "C": "Carbon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which marine animal is famous for changing its biological sex during its lifetime in many species?",
+      "answers": {
+        "A": "Clownfish",
+        "B": "Blue whale",
+        "C": "Great white shark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country gifted the obelisk known as Cleopatra's Needle to Britain in the nineteenth century?",
+      "answers": {
+        "A": "Greece",
+        "B": "Italy",
+        "C": "Egypt"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a device invented by Blaise Pascal in the seventeenth century to perform arithmetic. What am I?",
+      "answers": {
+        "A": "Pascaline",
+        "B": "Difference Engine",
+        "C": "Slide rule"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is home to Olympus Mons?",
+      "answers": {
+        "A": "Mars",
+        "B": "Venus",
+        "C": "Mercury"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ship was discovered on the seabed in 1985 after sinking during its maiden voyage?",
+      "answers": {
+        "A": "Lusitania",
+        "B": "Britannic",
+        "C": "Titanic"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which a solid changes directly into a gas without first becoming a liquid?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Deposition",
+        "C": "Sublimation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the pH of a neutral solution at room temperature?",
+      "answers": {
+        "A": "7",
+        "B": "5",
+        "C": "9"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has a transparent outer layer covering its eyes that protects them while swimming?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Shark",
+        "C": "Sea lion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised branch of mathematics concerned with the properties of knots?",
+      "answers": {
+        "A": "Knot theory",
+        "B": "Number theory",
+        "C": "Graph theory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is volcanic ash primarily composed of?",
+      "answers": {
+        "A": "Tiny fragments of rock, minerals, and volcanic glass",
+        "B": "Burned plant material",
+        "C": "Water droplets"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which historical figure is associated with the invention of the movable-type printing press in Europe?",
+      "answers": {
+        "A": "Leonardo da Vinci",
+        "B": "Johannes Gutenberg",
+        "C": "Nicolaus Copernicus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which natural phenomenon is measured using the Fujita scale and its modern version, the Enhanced Fujita scale?",
+      "answers": {
+        "A": "Hurricanes",
+        "B": "Earthquakes",
+        "C": "Tornadoes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which year did the first edition of the Oxford English Dictionary appear?",
+      "answers": {
+        "A": "1755",
+        "B": "1884",
+        "C": "1928"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a submarine descends 30 metres below sea level and then rises 12 metres, what is its final depth?",
+      "answers": {
+        "A": "18 metres below sea level",
+        "B": "42 metres below sea level",
+        "C": "18 metres above sea level"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the first prime number greater than 100?",
+      "answers": {
+        "A": "101",
+        "B": "103",
+        "C": "107"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African language family includes Swahili, Zulu and Xhosa?",
+      "answers": {
+        "A": "Bantu",
+        "B": "Berber",
+        "C": "Cushitic"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a common benefit of laminated glass?",
+      "answers": {
+        "A": "The interlayer can help hold fragments together after breakage",
+        "B": "It becomes completely opaque",
+        "C": "It cannot transmit light"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many cards are in a standard deck without jokers?",
+      "answers": {
+        "A": "48",
+        "B": "52",
+        "C": "54"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which structure is typically located where the nave and transept meet?",
+      "answers": {
+        "A": "Crossing",
+        "B": "Crypt",
+        "C": "Portico"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the biological term for an organism that produces its own food using inorganic substances?",
+      "answers": {
+        "A": "Heterotroph",
+        "B": "Autotroph",
+        "C": "Saprotroph"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the mathematical shape with exactly one continuous surface and one edge?",
+      "answers": {
+        "A": "Klein bottle",
+        "B": "Torus",
+        "C": "Möbius strip"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the technique used to preserve biological specimens by replacing their water with plastic polymers?",
+      "answers": {
+        "A": "Cryopreservation",
+        "B": "Plastination",
+        "C": "Mummification"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chess world champion was nicknamed the Iron Tigran?",
+      "answers": {
+        "A": "Bobby Fischer",
+        "B": "Tigran Petrosian",
+        "C": "Anatoly Karpov"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the city of Mycenae?",
+      "answers": {
+        "A": "Mycenaean Greeks",
+        "B": "Minoans",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the chemical symbol: The element antimony is represented by ______.",
+      "answers": {
+        "A": "Am",
+        "B": "At",
+        "C": "Sb"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which chemical compound is responsible for the characteristic smell of vanilla?",
+      "answers": {
+        "A": "Vanillin",
+        "B": "Menthol",
+        "C": "Eugenol"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has fingerprints so similar to human fingerprints that they can be difficult to distinguish under certain circumstances?",
+      "answers": {
+        "A": "Koala",
+        "B": "Gorilla",
+        "C": "Giant panda"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process that converts sugar into alcohol through yeast?",
+      "answers": {
+        "A": "Oxidation",
+        "B": "Distillation",
+        "C": "Fermentation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What do you call a word that reads the same forwards and backwards, such as 'level'?",
+      "answers": {
+        "A": "Anagram",
+        "B": "Palindrome",
+        "C": "Homonym"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element is primarily responsible for the green colour of the Northern Lights?",
+      "answers": {
+        "A": "Nitrogen",
+        "B": "Helium",
+        "C": "Oxygen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic phenomenon in which prices rise while economic growth stagnates?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Stagflation",
+        "C": "Reflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the conversion of a solid directly into a gas without passing through the liquid state?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Deposition",
+        "C": "Sublimation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the largest species of shark?",
+      "answers": {
+        "A": "Great white shark",
+        "B": "Basking shark",
+        "C": "Whale shark"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient Greek mathematician who calculated an approximation of Earth's circumference using shadows?",
+      "answers": {
+        "A": "Eratosthenes",
+        "B": "Pythagoras",
+        "C": "Thales"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What are obligate anaerobes?",
+      "answers": {
+        "A": "Organisms that are harmed by oxygen",
+        "B": "Organisms that require sunlight",
+        "C": "Organisms that cannot use nutrients"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with developing the martial art of aikido?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which physicist discovered the cosmic microwave background radiation alongside Robert Wilson?",
+      "answers": {
+        "A": "Edwin Hubble",
+        "B": "George Gamow",
+        "C": "Arno Penzias"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which stage follows the pupal stage in complete metamorphosis?",
+      "answers": {
+        "A": "Adult",
+        "B": "Larva",
+        "C": "Egg"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist demonstrated that electromagnetic waves travel at the speed of light, supporting the connection between light and electromagnetism?",
+      "answers": {
+        "A": "James Clerk Maxwell",
+        "B": "Michael Faraday",
+        "C": "Niels Bohr"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous clock tower is part of the Palace of Westminster?",
+      "answers": {
+        "A": "Elizabeth Tower",
+        "B": "Leaning Tower",
+        "C": "CN Tower"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which agreement established the European Economic Community in 1957?",
+      "answers": {
+        "A": "Treaty of Maastricht",
+        "B": "Treaty of Lisbon",
+        "C": "Treaty of Rome"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional African string instrument with a large calabash resonator, associated particularly with West Africa?",
+      "answers": {
+        "A": "Kora",
+        "B": "Mbira",
+        "C": "Djembe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the region of the brain primarily responsible for coordinating voluntary movement and balance?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hypothalamus",
+        "C": "Medulla oblongata"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the principal function of myelin in the human nervous system?",
+      "answers": {
+        "A": "To insulate nerve fibres and speed up signal transmission",
+        "B": "To produce neurotransmitters",
+        "C": "To store oxygen in neurons"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is traditionally played by blowing across a hole rather than through a mouthpiece?",
+      "answers": {
+        "A": "Flute",
+        "B": "Clarinet",
+        "C": "Bassoon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which country is the ancient archaeological site of Göbekli Tepe located?",
+      "answers": {
+        "A": "Turkey",
+        "B": "Iran",
+        "C": "Iraq"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bones form most of the sides and roof of the skull?",
+      "answers": {
+        "A": "Temporal bones",
+        "B": "Parietal bones",
+        "C": "Occipital bones"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which particle mediates the electromagnetic force?",
+      "answers": {
+        "A": "Photon",
+        "B": "Gluon",
+        "C": "Higgs boson"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process in which a liquid changes into vapour below its boiling point?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which imaginary line marks approximately 66.5 degrees south latitude?",
+      "answers": {
+        "A": "Tropic of Capricorn",
+        "B": "Antarctic Circle",
+        "C": "Equator"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician is associated with the mathematical constant e?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "René Descartes",
+        "C": "Blaise Pascal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is Jotunheim?",
+      "answers": {
+        "A": "The realm of the giants",
+        "B": "The realm of elves",
+        "C": "The realm of humans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure that distributes weight outward from a dome or arch?",
+      "answers": {
+        "A": "Cornice",
+        "B": "Pilaster",
+        "C": "Flying buttress"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a scale used to measure the intensity of tropical cyclones in the Atlantic and northeastern Pacific. What am I?",
+      "answers": {
+        "A": "Saffir–Simpson scale",
+        "B": "Beaufort scale",
+        "C": "Fujita scale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the term: A word formed from the initial letters of a phrase and pronounced as a word, such as NASA, is an ____.",
+      "answers": {
+        "A": "Acronym",
+        "B": "Palindrome",
+        "C": "Onomatopoeia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer continued composing music despite becoming profoundly deaf?",
+      "answers": {
+        "A": "Ludwig van Beethoven",
+        "B": "Wolfgang Amadeus Mozart",
+        "C": "Franz Schubert"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote ''The Marriage of Figaro''?",
+      "answers": {
+        "A": "Mozart",
+        "B": "Haydn",
+        "C": "Gluck"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "The Voynich manuscript, an illustrated medieval book written in an undeciphered script, is held at which university?",
+      "answers": {
+        "A": "University of Oxford",
+        "B": "University of Cambridge",
+        "C": "Yale University"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which volcanic island chain was largely created by a hotspot beneath the Pacific Plate?",
+      "answers": {
+        "A": "Hawaiian Islands",
+        "B": "Aleutian Islands",
+        "C": "British Isles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with developing the first modern printed newspaper?",
+      "answers": {
+        "A": "Germany",
+        "B": "Italy",
+        "C": "France"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What phenomenon causes the Moon to appear larger near the horizon than when it is high in the sky?",
+      "answers": {
+        "A": "Atmospheric magnification",
+        "B": "The Moon illusion",
+        "C": "Gravitational lensing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation developed the first known system of writing called cuneiform?",
+      "answers": {
+        "A": "Ancient Egyptians",
+        "B": "Sumerians",
+        "C": "Ancient Greeks"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What distinguishes a narwhal's famous tusk?",
+      "answers": {
+        "A": "It is an elongated canine tooth",
+        "B": "It is a modified horn made of keratin",
+        "C": "It is a hollow bone growing from the skull"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the pinna?",
+      "answers": {
+        "A": "The visible outer part of the ear",
+        "B": "The innermost chamber of the cochlea",
+        "C": "A bone of the middle ear"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does LiDAR stand for?",
+      "answers": {
+        "A": "Light Detection and Ranging",
+        "B": "Linear Digital Archaeological Recording",
+        "C": "Laser Imaging and Data Retrieval"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

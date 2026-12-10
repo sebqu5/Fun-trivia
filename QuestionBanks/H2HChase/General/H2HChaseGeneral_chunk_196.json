@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which scientist is famous for the discovery of X-rays?",
+      "answers": {
+        "A": "Wilhelm Conrad Röntgen",
+        "B": "Marie Curie",
+        "C": "Ernest Rutherford"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which substance is commonly used as the electrolyte in lead-acid car batteries?",
+      "answers": {
+        "A": "Hydrochloric acid",
+        "B": "Nitric acid",
+        "C": "Sulfuric acid"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the origin of the musical instrument baglama?",
+      "answers": {
+        "A": "Greece",
+        "B": "Turkey",
+        "C": "Egypt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which is the smallest independent country in Africa by area?",
+      "answers": {
+        "A": "Seychelles",
+        "B": "The Gambia",
+        "C": "Eswatini"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which volcano type is built from alternating layers of lava flows and pyroclastic material?",
+      "answers": {
+        "A": "Shield volcano",
+        "B": "Stratovolcano",
+        "C": "Lava dome"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the principle stating that no two electrons in an atom can have identical sets of four quantum numbers?",
+      "answers": {
+        "A": "Heisenberg uncertainty principle",
+        "B": "Pauli exclusion principle",
+        "C": "Aufbau principle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Roman aqueduct was constructed during the reign of Emperor Claudius?",
+      "answers": {
+        "A": "Aqua Appia",
+        "B": "Anio Vetus",
+        "C": "Aqua Claudia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a device invented by John Harrison that helped sailors determine longitude accurately at sea. What am I?",
+      "answers": {
+        "A": "Sextant",
+        "B": "Marine chronometer",
+        "C": "Astrolabe"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist is associated with the abstract painting style known as Suprematism?",
+      "answers": {
+        "A": "Wassily Kandinsky",
+        "B": "Kazimir Malevich",
+        "C": "Piet Mondrian"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was a short Japanese blade often carried alongside a katana?",
+      "answers": {
+        "A": "Yari",
+        "B": "Wakizashi",
+        "C": "Yumi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the region of the brain responsible for coordinating balance and fine motor movements?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Amygdala",
+        "C": "Hypothalamus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the ring of intense thunderstorms surrounding a hurricane's eye called?",
+      "answers": {
+        "A": "Rain shield",
+        "B": "Eye wall",
+        "C": "Storm front"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which light changes direction when entering another medium?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Reflection",
+        "C": "Refraction"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which network protocol automatically assigns IP addresses to devices on a network?",
+      "answers": {
+        "A": "DHCP",
+        "B": "SMTP",
+        "C": "SSH"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these animals has blue blood because its blood uses a copper-containing oxygen transport molecule?",
+      "answers": {
+        "A": "Earthworm",
+        "B": "Horseshoe crab",
+        "C": "Grasshopper"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Neptune is notable for having a retrograde orbit and geyser-like nitrogen activity?",
+      "answers": {
+        "A": "Nereid",
+        "B": "Proteus",
+        "C": "Triton"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature was traditionally used in Gothic cathedrals to distribute the outward thrust of vaulted roofs?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Doric column",
+        "C": "Corbel arch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical operation that finds the area under a curve?",
+      "answers": {
+        "A": "Differentiation",
+        "B": "Factorisation",
+        "C": "Integration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a major limitation of portolan charts when used for long-distance ocean navigation?",
+      "answers": {
+        "A": "They cannot display coastal settlements",
+        "B": "They cannot indicate compass directions",
+        "C": "Their traditional construction and geographical coverage are less suitable for global ocean routes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a mathematical constant approximately equal to 2.71828, and I form the base of natural logarithms. What am I?",
+      "answers": {
+        "A": "Euler's number",
+        "B": "Pi",
+        "C": "The golden ratio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: In music, a composition performed without instrumental accompaniment is described as ____.",
+      "answers": {
+        "A": "A cappella",
+        "B": "Adagio",
+        "C": "Allegro"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name given to the study of insects?",
+      "answers": {
+        "A": "Ornithology",
+        "B": "Herpetology",
+        "C": "Entomology"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the international agreement that regulates the movement of hazardous waste across national borders?",
+      "answers": {
+        "A": "Basel Convention",
+        "B": "Kyoto Protocol",
+        "C": "Vienna Convention"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure is designed to support a bridge deck from above using cables attached to towers?",
+      "answers": {
+        "A": "Arch bridge",
+        "B": "Beam bridge",
+        "C": "Cable-stayed bridge"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a weather satellite primarily used for?",
+      "answers": {
+        "A": "Measuring earthquake magnitude",
+        "B": "Mapping underground caves",
+        "C": "Observing clouds, storms, and atmospheric conditions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist pioneered the technique known as dripping in abstract expressionism?",
+      "answers": {
+        "A": "Mark Rothko",
+        "B": "Jackson Pollock",
+        "C": "Willem de Kooning"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which glaciers deposit unsorted sediment?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Abrasion",
+        "C": "Till deposition"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the biological process by which cells deliberately undergo programmed death?",
+      "answers": {
+        "A": "Apoptosis",
+        "B": "Mitosis",
+        "C": "Meiosis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised cells that detect light in the human retina?",
+      "answers": {
+        "A": "Photoreceptors",
+        "B": "Osteocytes",
+        "C": "Keratinocytes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a material permanently deforms after being stretched beyond its elastic limit?",
+      "answers": {
+        "A": "Elastic recovery",
+        "B": "Thermal expansion",
+        "C": "Plastic deformation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature is specifically designed to support a dome by transitioning from a square room to a circular base?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Cornice"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist proposed the theory of continental isostasy?",
+      "answers": {
+        "A": "Alfred Wegener",
+        "B": "George Biddell Airy",
+        "C": "Charles Darwin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sedimentary rock is commonly used as a building stone and can contain fossils?",
+      "answers": {
+        "A": "Limestone",
+        "B": "Obsidian",
+        "C": "Pumice"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese fermented soybean dish made from sticky beans?",
+      "answers": {
+        "A": "Tofu",
+        "B": "Natto",
+        "C": "Edamame"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which blood group is known as the universal red-cell donor?",
+      "answers": {
+        "A": "AB positive",
+        "B": "O negative",
+        "C": "A negative"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which strategy do some mangrove species use to prevent excessive salt from entering their tissues?",
+      "answers": {
+        "A": "Producing chlorophyll-free leaves",
+        "B": "Absorbing additional seawater",
+        "C": "Filtering salt at their root membranes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the specialised structure in a plant cell responsible for photosynthesis?",
+      "answers": {
+        "A": "Mitochondrion",
+        "B": "Vacuole",
+        "C": "Chloroplast"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the enzyme in human saliva that begins breaking down starch into simpler sugars?",
+      "answers": {
+        "A": "Pepsin",
+        "B": "Amylase",
+        "C": "Lipase"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Jupiter is known for having active water-vapour plumes?",
+      "answers": {
+        "A": "Europa",
+        "B": "Callisto",
+        "C": "Ganymede"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which material did Johannes Gutenberg famously use for the movable type in his European printing system?",
+      "answers": {
+        "A": "Carved ivory",
+        "B": "Cast metal",
+        "C": "Hardened wood"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of a gyroscope in navigation systems?",
+      "answers": {
+        "A": "To measure atmospheric humidity",
+        "B": "To detect and maintain orientation",
+        "C": "To calculate geographical altitude directly"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the geographical comparison: the Danube flows into the Black Sea, whereas the Volga flows into the ____.",
+      "answers": {
+        "A": "Baltic Sea",
+        "B": "Aral Sea",
+        "C": "Caspian Sea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which composer wrote 'Don Giovanni'?",
+      "answers": {
+        "A": "Wolfgang Amadeus Mozart",
+        "B": "Ludwig van Beethoven",
+        "C": "Joseph Haydn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What type of bonding is characteristic of metals?",
+      "answers": {
+        "A": "Metallic bonding",
+        "B": "Covalent bonding only",
+        "C": "Ionic bonding only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was a mathematician who developed an influential algorithm for calculating square roots in ancient India.",
+      "answers": {
+        "A": "Aryabhata",
+        "B": "Brahmagupta",
+        "C": "Bhaskara II"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blood vessels have walls only one cell thick to allow the exchange of gases and nutrients?",
+      "answers": {
+        "A": "Arteries",
+        "B": "Capillaries",
+        "C": "Veins"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Japanese flower arrangement art?",
+      "answers": {
+        "A": "Ikebana",
+        "B": "Origami",
+        "C": "Shodo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is liquid at room temperature under ordinary atmospheric pressure?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Gallium",
+        "C": "Cesium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the scientific study of shells and molluscs called?",
+      "answers": {
+        "A": "Bryology",
+        "B": "Arachnology",
+        "C": "Malacology"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country won the men's FIFA World Cup in 1998?",
+      "answers": {
+        "A": "Brazil",
+        "B": "Germany",
+        "C": "France"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is traditionally associated with the invention of the abacus in its ancient form?",
+      "answers": {
+        "A": "China",
+        "B": "Greece",
+        "C": "Egypt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which two organisms form a mycorrhizal association?",
+      "answers": {
+        "A": "Bacteria and algae",
+        "B": "Fungi and plant roots",
+        "C": "Mosses and insects"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the semi-liquid mixture of partially digested food in the stomach called?",
+      "answers": {
+        "A": "Bolus",
+        "B": "Chyle",
+        "C": "Chyme"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the culinary term for the preparation technique of briefly immersing food in boiling water before rapidly cooling it?",
+      "answers": {
+        "A": "Braising",
+        "B": "Blanching",
+        "C": "Poaching"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which blood type is commonly known as the universal red-cell donor type?",
+      "answers": {
+        "A": "AB positive",
+        "B": "O negative",
+        "C": "A positive"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for an organism that obtains energy by consuming organic matter produced by other organisms?",
+      "answers": {
+        "A": "Autotroph",
+        "B": "Chemolithotroph",
+        "C": "Heterotroph"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does a heat exchanger primarily do?",
+      "answers": {
+        "A": "Increase electrical voltage",
+        "B": "Store mechanical energy",
+        "C": "Transfer heat between fluids or between a fluid and another medium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main purpose of adding iodine to table salt in many countries?",
+      "answers": {
+        "A": "To prevent iodine deficiency",
+        "B": "To improve its flavour",
+        "C": "To increase its shelf life"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the scientific phenomenon in which certain materials emit light after absorbing radiation?",
+      "answers": {
+        "A": "Phosphorescence",
+        "B": "Conductivity",
+        "C": "Magnetism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country introduced the world's first national park, Yellowstone National Park?",
+      "answers": {
+        "A": "Canada",
+        "B": "United States",
+        "C": "Australia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has the strongest winds in our solar system?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Jupiter",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has a moon named Europa?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Neptune",
+        "C": "Jupiter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which moon of Saturn has geysers that eject water vapour and ice particles into space?",
+      "answers": {
+        "A": "Titan",
+        "B": "Rhea",
+        "C": "Enceladus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which insect is commonly associated with producing a characteristic chirping sound by rubbing body parts together?",
+      "answers": {
+        "A": "Mosquito",
+        "B": "Beetle",
+        "C": "Cricket"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the principal purpose of a Marshallese stick chart?",
+      "answers": {
+        "A": "Recording precise ocean depths",
+        "B": "Mapping underwater volcanic formations",
+        "C": "Representing island locations and characteristic ocean swell patterns"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which musical instrument has a mouthpiece, a reed and a flared bell?",
+      "answers": {
+        "A": "Clarinet",
+        "B": "Flute",
+        "C": "French horn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chess player became the youngest undisputed world champion in 1985?",
+      "answers": {
+        "A": "Bobby Fischer",
+        "B": "Garry Kasparov",
+        "C": "Anatoly Karpov"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which gas makes up approximately 78% of Earth's atmosphere?",
+      "answers": {
+        "A": "Nitrogen",
+        "B": "Oxygen",
+        "C": "Carbon dioxide"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process in which Roman builders mixed quicklime directly with dry volcanic materials before adding water?",
+      "answers": {
+        "A": "Cold pressing",
+        "B": "Hot mixing",
+        "C": "Electroplating"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek mathematician calculated an approximation of Earth's circumference using shadows at different locations?",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Eratosthenes",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea is connected to the Mediterranean through the Bosporus Strait?",
+      "answers": {
+        "A": "Black Sea",
+        "B": "Caspian Sea",
+        "C": "Adriatic Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural movement is associated with buildings that emphasize exposed structural and mechanical systems?",
+      "answers": {
+        "A": "Renaissance classicism",
+        "B": "High-tech architecture",
+        "C": "Rococo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is traditionally credited with inventing paper money?",
+      "answers": {
+        "A": "India",
+        "B": "China",
+        "C": "Egypt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the cell is responsible for assembling proteins from amino acids?",
+      "answers": {
+        "A": "Ribosome",
+        "B": "Lysosome",
+        "C": "Centrosome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is traditionally associated with the dish goulash?",
+      "answers": {
+        "A": "Hungary",
+        "B": "Poland",
+        "C": "Romania"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which enzyme is primarily responsible for breaking down proteins during meat tenderisation?",
+      "answers": {
+        "A": "Amylase",
+        "B": "Papain",
+        "C": "Lipase"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised cells that help plants transport water from their roots to their leaves?",
+      "answers": {
+        "A": "Phloem sieve tubes",
+        "B": "Xylem vessels",
+        "C": "Guard cells"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is one important advantage of astrometry compared with radial velocity measurements?",
+      "answers": {
+        "A": "It can provide information about a planet's true mass and orbital geometry",
+        "B": "It directly reveals atmospheric oxygen without spectroscopy",
+        "C": "It works without measuring stellar movement"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which strait separates the European and Asian parts of Turkey within Istanbul?",
+      "answers": {
+        "A": "Bosphorus",
+        "B": "Dardanelles",
+        "C": "Strait of Hormuz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the smallest independent country in Africa by area?",
+      "answers": {
+        "A": "Seychelles",
+        "B": "The Gambia",
+        "C": "Mauritius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ocean region contains the Coral Triangle, a major global centre of marine biodiversity?",
+      "answers": {
+        "A": "Western Pacific and eastern Indian Ocean region",
+        "B": "North Atlantic Ocean",
+        "C": "Southern Ocean"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many valves are there in a typical human heart?",
+      "answers": {
+        "A": "Three",
+        "B": "Five",
+        "C": "Four"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who wrote the play Death of a Salesman?",
+      "answers": {
+        "A": "Tennessee Williams",
+        "B": "Arthur Miller",
+        "C": "Eugene O'Neill"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous ancient Roman road that connected Rome to southern Italy?",
+      "answers": {
+        "A": "Via Flaminia",
+        "B": "Via Aurelia",
+        "C": "Appian Way"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which programming language is known for using indentation as a key part of its syntax?",
+      "answers": {
+        "A": "C",
+        "B": "Python",
+        "C": "Java"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the minimum sustained wind speed generally required for a tropical cyclone to be classified as a hurricane?",
+      "answers": {
+        "A": "74 miles per hour",
+        "B": "24 miles per hour",
+        "C": "174 miles per hour"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "When light travels from air into glass, what generally happens to its speed?",
+      "answers": {
+        "A": "It decreases",
+        "B": "It increases",
+        "C": "It remains exactly the same"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote the ballet music for The Rite of Spring, whose 1913 Paris premiere famously provoked a riot?",
+      "answers": {
+        "A": "Igor Stravinsky",
+        "B": "Claude Debussy",
+        "C": "Sergei Rachmaninoff"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the electrical conductivity of a solution?",
+      "answers": {
+        "A": "Spectrophotometer",
+        "B": "Calorimeter",
+        "C": "Conductivity meter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which operatic form is typically a solo song expressing a character's emotions?",
+      "answers": {
+        "A": "Aria",
+        "B": "Chorus",
+        "C": "Overture"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the famous ancient trade route connecting China with the Mediterranean world?",
+      "answers": {
+        "A": "Spice Route",
+        "B": "Silk Road",
+        "C": "Amber Road"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the world's oldest continuously operating university, founded in Fez, Morocco, in 859?",
+      "answers": {
+        "A": "University of al-Qarawiyyin",
+        "B": "University of Bologna",
+        "C": "University of Oxford"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the protein responsible for giving skin its elasticity?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Elastin",
+        "C": "Collagen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element is the principal component of natural graphite?",
+      "answers": {
+        "A": "Carbon",
+        "B": "Silicon",
+        "C": "Sulfur"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the deliberate use of exaggerated statements for rhetorical effect?",
+      "answers": {
+        "A": "Irony",
+        "B": "Hyperbole",
+        "C": "Metonymy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The international organisation responsible for assigning official names to hurricanes in different ocean basins is the __________.",
+      "answers": {
+        "A": "World Meteorological Organization",
+        "B": "International Maritime Organization",
+        "C": "United Nations Environment Programme"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure was originally constructed as a mausoleum for Emperor Shah Jahan's wife?",
+      "answers": {
+        "A": "Qutub Minar",
+        "B": "Taj Mahal",
+        "C": "Red Fort"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country won the 2023 Rugby World Cup?",
+      "answers": {
+        "A": "England",
+        "B": "France",
+        "C": "South Africa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which musical term indicates that a passage should gradually become louder?",
+      "answers": {
+        "A": "Crescendo",
+        "B": "Diminuendo",
+        "C": "Accelerando"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which cephalopod has three hearts?",
+      "answers": {
+        "A": "Nautilus",
+        "B": "Octopus",
+        "C": "Scallop"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

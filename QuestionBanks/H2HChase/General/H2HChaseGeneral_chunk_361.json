@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which type of long-term memory stores facts and general knowledge?",
+      "answers": {
+        "A": "Procedural memory",
+        "B": "Semantic memory",
+        "C": "Sensory memory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the decorative triangular structure above the entrance of a classical Greek temple?",
+      "answers": {
+        "A": "Pediment",
+        "B": "Cornice",
+        "C": "Frieze"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which phenomenon can produce an apparent shift toward shorter wavelengths when a star moves toward an observer?",
+      "answers": {
+        "A": "Gravitational redshift",
+        "B": "Blueshift",
+        "C": "Thermal emission"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal uses specialised whiskers to detect movements and vibrations in water?",
+      "answers": {
+        "A": "Seal",
+        "B": "Eagle",
+        "C": "Kangaroo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the world's largest desert when polar deserts are included?",
+      "answers": {
+        "A": "Sahara Desert",
+        "B": "Antarctic Desert",
+        "C": "Arabian Desert"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist discovered the circulation of blood around the human body in the 17th century?",
+      "answers": {
+        "A": "William Harvey",
+        "B": "Louis Pasteur",
+        "C": "Robert Koch"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist painted 'A Sunday Afternoon on the Island of La Grande Jatte'?",
+      "answers": {
+        "A": "Georges Seurat",
+        "B": "Paul Gauguin",
+        "C": "Henri Matisse"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Roman goddess of the hunt?",
+      "answers": {
+        "A": "Diana",
+        "B": "Minerva",
+        "C": "Juno"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Around which year was the Gutenberg Bible completed?",
+      "answers": {
+        "A": "1377",
+        "B": "1501",
+        "C": "1455"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the blue hour?",
+      "answers": {
+        "A": "The period of strongest midday sunlight",
+        "B": "The period around dawn or dusk when the sky can appear deep blue",
+        "C": "An hour reserved for underwater photography"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "The 1815 eruption of which volcano caused widespread climatic disruption and the period known as the Year Without a Summer?",
+      "answers": {
+        "A": "Krakatoa",
+        "B": "Mount Vesuvius",
+        "C": "Mount Tambora"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is credited with originating the modern game of golf?",
+      "answers": {
+        "A": "Ireland",
+        "B": "England",
+        "C": "Scotland"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of tower is generally round rather than square?",
+      "answers": {
+        "A": "Circular tower",
+        "B": "Square keep",
+        "C": "Gatehouse tower"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Shakespeare play features the famous balcony scene?",
+      "answers": {
+        "A": "Romeo and Juliet",
+        "B": "Othello",
+        "C": "Much Ado About Nothing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the literary technique in which an object represents an abstract idea?",
+      "answers": {
+        "A": "Allegory",
+        "B": "Alliteration",
+        "C": "Hyperbole"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which literary work features the character Sethe and was written by Toni Morrison?",
+      "answers": {
+        "A": "Beloved",
+        "B": "Sula",
+        "C": "Jazz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which insect is commonly associated with transmitting malaria?",
+      "answers": {
+        "A": "Anopheles mosquito",
+        "B": "Housefly",
+        "C": "Dragonfly"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a material becomes electrically polarised when exposed to mechanical stress?",
+      "answers": {
+        "A": "Piezoelectric effect",
+        "B": "Photoelectric effect",
+        "C": "Hall effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical problem asks whether every even integer greater than two can be expressed as the sum of two primes?",
+      "answers": {
+        "A": "Goldbach's conjecture",
+        "B": "Twin prime conjecture",
+        "C": "Collatz conjecture"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet rotates on its side, with an axial tilt of approximately 98 degrees?",
+      "answers": {
+        "A": "Venus",
+        "B": "Mercury",
+        "C": "Uranus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which archaeological site in Scotland contains a remarkably preserved Neolithic village?",
+      "answers": {
+        "A": "Maeshowe",
+        "B": "Callanish",
+        "C": "Skara Brae"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist created the painting The Son of Man, featuring a green apple obscuring a man's face?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Salvador Dalí",
+        "C": "Max Ernst"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How do hydrothermal vents contribute to global ocean chemistry?",
+      "answers": {
+        "A": "They remove all dissolved salts from seawater",
+        "B": "They exchange chemicals and elements between the ocean and Earth's crust",
+        "C": "They prevent ocean circulation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the origin of the board game Go?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "India"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the chemical symbol for iridium?",
+      "answers": {
+        "A": "Ir",
+        "B": "Id",
+        "C": "I"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A person who studies earthquakes is known as what?",
+      "answers": {
+        "A": "Seismologist",
+        "B": "Meteorologist",
+        "C": "Volcanologist"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physical phenomenon explains why a spinning ice skater rotates faster when pulling their arms inward?",
+      "answers": {
+        "A": "Conservation of angular momentum",
+        "B": "Conservation of electric charge",
+        "C": "Archimedes' principle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In the metric system, how many micrometres are there in one millimetre?",
+      "answers": {
+        "A": "10",
+        "B": "100",
+        "C": "1,000"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which author wrote The Hobbit?",
+      "answers": {
+        "A": "C.S. Lewis",
+        "B": "J.R.R. Tolkien",
+        "C": "George Orwell"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for molten rock beneath the Earth's surface?",
+      "answers": {
+        "A": "Lava",
+        "B": "Magma",
+        "C": "Basalt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ecosystem often occurs alongside coral reefs in tropical coastal regions?",
+      "answers": {
+        "A": "Mangrove forests",
+        "B": "Tundra",
+        "C": "Taiga"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the atmospheric phenomenon responsible for the blue appearance of the daytime sky?",
+      "answers": {
+        "A": "Mie scattering",
+        "B": "Rayleigh scattering",
+        "C": "Total internal reflection"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country contains the ancient Nabataean city of Hegra, also known as Mada'in Salih?",
+      "answers": {
+        "A": "Jordan",
+        "B": "Saudi Arabia",
+        "C": "Oman"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical paradox involves a hotel with infinitely many rooms that can accommodate additional guests even when fully occupied?",
+      "answers": {
+        "A": "Zeno's paradox",
+        "B": "Hilbert's paradox of the Grand Hotel",
+        "C": "Russell's paradox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where two or more waves combine to produce a resulting wave?",
+      "answers": {
+        "A": "Diffusion",
+        "B": "Interference",
+        "C": "Polarisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the phenomenon called when light changes direction as it passes between different materials?",
+      "answers": {
+        "A": "Reflection",
+        "B": "Refraction",
+        "C": "Interference"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist painted The Night Watch?",
+      "answers": {
+        "A": "Rembrandt",
+        "B": "Johannes Vermeer",
+        "C": "Peter Paul Rubens"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is produced in the skin after exposure to sunlight?",
+      "answers": {
+        "A": "Vitamin A",
+        "B": "Vitamin D",
+        "C": "Vitamin B6"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who discovered the neutron in 1932?",
+      "answers": {
+        "A": "Ernest Rutherford",
+        "B": "J. J. Thomson",
+        "C": "James Chadwick"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The fear of confined spaces is called ______.",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Claustrophobia",
+        "C": "Acrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient trade route connecting China with the Mediterranean?",
+      "answers": {
+        "A": "Silk Road",
+        "B": "Amber Road",
+        "C": "Spice Route"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which language uses the Cyrillic alphabet alongside several additional letters to represent its sounds?",
+      "answers": {
+        "A": "Turkish",
+        "B": "Finnish",
+        "C": "Mongolian"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What are Odin's two ravens called?",
+      "answers": {
+        "A": "Huginn and Muninn",
+        "B": "Geri and Freki",
+        "C": "Skoll and Hati"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of amnesia involves loss of memories from before a particular event or injury?",
+      "answers": {
+        "A": "Procedural amnesia",
+        "B": "Semantic amnesia",
+        "C": "Retrograde amnesia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where a material resists changes in its magnetic state?",
+      "answers": {
+        "A": "Induction",
+        "B": "Hysteresis",
+        "C": "Resonance"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal uses a specialised technique called bubble-net feeding to catch schools of fish?",
+      "answers": {
+        "A": "Humpback whale",
+        "B": "Blue whale",
+        "C": "Narwhal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blue pigment became particularly important in nineteenth-century Japanese landscape prints?",
+      "answers": {
+        "A": "Egyptian blue",
+        "B": "Ultramarine extracted exclusively from lapis lazuli",
+        "C": "Prussian blue"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is credited with developing the martial art karate?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "Thailand"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chemical element is essential for the formation of chlorophyll in plants?",
+      "answers": {
+        "A": "Magnesium",
+        "B": "Sodium",
+        "C": "Chlorine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the largest artery carrying deoxygenated blood from the heart to the lungs?",
+      "answers": {
+        "A": "Aorta",
+        "B": "Pulmonary artery",
+        "C": "Coronary artery"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with originating the game of badminton in its modern competitive form?",
+      "answers": {
+        "A": "England",
+        "B": "India",
+        "C": "Denmark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous playwright wrote A Midsummer Night's Dream?",
+      "answers": {
+        "A": "Oscar Wilde",
+        "B": "William Shakespeare",
+        "C": "Christopher Marlowe"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which gas do humans primarily exhale as a waste product of cellular respiration?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Nitrogen",
+        "C": "Carbon dioxide"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which building in Barcelona is famous for its colourful mosaic-covered benches and architectural features designed by Antoni Gaudí?",
+      "answers": {
+        "A": "Casa Milà",
+        "B": "Casa Vicens",
+        "C": "Park Güell"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has the largest number of moons currently confirmed?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Uranus",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the Cyclops encountered by Odysseus?",
+      "answers": {
+        "A": "Polyphemus",
+        "B": "Chiron",
+        "C": "Argus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic situation characterised by high inflation combined with stagnant economic growth and high unemployment?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Hyperinflation",
+        "C": "Stagflation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of democracy in Athens?",
+      "answers": {
+        "A": "Romans",
+        "B": "Greeks",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am a bird native to New Zealand, cannot fly, and have nostrils near the tip of my long beak. What am I?",
+      "answers": {
+        "A": "Kiwi",
+        "B": "Kakapo",
+        "C": "Takahe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Scottish instrument consisting of a bag, drones and a melody pipe?",
+      "answers": {
+        "A": "Hurdy-gurdy",
+        "B": "Shawm",
+        "C": "Bagpipes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the condition in which a person has difficulty distinguishing between red and green?",
+      "answers": {
+        "A": "Night blindness",
+        "B": "Red-green colour vision deficiency",
+        "C": "Astigmatism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which metal is commonly used as a catalyst in catalytic converters to reduce vehicle emissions?",
+      "answers": {
+        "A": "Platinum",
+        "B": "Aluminium",
+        "C": "Magnesium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physicist formulated the principle that no two identical fermions can occupy the same quantum state?",
+      "answers": {
+        "A": "Niels Bohr",
+        "B": "Max Born",
+        "C": "Wolfgang Pauli"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What do widely spaced contour lines generally indicate?",
+      "answers": {
+        "A": "A very steep cliff",
+        "B": "A mountain summit",
+        "C": "A relatively gentle slope"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gas is used in traditional incandescent light bulbs to help protect the filament?",
+      "answers": {
+        "A": "Chlorine",
+        "B": "Argon",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the measurement unit equal to one billionth of a metre?",
+      "answers": {
+        "A": "Micrometre",
+        "B": "Nanometre",
+        "C": "Picometre"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature is characteristic of traditional Islamic mosques?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Gargoyle",
+        "C": "Minaret"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous mathematician gave his name to a theorem about right-angled triangles?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Archimedes",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which observatory housed the 100-inch Hooker Telescope used by Edwin Hubble to investigate galaxies?",
+      "answers": {
+        "A": "Mount Wilson Observatory",
+        "B": "Greenwich Observatory",
+        "C": "Yerkes Observatory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese warrior class that served feudal lords?",
+      "answers": {
+        "A": "Shogun",
+        "B": "Samurai",
+        "C": "Daimyo"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which woman gave Theseus a thread to help him escape the labyrinth?",
+      "answers": {
+        "A": "Ariadne",
+        "B": "Andromeda",
+        "C": "Cassandra"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country uses the currency called the tugrik?",
+      "answers": {
+        "A": "Kazakhstan",
+        "B": "Mongolia",
+        "C": "Uzbekistan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which metal is traditionally used to coat the inside of many food cans to prevent corrosion?",
+      "answers": {
+        "A": "Tin",
+        "B": "Zinc",
+        "C": "Nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which plants grow towards a source of light?",
+      "answers": {
+        "A": "Gravitropism",
+        "B": "Phototropism",
+        "C": "Hydrotropism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which phenomenon causes a moving ambulance siren to sound higher in pitch as it approaches?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Resonance",
+        "C": "Diffraction"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which molecule carries amino acids to the ribosome during protein synthesis?",
+      "answers": {
+        "A": "DNA",
+        "B": "rRNA",
+        "C": "tRNA"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which metal is commonly used in galvanising steel to protect it from corrosion?",
+      "answers": {
+        "A": "Zinc",
+        "B": "Copper",
+        "C": "Nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical theorem states that the sum of the squares of the two shorter sides of a right-angled triangle equals the square of its hypotenuse?",
+      "answers": {
+        "A": "Fermat's last theorem",
+        "B": "Pythagorean theorem",
+        "C": "Euclid's division lemma"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who designed the famous Barcelona chair?",
+      "answers": {
+        "A": "Ludwig Mies van der Rohe",
+        "B": "Le Corbusier",
+        "C": "Charles Eames"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which civilisation created the Nazca Lines in southern Peru?",
+      "answers": {
+        "A": "Nazca culture",
+        "B": "Moche culture",
+        "C": "Chimú culture"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the protein responsible for carrying oxygen in the blood?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Haemoglobin",
+        "C": "Collagen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument measures the density of liquids relative to water?",
+      "answers": {
+        "A": "Caliper",
+        "B": "Barometer",
+        "C": "Hydrometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature allows a dome to be supported above a square room?",
+      "answers": {
+        "A": "Flying buttress",
+        "B": "Pendentive",
+        "C": "Corbel"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In a traditional mortise-and-tenon joint, what is the tenon?",
+      "answers": {
+        "A": "A metal fastener driven through timber",
+        "B": "A circular hole drilled into a beam",
+        "C": "A projecting wooden section designed to fit into a corresponding cavity"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the enzyme that synthesises RNA from a DNA template?",
+      "answers": {
+        "A": "DNA ligase",
+        "B": "Reverse transcriptase",
+        "C": "RNA polymerase"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What title was commonly used for Japan's military ruler?",
+      "answers": {
+        "A": "Shogun",
+        "B": "Emperor",
+        "C": "Kampaku"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic condition where a country experiences falling prices across a broad range of goods and services?",
+      "answers": {
+        "A": "Stagflation",
+        "B": "Deflation",
+        "C": "Disinflation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which programming language was originally created to help children learn programming through a graphical turtle?",
+      "answers": {
+        "A": "Pascal",
+        "B": "Logo",
+        "C": "Fortran"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is used to measure the intensity of solar radiation?",
+      "answers": {
+        "A": "Anemometer",
+        "B": "Hygrometer",
+        "C": "Pyranometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which marine animal has a transparent body and is often called the glass squid?",
+      "answers": {
+        "A": "Cranchiidae squid",
+        "B": "Blue-ringed octopus",
+        "C": "Vampire squid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The fear of long words is ironically known as ____.",
+      "answers": {
+        "A": "Hippopotomonstrosesquipedaliophobia",
+        "B": "Arachibutyrophobia",
+        "C": "Sesquipedalophobia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the original purpose of the Great Wall of China?",
+      "answers": {
+        "A": "To mark agricultural boundaries",
+        "B": "To defend against incursions from northern groups",
+        "C": "To prevent flooding from the Yellow River"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the first artificial object to reach the surface of the Moon?",
+      "answers": {
+        "A": "Apollo 11",
+        "B": "Luna 2",
+        "C": "Surveyor 1"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which of these is a rational number?",
+      "answers": {
+        "A": "√3",
+        "B": "π",
+        "C": "7/8"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who was the first person to circumnavigate the world in a solo nonstop flight?",
+      "answers": {
+        "A": "Amelia Earhart",
+        "B": "Charles Lindbergh",
+        "C": "Steve Fossett"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has a hexagon-shaped atmospheric weather pattern at its north pole?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Uranus",
+        "C": "Jupiter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fin primarily provides stability and helps prevent rolling in many fish?",
+      "answers": {
+        "A": "Caudal fin",
+        "B": "Dorsal fin",
+        "C": "Pectoral fin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a government policy of reducing public expenditure to lower budget deficits?",
+      "answers": {
+        "A": "Austerity",
+        "B": "Protectionism",
+        "C": "Quantitative easing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which substance is used as the standard reference material for defining the pH scale at neutral pH under standard conditions?",
+      "answers": {
+        "A": "Pure water",
+        "B": "Hydrochloric acid",
+        "C": "Sodium hydroxide"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which traditional Indian garment is commonly worn as a long piece of unstitched fabric?",
+      "answers": {
+        "A": "Salwar kameez",
+        "B": "Sari",
+        "C": "Lehenga"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

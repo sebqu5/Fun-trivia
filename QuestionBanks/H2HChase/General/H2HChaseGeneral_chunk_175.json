@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which chess piece moves in a straight line horizontally or vertically?",
+      "answers": {
+        "A": "Bishop",
+        "B": "Rook",
+        "C": "Knight"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical branch studies the properties of integers, including prime numbers and divisibility?",
+      "answers": {
+        "A": "Calculus",
+        "B": "Number theory",
+        "C": "Linear algebra"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I wrote the philosophical novel 'Nineteen Eighty-Four' and introduced the character Big Brother.",
+      "answers": {
+        "A": "Aldous Huxley",
+        "B": "George Orwell",
+        "C": "H. G. Wells"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a shipwright primarily responsible for?",
+      "answers": {
+        "A": "Building and repairing ships",
+        "B": "Operating lighthouse signals",
+        "C": "Mapping ocean currents"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the larval stage of a butterfly or moth called?",
+      "answers": {
+        "A": "Caterpillar",
+        "B": "Nymph",
+        "C": "Grub"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which an organism's body temperature changes with its environment?",
+      "answers": {
+        "A": "Homeothermy",
+        "B": "Endothermy",
+        "C": "Ectothermy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the smallest bone in the human body?",
+      "answers": {
+        "A": "Incus",
+        "B": "Stapes",
+        "C": "Malleus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country operates the world's oldest continuously functioning parliament, established in 930?",
+      "answers": {
+        "A": "Iceland",
+        "B": "Norway",
+        "C": "Denmark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal has a transparent body and is biologically capable of reverting to an earlier life stage?",
+      "answers": {
+        "A": "Portuguese man o' war",
+        "B": "Turritopsis dohrnii",
+        "C": "Moon jellyfish"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a recipe requires 250 grams of flour for 10 biscuits, how much flour is needed for 16 biscuits at the same ratio?",
+      "answers": {
+        "A": "350 grams",
+        "B": "400 grams",
+        "C": "450 grams"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which gas is primarily responsible for the greenhouse effect caused by human activities?",
+      "answers": {
+        "A": "Helium",
+        "B": "Neon",
+        "C": "Carbon dioxide"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the largest hot desert in the world?",
+      "answers": {
+        "A": "Gobi Desert",
+        "B": "Sahara Desert",
+        "C": "Arabian Desert"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the ancient astronomical observatory complex of Chankillo?",
+      "answers": {
+        "A": "Bolivia",
+        "B": "Ecuador",
+        "C": "Peru"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the primary purpose of the Antikythera mechanism discovered in a Greek shipwreck?",
+      "answers": {
+        "A": "Measuring ocean depth",
+        "B": "Predicting astronomical positions and eclipses",
+        "C": "Navigating using magnetic fields"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature was specifically designed to support the enormous dome of Hagia Sophia in Istanbul?",
+      "answers": {
+        "A": "Flying buttresses",
+        "B": "Pendentives",
+        "C": "Corbel arches"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which a liquid mixture is separated using differences in the solubility of its components between two phases?",
+      "answers": {
+        "A": "Extraction",
+        "B": "Filtration",
+        "C": "Sublimation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the collective name for the tiny pores through which leaves exchange gases?",
+      "answers": {
+        "A": "Stomata",
+        "B": "Xylem",
+        "C": "Lenticels"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who composed the famous orchestral work The Planets?",
+      "answers": {
+        "A": "Richard Strauss",
+        "B": "Gustav Holst",
+        "C": "Edward Elgar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which programming language is particularly associated with statistical computing and data visualisation?",
+      "answers": {
+        "A": "COBOL",
+        "B": "R",
+        "C": "Assembly"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which city is the Louvre Museum located?",
+      "answers": {
+        "A": "Paris",
+        "B": "London",
+        "C": "Vienna"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the largest species of bear?",
+      "answers": {
+        "A": "Grizzly bear",
+        "B": "Polar bear",
+        "C": "Black bear"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Neptune has a surface covered with nitrogen ice and geyser-like plumes?",
+      "answers": {
+        "A": "Triton",
+        "B": "Proteus",
+        "C": "Larissa"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which HTML element displays an image?",
+      "answers": {
+        "A": "<picture-text>",
+        "B": "<photo>",
+        "C": "<img>"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "How many continents are there?",
+      "answers": {
+        "A": "Five",
+        "B": "Seven",
+        "C": "Eight"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has a moon called Europa that is thought to have a subsurface ocean?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Jupiter",
+        "C": "Neptune"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist introduced the concept of the electron as a particle in 1897?",
+      "answers": {
+        "A": "Ernest Rutherford",
+        "B": "J. J. Thomson",
+        "C": "James Clerk Maxwell"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country developed the first widely adopted modern container shipping system?",
+      "answers": {
+        "A": "Japan",
+        "B": "United States",
+        "C": "Netherlands"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which two numbers are the only even prime numbers?",
+      "answers": {
+        "A": "2 and 4",
+        "B": "There is only one: 2",
+        "C": "2 and 6"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which is the largest peninsula in the world?",
+      "answers": {
+        "A": "Arabian Peninsula",
+        "B": "Indian Peninsula",
+        "C": "Scandinavian Peninsula"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the mathematical shape with 20 triangular faces?",
+      "answers": {
+        "A": "Icosahedron",
+        "B": "Dodecahedron",
+        "C": "Octahedron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is often used to provide a bass line in a string ensemble?",
+      "answers": {
+        "A": "Double bass",
+        "B": "Piccolo",
+        "C": "Violin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Approximately how many books can the Bibliotheca Alexandrina accommodate on its shelves?",
+      "answers": {
+        "A": "800,000",
+        "B": "2 million",
+        "C": "8 million"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which traditional Japanese art involves folding paper into shapes?",
+      "answers": {
+        "A": "Origami",
+        "B": "Ikebana",
+        "C": "Shodo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which metal is primarily used in the manufacture of traditional aircraft fuselages because of its strength-to-weight ratio?",
+      "answers": {
+        "A": "Aluminium",
+        "B": "Lead",
+        "C": "Copper"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a lotic ecosystem?",
+      "answers": {
+        "A": "A flowing-water ecosystem",
+        "B": "A permanently frozen ecosystem",
+        "C": "A saltwater ecosystem"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Identify the marine animal: It has a transparent body, stinging cells and belongs to the phylum Cnidaria.",
+      "answers": {
+        "A": "Jellyfish",
+        "B": "Starfish",
+        "C": "Sea cucumber"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote ''La traviata''?",
+      "answers": {
+        "A": "Giacomo Puccini",
+        "B": "Giuseppe Verdi",
+        "C": "Georges Bizet"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature has five pairs of gills and lacks a swim bladder, helping it maintain buoyancy through its large oily liver?",
+      "answers": {
+        "A": "Great white shark",
+        "B": "Common octopus",
+        "C": "Atlantic salmon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is known for having the fastest recorded level flight among birds?",
+      "answers": {
+        "A": "White-throated needletail",
+        "B": "Peregrine falcon",
+        "C": "Golden eagle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary purpose of a compass?",
+      "answers": {
+        "A": "Determine direction",
+        "B": "Measure distance",
+        "C": "Calculate altitude"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The Great Barrier Reef is located in the Coral Sea, off the coast of ______.",
+      "answers": {
+        "A": "Indonesia",
+        "B": "Australia",
+        "C": "Papua New Guinea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Outside a bar magnet, magnetic field lines conventionally point from which pole to which?",
+      "answers": {
+        "A": "North to south",
+        "B": "South to north",
+        "C": "East to west"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process in which sediment settles out of a fluid under gravity?",
+      "answers": {
+        "A": "Sedimentation",
+        "B": "Sublimation",
+        "C": "Oxidation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of organism obtains energy by breaking down dead organic material?",
+      "answers": {
+        "A": "Decomposer",
+        "B": "Producer",
+        "C": "Primary consumer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature allows a Gothic cathedral to distribute the outward thrust of its vaulted roof to external supports?",
+      "answers": {
+        "A": "Corbel arch",
+        "B": "Flying buttress",
+        "C": "Doric column"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the first successful English settlement in North America, established in 1607?",
+      "answers": {
+        "A": "Plymouth",
+        "B": "Jamestown",
+        "C": "Roanoke"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which explorer is associated with the first European voyage to reach the Pacific Ocean from the Americas across the Isthmus of Panama?",
+      "answers": {
+        "A": "Hernán Cortés",
+        "B": "Amerigo Vespucci",
+        "C": "Vasco Núñez de Balboa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which term refers to a word with the same or nearly the same meaning as another word?",
+      "answers": {
+        "A": "Antonym",
+        "B": "Synonym",
+        "C": "Homonym"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which sport is the term 'albatross' used?",
+      "answers": {
+        "A": "Golf",
+        "B": "Cricket",
+        "C": "Tennis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "An organism that eats plants is classified as what?",
+      "answers": {
+        "A": "Carnivore",
+        "B": "Herbivore",
+        "C": "Decomposer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What connects the Earth's crust to the underlying mantle in geological terminology?",
+      "answers": {
+        "A": "The Gutenberg discontinuity",
+        "B": "The Mohorovičić discontinuity",
+        "C": "The Lehmann discontinuity"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element is used in the manufacture of most traditional photographic film emulsions because of its light-sensitive compounds?",
+      "answers": {
+        "A": "Silver",
+        "B": "Copper",
+        "C": "Cobalt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author created the character Long John Silver?",
+      "answers": {
+        "A": "Robert Louis Stevenson",
+        "B": "Daniel Defoe",
+        "C": "Jules Verne"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who became the first woman to win a Nobel Prize?",
+      "answers": {
+        "A": "Rosalind Franklin",
+        "B": "Marie Curie",
+        "C": "Dorothy Hodgkin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which vitamin is primarily produced in the skin through sunlight exposure?",
+      "answers": {
+        "A": "Vitamin C",
+        "B": "Vitamin B12",
+        "C": "Vitamin D"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gas is commonly used in illuminated advertising signs to produce a reddish-orange glow?",
+      "answers": {
+        "A": "Argon",
+        "B": "Neon",
+        "C": "Krypton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Approximately how many bones are there in an adult human body?",
+      "answers": {
+        "A": "206",
+        "B": "186",
+        "C": "226"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a chromosome?",
+      "answers": {
+        "A": "A type of enzyme",
+        "B": "A membrane-bound organelle",
+        "C": "A DNA-containing structure that carries genetic material"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is Brutalism particularly known for?",
+      "answers": {
+        "A": "Exposed concrete and bold geometric forms",
+        "B": "Extensive use of stained glass",
+        "C": "Highly ornate gold decoration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised instrument used to detect and measure ionising radiation?",
+      "answers": {
+        "A": "Spectrometer",
+        "B": "Seismograph",
+        "C": "Geiger counter"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why can leaves on rails cause operational problems?",
+      "answers": {
+        "A": "They can reduce wheel-rail adhesion",
+        "B": "They increase the electrical voltage of overhead wires",
+        "C": "They make railway sleepers expand"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which dinosaur group included long-necked herbivores such as Diplodocus?",
+      "answers": {
+        "A": "Theropods",
+        "B": "Hadrosaurs",
+        "C": "Sauropods"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is home to the ancient rock formations known as Cappadocia?",
+      "answers": {
+        "A": "Greece",
+        "B": "Iran",
+        "C": "Turkey"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical field concerned with the properties of integers?",
+      "answers": {
+        "A": "Number theory",
+        "B": "Calculus",
+        "C": "Topology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the treaty that formally ended the American Revolutionary War in 1783?",
+      "answers": {
+        "A": "Treaty of Ghent",
+        "B": "Treaty of Paris",
+        "C": "Treaty of Versailles"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist is credited with discovering radioactivity?",
+      "answers": {
+        "A": "Henri Becquerel",
+        "B": "Michael Faraday",
+        "C": "James Watt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are railway tracks traditionally laid on wooden or concrete sleepers?",
+      "answers": {
+        "A": "To reduce the weight of trains",
+        "B": "To distribute loads and maintain track spacing",
+        "C": "To increase wheel friction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is 23 multiplied by 6?",
+      "answers": {
+        "A": "138",
+        "B": "128",
+        "C": "148"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the international agreement that aims to protect the ozone layer by phasing out ozone-depleting substances?",
+      "answers": {
+        "A": "Montreal Protocol",
+        "B": "Kyoto Protocol",
+        "C": "Paris Agreement"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the word 'karaoke' literally translate to from Japanese?",
+      "answers": {
+        "A": "Empty orchestra",
+        "B": "Singing together",
+        "C": "Musical performance"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is celadon traditionally recognized for?",
+      "answers": {
+        "A": "Bright red metallic surfaces",
+        "B": "Completely unglazed black clay",
+        "C": "A distinctive pale green glaze"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the largest part of the human brain?",
+      "answers": {
+        "A": "Cerebrum",
+        "B": "Cerebellum",
+        "C": "Brainstem"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of the myelin sheath surrounding many nerve fibres?",
+      "answers": {
+        "A": "Producing neurotransmitters",
+        "B": "Storing electrical impulses",
+        "C": "Increasing the speed of nerve impulse transmission"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the Japanese theatre form known for elaborate costumes and stylised movement?",
+      "answers": {
+        "A": "Noh",
+        "B": "Kabuki",
+        "C": "Bunraku"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the boundary beyond which a planet's gravity prevents a satellite from remaining intact due to tidal forces?",
+      "answers": {
+        "A": "Roche limit",
+        "B": "Hill sphere",
+        "C": "Schwarzschild radius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which volcanic rock can be light enough to float on water?",
+      "answers": {
+        "A": "Basalt",
+        "B": "Pumice",
+        "C": "Gabbro"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main artery supplying blood to the brain?",
+      "answers": {
+        "A": "Carotid artery",
+        "B": "Femoral artery",
+        "C": "Renal artery"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the largest species of owl?",
+      "answers": {
+        "A": "Snowy owl",
+        "B": "Barn owl",
+        "C": "Blakiston's fish owl"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The deepest known point in Earth's oceans is Challenger Deep, located in the ______.",
+      "answers": {
+        "A": "Java Trench",
+        "B": "Puerto Rico Trench",
+        "C": "Mariana Trench"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which silent-film actor became famous for playing romantic roles and was nicknamed the 'Great Lover'?",
+      "answers": {
+        "A": "Rudolph Valentino",
+        "B": "Lon Chaney",
+        "C": "Douglas Fairbanks"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who formulated the principle of buoyancy, commonly known as Archimedes' principle?",
+      "answers": {
+        "A": "Archimedes",
+        "B": "Euclid",
+        "C": "Aristotle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Identify the instrument: It measures the intensity of earthquakes by recording ground motion.",
+      "answers": {
+        "A": "Barograph",
+        "B": "Seismograph",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has a prehensile tail?",
+      "answers": {
+        "A": "Spider monkey",
+        "B": "Polar bear",
+        "C": "Penguin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the novel 'Things Fall Apart', published in 1958?",
+      "answers": {
+        "A": "Chinua Achebe",
+        "B": "Wole Soyinka",
+        "C": "Ngũgĩ wa Thiong'o"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which explorer completed the first circumnavigation of the globe's expedition after the original expedition leader was killed?",
+      "answers": {
+        "A": "Juan Sebastián Elcano",
+        "B": "Francis Drake",
+        "C": "Vasco da Gama"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the world's earliest known system of writing, known as cuneiform?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Egyptians",
+        "C": "Minoans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country hosted the 2000 Summer Olympics?",
+      "answers": {
+        "A": "Greece",
+        "B": "Australia",
+        "C": "Canada"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In which year did the first email get sent?",
+      "answers": {
+        "A": "1969",
+        "B": "1971",
+        "C": "1983"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature possesses five arms arranged around a central disc and can regenerate lost limbs?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Sea urchin",
+        "C": "Nautilus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the transfer of heat through the movement of fluids?",
+      "answers": {
+        "A": "Convection",
+        "B": "Conduction",
+        "C": "Radiation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A narwhal's prominent tusk is actually an elongated version of which tooth?",
+      "answers": {
+        "A": "Lower canine",
+        "B": "Molar",
+        "C": "Upper left canine"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic principle stating that, other things being equal, demand generally falls as price rises?",
+      "answers": {
+        "A": "Law of supply",
+        "B": "Law of demand",
+        "C": "Gresham's law"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who wrote the philosophical novel Nausea?",
+      "answers": {
+        "A": "Albert Camus",
+        "B": "Franz Kafka",
+        "C": "Jean-Paul Sartre"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of a camera determines how much light enters through the lens?",
+      "answers": {
+        "A": "Viewfinder",
+        "B": "Aperture",
+        "C": "Image sensor"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which renewable energy source uses underground steam or hot water?",
+      "answers": {
+        "A": "Solar energy",
+        "B": "Biomass energy",
+        "C": "Geothermal energy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who composed the orchestral suite The Planets, which includes movements named after Roman gods?",
+      "answers": {
+        "A": "Claude Debussy",
+        "B": "Gustav Holst",
+        "C": "Richard Strauss"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer was deaf when he completed his Ninth Symphony?",
+      "answers": {
+        "A": "Ludwig van Beethoven",
+        "B": "Franz Schubert",
+        "C": "Frédéric Chopin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which geological era immediately preceded the Cenozoic Era?",
+      "answers": {
+        "A": "Paleozoic",
+        "B": "Mesozoic",
+        "C": "Proterozoic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has the most extreme surface temperatures between its day and night sides due to its very slow rotation and thin atmosphere?",
+      "answers": {
+        "A": "Mercury",
+        "B": "Venus",
+        "C": "Mars"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language is commonly used for Android application development?",
+      "answers": {
+        "A": "Fortran",
+        "B": "Kotlin",
+        "C": "COBOL"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

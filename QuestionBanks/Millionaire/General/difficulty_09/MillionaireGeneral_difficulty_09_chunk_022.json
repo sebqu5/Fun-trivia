@@ -1,0 +1,1104 @@
+{
+  "questions": [
+    {
+      "question": "Which part of the human brain is primarily responsible for coordinating voluntary movement and balance?",
+      "answers": {
+        "A": "Hypothalamus",
+        "B": "Cerebellum",
+        "C": "Amygdala",
+        "D": "Hippocampus"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is 'mode collapse' in GANs?",
+      "answers": {
+        "A": "When the model stops training",
+        "B": "When generator produces limited variety of outputs",
+        "C": "When discriminator becomes too weak",
+        "D": "When data is fully labeled"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is a TV showrunner?",
+      "answers": {
+        "A": "A person responsible for the overall creative direction of a series",
+        "B": "A person who sells television equipment",
+        "C": "A television presenter",
+        "D": "A studio audience member"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which cryptid is described as a giant sloth-like creature in Amazonian legend?",
+      "answers": {
+        "A": "Mapinguari",
+        "B": "Chullachaqui",
+        "C": "Yacumama",
+        "D": "Pishtaco"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "A person who specialises in studying earthquakes is called what?",
+      "answers": {
+        "A": "Meteorologist",
+        "B": "Volcanologist",
+        "C": "Hydrologist",
+        "D": "Seismologist"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "Which food is traditionally used to make guacamole?",
+      "answers": {
+        "A": "Avocado",
+        "B": "Cucumber",
+        "C": "Courgette",
+        "D": "Green pepper"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What does the abbreviation GPS stand for?",
+      "answers": {
+        "A": "Global Positioning System",
+        "B": "Geographical Processing Service",
+        "C": "General Positioning Signal",
+        "D": "Global Pathway Satellite"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What does it mean for a sorting algorithm to be stable?",
+      "answers": {
+        "A": "It always uses constant extra memory",
+        "B": "It preserves the relative order of elements with equal sort keys",
+        "C": "It cannot be interrupted while running",
+        "D": "It always has O(n) time complexity"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which animal possesses the strongest bite force among living animals, relative to commonly measured bite-force estimates?",
+      "answers": {
+        "A": "Lion",
+        "B": "Saltwater crocodile",
+        "C": "Hippopotamus",
+        "D": "Great white shark"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Complete the phrase: The quick brown fox jumps over the lazy ____.",
+      "answers": {
+        "A": "Dog",
+        "B": "Horse",
+        "C": "Cat",
+        "D": "Sheep"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name for an animal that is active primarily at dawn and dusk?",
+      "answers": {
+        "A": "Nocturnal",
+        "B": "Diurnal",
+        "C": "Crepuscular",
+        "D": "Arboreal"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Which mathematician developed the concept of fractal geometry?",
+      "answers": {
+        "A": "Benoit Mandelbrot",
+        "B": "John Nash",
+        "C": "David Hilbert",
+        "D": "Georg Cantor"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which symptom distinguished pneumonic plague from bubonic plague?",
+      "answers": {
+        "A": "Swollen ankles",
+        "B": "Persistent coughing and lung infection",
+        "C": "Blindness",
+        "D": "Hair loss"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the scientific term for animals that are active both during the day and at night in irregular patterns?",
+      "answers": {
+        "A": "Crepuscular",
+        "B": "Cathemeral",
+        "C": "Nocturnal",
+        "D": "Diurnal"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Who am I? I was a mathematician who wrote the first algorithm intended to be processed by Charles Babbage's Analytical Engine.",
+      "answers": {
+        "A": "Ada Lovelace",
+        "B": "Grace Hopper",
+        "C": "Emmy Noether",
+        "D": "Sophie Germain"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which ancient city was destroyed by the eruption of Mount Vesuvius in AD 79?",
+      "answers": {
+        "A": "Carthage",
+        "B": "Pompeii",
+        "C": "Athens",
+        "D": "Sparta"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Fill in the blank: The point in an earthquake's interior where seismic rupture begins is called the ______.",
+      "answers": {
+        "A": "Epicentre",
+        "B": "Hypocentre",
+        "C": "Fault scarp",
+        "D": "Seismic shadow"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which bird is famous for its elaborate courtship dance involving displaying colourful tail feathers?",
+      "answers": {
+        "A": "Flamingo",
+        "B": "Heron",
+        "C": "Pelican",
+        "D": "Peacock"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "Which famous library was destroyed during the Mongol sack of Baghdad in 1258?",
+      "answers": {
+        "A": "Library of Pergamum",
+        "B": "House of Wisdom",
+        "C": "Library of Celsus",
+        "D": "Nalanda Library"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which ancient Egyptian script evolved from hieroglyphs and was commonly used for religious texts on papyrus?",
+      "answers": {
+        "A": "Demotic",
+        "B": "Hieratic",
+        "C": "Greek",
+        "D": "Phoenician"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the term for the study of the distribution of languages across geographical regions?",
+      "answers": {
+        "A": "Phonology",
+        "B": "Morphology",
+        "C": "Lexicography",
+        "D": "Linguistic geography"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "Why does the Moon appear to shine even though it produces no visible light of its own?",
+      "answers": {
+        "A": "It reflects sunlight",
+        "B": "It emits stored solar energy",
+        "C": "Its atmosphere produces light",
+        "D": "It generates light through nuclear fusion"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which medieval document, sealed in 1215 by King John of England, limited certain royal powers and became an important constitutional symbol?",
+      "answers": {
+        "A": "Domesday Book",
+        "B": "Magna Carta",
+        "C": "Bill of Rights",
+        "D": "Act of Union"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the traditional name for the Japanese tea ceremony?",
+      "answers": {
+        "A": "Chanoyu",
+        "B": "Ikebana",
+        "C": "Kabuki",
+        "D": "Shodo"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which phenomenon is associated with El Niño?",
+      "answers": {
+        "A": "Cooling of Pacific Ocean waters",
+        "B": "Warming of central and eastern Pacific Ocean waters",
+        "C": "Increased polar ice formation",
+        "D": "Sudden global temperature drop"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Who becomes king at the end of 'Macbeth'?",
+      "answers": {
+        "A": "Banquo",
+        "B": "Malcolm",
+        "C": "Macduff",
+        "D": "Fleance"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the main chemical component of traditional Portland cement?",
+      "answers": {
+        "A": "Sodium chloride",
+        "B": "Calcium carbonate",
+        "C": "Silicon carbide",
+        "D": "Calcium silicate compounds"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "What does a city skyline show?",
+      "answers": {
+        "A": "The outline of buildings visible against the sky",
+        "B": "A city's weather forecast",
+        "C": "Its population records",
+        "D": "Its transport timetable"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What was the main purpose of military intelligence during World War I?",
+      "answers": {
+        "A": "Gather information about enemy plans and movements",
+        "B": "Replace armies",
+        "C": "Negotiate all treaties",
+        "D": "Produce weapons"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which sea animal can change its skin colour and texture for camouflage?",
+      "answers": {
+        "A": "Manta ray",
+        "B": "Sea lion",
+        "C": "Octopus",
+        "D": "Manatee"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Why does boiling food soften it?",
+      "answers": {
+        "A": "Heat breaks down cellular structure",
+        "B": "Water removes all nutrients",
+        "C": "Salt dissolves fibres instantly",
+        "D": "Pressure increases hardness"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the chemical symbol for the element molybdenum?",
+      "answers": {
+        "A": "Mb",
+        "B": "Mo",
+        "C": "Ml",
+        "D": "Md"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which country is home to the world's oldest known continuously operating university, according to UNESCO and Guinness World Records?",
+      "answers": {
+        "A": "Italy",
+        "B": "Egypt",
+        "C": "Morocco",
+        "D": "Greece"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Which artist is associated with the invention of the mobile sculpture?",
+      "answers": {
+        "A": "Pablo Picasso",
+        "B": "Alexander Calder",
+        "C": "Henry Moore",
+        "D": "Constantin Brâncuși"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the region of the atmosphere where most meteors burn up?",
+      "answers": {
+        "A": "Troposphere",
+        "B": "Mesosphere",
+        "C": "Stratosphere",
+        "D": "Exosphere"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which material is traditionally used to make Venetian Murano glass?",
+      "answers": {
+        "A": "Clay",
+        "B": "Silica sand",
+        "C": "Limestone",
+        "D": "Granite"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the Japanese theatre form characterised by elaborate costumes, stylised movement and dramatic makeup?",
+      "answers": {
+        "A": "Noh",
+        "B": "Kabuki",
+        "C": "Bunraku",
+        "D": "Kyogen"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Why is agriculture dependent on weather information?",
+      "answers": {
+        "A": "Weather affects crops, planting and harvesting",
+        "B": "Weather determines soil colour",
+        "C": "Farmers control weather",
+        "D": "Forecasts replace farming decisions"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the traditional Japanese theatrical form featuring elaborate costumes, stylised movement and makeup?",
+      "answers": {
+        "A": "Noh",
+        "B": "Bunraku",
+        "C": "Kyogen",
+        "D": "Kabuki"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "What is lexical stress?",
+      "answers": {
+        "A": "The spelling of a word",
+        "B": "The meaning of a suffix",
+        "C": "Relative prominence given to a syllable within a word",
+        "D": "The number of phonemes in a sentence"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "What is 'Cycle Ball'?",
+      "answers": {
+        "A": "A cycling relay race",
+        "B": "Football played on bicycles",
+        "C": "A spinning endurance contest",
+        "D": "A tandem cycling sport"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Who am I? I invented the first practical mechanical television system and demonstrated it in the 1920s.",
+      "answers": {
+        "A": "John Logie Baird",
+        "B": "Philo Farnsworth",
+        "C": "Guglielmo Marconi",
+        "D": "Nikola Tesla"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which artist sculpted the statue of David?",
+      "answers": {
+        "A": "Donatello",
+        "B": "Michelangelo",
+        "C": "Bernini",
+        "D": "Rodin"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Why do cities often develop near coasts?",
+      "answers": {
+        "A": "To avoid trade",
+        "B": "To access maritime trade routes and resources",
+        "C": "To reduce rainfall",
+        "D": "To increase elevation"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "In cooking, what does the French term 'al dente' describe?",
+      "answers": {
+        "A": "Deep-fried",
+        "B": "Firm to the bite",
+        "C": "Slow-roasted",
+        "D": "Served cold"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which structure develops into a seed after fertilization in a flowering plant?",
+      "answers": {
+        "A": "Ovule",
+        "B": "Stigma",
+        "C": "Anther",
+        "D": "Sepal"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is an 'exomoon'?",
+      "answers": {
+        "A": "A moon outside the solar system",
+        "B": "A comet moon",
+        "C": "A rogue asteroid",
+        "D": "A planetary ring fragment"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the term for a market situation in which one buyer dominates demand for a particular product or service?",
+      "answers": {
+        "A": "Monopoly",
+        "B": "Monopsony",
+        "C": "Oligopoly",
+        "D": "Duopoly"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which legal document, signed in 1215, established important limits on the power of the English monarch?",
+      "answers": {
+        "A": "Petition of Right",
+        "B": "Magna Carta",
+        "C": "Bill of Rights",
+        "D": "Act of Settlement"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the Lost City Hydrothermal Field particularly famous for?",
+      "answers": {
+        "A": "Being the world's shallowest coral reef",
+        "B": "Containing underwater freshwater lakes",
+        "C": "Hosting cooler alkaline vents formed through reactions involving mantle rock",
+        "D": "Producing permanent underwater ice"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "What is a TV ratings system used for?",
+      "answers": {
+        "A": "Measuring viewer numbers and popularity",
+        "B": "Repairing televisions",
+        "C": "Creating scripts",
+        "D": "Broadcasting signals"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Why are green spaces important in cities?",
+      "answers": {
+        "A": "They provide recreation, nature and environmental benefits",
+        "B": "They remove all buildings",
+        "C": "They prevent communities forming",
+        "D": "They reduce access to services"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which dwarf planet has an unusually elongated shape due to its rapid rotation?",
+      "answers": {
+        "A": "Ceres",
+        "B": "Haumea",
+        "C": "Pluto",
+        "D": "Eris"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which English mathematician independently developed important mathematical foundations for the Mercator projection?",
+      "answers": {
+        "A": "Isaac Newton",
+        "B": "Francis Bacon",
+        "C": "Edward Wright",
+        "D": "John Napier"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Which filmmaker directed the 1927 science-fiction film Metropolis?",
+      "answers": {
+        "A": "Fritz Lang",
+        "B": "F. W. Murnau",
+        "C": "Charlie Chaplin",
+        "D": "Sergei Eisenstein"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which moon of Jupiter is known for having active volcanoes and intense tidal heating?",
+      "answers": {
+        "A": "Europa",
+        "B": "Ganymede",
+        "C": "Callisto",
+        "D": "Io"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "Which branch of mathematics is heavily developed in Euclid's Elements?",
+      "answers": {
+        "A": "Probability",
+        "B": "Calculus",
+        "C": "Geometry",
+        "D": "Statistics"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "What is a pene-exclave?",
+      "answers": {
+        "A": "A fully isolated territory",
+        "B": "A territory accessible only through another country",
+        "C": "A disputed border",
+        "D": "A maritime boundary"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the Japanese theatrical tradition characterised by elaborate costumes, stylised movements and dramatic makeup?",
+      "answers": {
+        "A": "Kabuki",
+        "B": "Noh",
+        "C": "Bunraku",
+        "D": "Kyogen"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which tennis player has won the most men's Grand Slam singles titles?",
+      "answers": {
+        "A": "Novak Djokovic",
+        "B": "Roger Federer",
+        "C": "Rafael Nadal",
+        "D": "Pete Sampras"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What was the purpose of radar intelligence during World War II?",
+      "answers": {
+        "A": "Detect and track objects such as aircraft",
+        "B": "Decode written messages",
+        "C": "Manufacture weapons",
+        "D": "Control governments"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which musical instrument is traditionally made from a hollowed log and is associated with Aboriginal Australian cultures?",
+      "answers": {
+        "A": "Balafon",
+        "B": "Didgeridoo",
+        "C": "Mbira",
+        "D": "Djembe"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name for the earthy smell that often follows rainfall on dry ground?",
+      "answers": {
+        "A": "Ozone",
+        "B": "Geosmin",
+        "C": "Petrichor",
+        "D": "Miasma"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "What was a major challenge with chemical weapons?",
+      "answers": {
+        "A": "They could affect both soldiers and the environment",
+        "B": "They had no effect",
+        "C": "They were only used for transport",
+        "D": "They replaced armies"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the title of Hokusai's most internationally recognised print featuring a gigantic wave?",
+      "answers": {
+        "A": "The Great Wave off Kanagawa",
+        "B": "Sudden Shower over Shin-Ōhashi Bridge",
+        "C": "Red Fuji",
+        "D": "The Fifty-three Stations of the Tōkaidō"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which phenomenon occurs when two waves combine to produce a wave with a larger amplitude?",
+      "answers": {
+        "A": "Constructive interference",
+        "B": "Destructive interference",
+        "C": "Diffraction",
+        "D": "Refraction"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which animal is known for its ability to climb trees and store food in its cheeks?",
+      "answers": {
+        "A": "Squirrel",
+        "B": "Fox",
+        "C": "Wolf",
+        "D": "Deer"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which instrument is traditionally used in Indian classical music and has a long neck with movable frets?",
+      "answers": {
+        "A": "Balalaika",
+        "B": "Banjo",
+        "C": "Mandolin",
+        "D": "Sitar"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "Which country is home to the ancient city of Samarkand?",
+      "answers": {
+        "A": "Kazakhstan",
+        "B": "Uzbekistan",
+        "C": "Tajikistan",
+        "D": "Turkmenistan"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the highest standard female singing voice?",
+      "answers": {
+        "A": "Soprano",
+        "B": "Alto",
+        "C": "Tenor",
+        "D": "Bass"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which god is sometimes described as having only one eye because he sacrificed the other for wisdom?",
+      "answers": {
+        "A": "Odin",
+        "B": "Thor",
+        "C": "Tyr",
+        "D": "Heimdall"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is parent material in soil formation?",
+      "answers": {
+        "A": "The original rock or sediment from which soil develops",
+        "B": "The plants growing in soil",
+        "C": "The water stored underground",
+        "D": "The air above the soil"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which literary device involves deliberately understating the significance of something?",
+      "answers": {
+        "A": "Hyperbole",
+        "B": "Personification",
+        "C": "Understatement",
+        "D": "Metonymy"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "What is a theatre curtain call?",
+      "answers": {
+        "A": "The performers returning to acknowledge the audience",
+        "B": "The start of rehearsals",
+        "C": "A lighting change",
+        "D": "A costume change"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which ancient script is associated with Minoan Crete and remains only partially deciphered?",
+      "answers": {
+        "A": "Linear B",
+        "B": "Linear A",
+        "C": "Phoenician",
+        "D": "Cuneiform"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the enzyme in saliva that begins breaking down starch?",
+      "answers": {
+        "A": "Pepsin",
+        "B": "Lipase",
+        "C": "Trypsin",
+        "D": "Amylase"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the tiny openings on leaves through which plants exchange gases?",
+      "answers": {
+        "A": "Lenticels",
+        "B": "Xylem",
+        "C": "Stomata",
+        "D": "Phloem"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the name of the mathematical constant approximately equal to 2.71828?",
+      "answers": {
+        "A": "Pi",
+        "B": "Phi",
+        "C": "Euler's number",
+        "D": "Catalan's constant"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Which structure connects the left and right cerebral hemispheres?",
+      "answers": {
+        "A": "Hippocampus",
+        "B": "Corpus callosum",
+        "C": "Amygdala",
+        "D": "Thalamus"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which molecule carries genetic instructions in most living organisms?",
+      "answers": {
+        "A": "DNA",
+        "B": "ATP",
+        "C": "Glucose",
+        "D": "RNA polymerase"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which landmark is a historic stone bridge located in Prague over the Vltava River?",
+      "answers": {
+        "A": "Charles Bridge",
+        "B": "St. Vitus Bridge",
+        "C": "Old Town Bridge",
+        "D": "Moldau Crossing"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which country is home to the ancient city of Bagan, famous for thousands of Buddhist temples?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Cambodia",
+        "C": "Myanmar",
+        "D": "Laos"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Which painter is associated with the artwork Girl with a Pearl Earring?",
+      "answers": {
+        "A": "Rembrandt",
+        "B": "Johannes Vermeer",
+        "C": "Rubens",
+        "D": "Jan van Eyck"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What structure allows birds to have lightweight skeletons adapted for flight?",
+      "answers": {
+        "A": "Pneumatic bones",
+        "B": "Hollow cartilage",
+        "C": "Spongy marrow bones",
+        "D": "Elastic ossification"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which musical includes the song 'Everybody Says Don't'?",
+      "answers": {
+        "A": "Anyone Can Whistle",
+        "B": "Company",
+        "C": "Follies",
+        "D": "Assassins"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which strait separates the islands of Tasmania and mainland Australia?",
+      "answers": {
+        "A": "Torres Strait",
+        "B": "Bass Strait",
+        "C": "Cook Strait",
+        "D": "Sunda Strait"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which German leader was responsible for much of Nazi propaganda?",
+      "answers": {
+        "A": "Joseph Goebbels",
+        "B": "Albert Speer",
+        "C": "Hermann Göring",
+        "D": "Rudolf Hess"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which physicist formulated the principle of wave-particle duality for matter?",
+      "answers": {
+        "A": "Louis de Broglie",
+        "B": "Max Planck",
+        "C": "Erwin Schrödinger",
+        "D": "Richard Feynman"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the traditional Māori greeting involving the pressing of noses called?",
+      "answers": {
+        "A": "Haka",
+        "B": "Hongi",
+        "C": "Poi",
+        "D": "Waiata"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which chemical element is essential to the formation of thyroid hormones?",
+      "answers": {
+        "A": "Iodine",
+        "B": "Iron",
+        "C": "Calcium",
+        "D": "Magnesium"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which programming language is primarily associated with Apple's iOS app development?",
+      "answers": {
+        "A": "Swift",
+        "B": "PHP",
+        "C": "Ruby",
+        "D": "Perl"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the key driver of nocturnal stomatal opening in CAM plants?",
+      "answers": {
+        "A": "Light intensity",
+        "B": "Reduced evaporative demand at night enabling CO₂ uptake with minimal water loss",
+        "C": "Increased photosystem II activity",
+        "D": "Root nitrogen uptake"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "What is a 'haboob'?",
+      "answers": {
+        "A": "A type of tornado",
+        "B": "A severe dust storm",
+        "C": "A coastal wind surge",
+        "D": "A freezing rain event"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which animal is the largest living species of amphibian?",
+      "answers": {
+        "A": "African bullfrog",
+        "B": "Chinese giant salamander",
+        "C": "Cane toad",
+        "D": "Goliath frog"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    },
+    {
+      "question": "Which artist created the sculpture The Thinker?",
+      "answers": {
+        "A": "Auguste Rodin",
+        "B": "Henry Moore",
+        "C": "Donatello",
+        "D": "Constantin Brâncuși"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "How does altitude affect temperature?",
+      "answers": {
+        "A": "Higher areas are generally colder",
+        "B": "Higher areas are always warmer",
+        "C": "Altitude has no effect",
+        "D": "Altitude creates rainfall only"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "Which film won the first Academy Award for Best Animated Feature?",
+      "answers": {
+        "A": "Toy Story",
+        "B": "Monsters, Inc.",
+        "C": "Shrek",
+        "D": "Finding Nemo"
+      },
+      "correct_answer": "C",
+      "difficulty": 9
+    },
+    {
+      "question": "Which bird is known for its ability to imitate a wide range of sounds, including chainsaws?",
+      "answers": {
+        "A": "Kingfisher",
+        "B": "Toucan",
+        "C": "Macaw",
+        "D": "Lyrebird"
+      },
+      "correct_answer": "D",
+      "difficulty": 9
+    },
+    {
+      "question": "Which artistic technique involves creating images by arranging small pieces of coloured stone, glass or ceramic?",
+      "answers": {
+        "A": "Mosaic",
+        "B": "Fresco",
+        "C": "Intaglio",
+        "D": "Woodcut"
+      },
+      "correct_answer": "A",
+      "difficulty": 9
+    },
+    {
+      "question": "What is the result of multiplying 12 by 12?",
+      "answers": {
+        "A": "124",
+        "B": "144",
+        "C": "132",
+        "D": "156"
+      },
+      "correct_answer": "B",
+      "difficulty": 9
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is a plant adaptation?",
+      "answers": {
+        "A": "A characteristic that helps a plant survive and reproduce in its environment",
+        "B": "A temporary change caused only by watering",
+        "C": "A structure found exclusively in flowers"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country was the first to grant women the right to vote in national parliamentary elections?",
+      "answers": {
+        "A": "New Zealand",
+        "B": "Finland",
+        "C": "Australia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who composed the orchestral work The Planets, first performed in its complete form in 1920?",
+      "answers": {
+        "A": "Gustav Holst",
+        "B": "Edward Elgar",
+        "C": "Ralph Vaughan Williams"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which astronomical object is located at the centre of our Milky Way galaxy?",
+      "answers": {
+        "A": "A supermassive black hole",
+        "B": "A neutron star",
+        "C": "A white dwarf"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the capital city of Slovenia?",
+      "answers": {
+        "A": "Ljubljana",
+        "B": "Zagreb",
+        "C": "Bratislava"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Roman emperor made Christianity legal within the Roman Empire through the Edict of Milan in 313?",
+      "answers": {
+        "A": "Nero",
+        "B": "Augustus",
+        "C": "Constantine I"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician independently developed calculus alongside Isaac Newton?",
+      "answers": {
+        "A": "Carl Friedrich Gauss",
+        "B": "Pierre-Simon Laplace",
+        "C": "Gottfried Wilhelm Leibniz"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientific discipline studies the distribution of organisms across geographical areas?",
+      "answers": {
+        "A": "Biogeography",
+        "B": "Ethology",
+        "C": "Taxonomy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author wrote The Picture of Dorian Gray?",
+      "answers": {
+        "A": "Charles Dickens",
+        "B": "Oscar Wilde",
+        "C": "Thomas Hardy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the orchestral work 'The Planets', first performed in 1918?",
+      "answers": {
+        "A": "Edward Elgar",
+        "B": "Gustav Holst",
+        "C": "Ralph Vaughan Williams"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the scientific term for the loss of leaves by a plant or tree?",
+      "answers": {
+        "A": "Abscission",
+        "B": "Pollination",
+        "C": "Germination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea is famous for having extremely high salinity and no natural outlet?",
+      "answers": {
+        "A": "Baltic Sea",
+        "B": "Coral Sea",
+        "C": "Dead Sea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which vitamin is essential for the absorption of calcium in the intestines?",
+      "answers": {
+        "A": "Vitamin E",
+        "B": "Vitamin B12",
+        "C": "Vitamin D"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What distinguishes a narwhal's characteristic tusk from an ordinary horn?",
+      "answers": {
+        "A": "It is an elongated canine tooth",
+        "B": "It is made of keratin",
+        "C": "It is a modified nasal bone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "If a substance has a pH of 2, how does it compare with a substance of pH 4 in acidity?",
+      "answers": {
+        "A": "It is 2 times more acidic",
+        "B": "It is 100 times more acidic",
+        "C": "It is 1,000 times more acidic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the smallest meaningful unit in a language called?",
+      "answers": {
+        "A": "Morpheme",
+        "B": "Phoneme",
+        "C": "Clause"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which solid has every point on its surface the same distance from its center?",
+      "answers": {
+        "A": "Cylinder",
+        "B": "Sphere",
+        "C": "Cone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised cells in the skin responsible for detecting light touch?",
+      "answers": {
+        "A": "Merkel cells",
+        "B": "Osteocytes",
+        "C": "Hepatocytes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which character is murdered at the beginning of Macbeth's rise to power?",
+      "answers": {
+        "A": "King Duncan",
+        "B": "Banquo",
+        "C": "Macduff"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the original purpose of the ancient Greek Olympic Games?",
+      "answers": {
+        "A": "To honour the god Zeus",
+        "B": "To train soldiers for war",
+        "C": "To celebrate the harvest"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main protein found in human hair and nails?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Collagen",
+        "C": "Elastin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The conversion of atmospheric nitrogen into compounds usable by plants is called nitrogen ______.",
+      "answers": {
+        "A": "Oxidation",
+        "B": "Fixation",
+        "C": "Evaporation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek mathematician estimated Earth's circumference with remarkable accuracy using shadows?",
+      "answers": {
+        "A": "Eratosthenes",
+        "B": "Ptolemy",
+        "C": "Thales"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine creature has a body composed of approximately 95% water and no central nervous system?",
+      "answers": {
+        "A": "Jellyfish",
+        "B": "Sea urchin",
+        "C": "Crab"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known known form of paper from papyrus?",
+      "answers": {
+        "A": "Ancient Egyptians",
+        "B": "Ancient Greeks",
+        "C": "Ancient Romans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is famous for the traditional martial art of taekwondo?",
+      "answers": {
+        "A": "South Korea",
+        "B": "Thailand",
+        "C": "China"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which of these numbers is a perfect number?",
+      "answers": {
+        "A": "28",
+        "B": "18",
+        "C": "15"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the narrow opening in a camera that controls how much light enters the lens?",
+      "answers": {
+        "A": "Aperture",
+        "B": "Shutter",
+        "C": "Viewfinder"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Arrange these three stages of a butterfly's life cycle in the correct order.",
+      "answers": {
+        "A": "Pupa, larva, egg",
+        "B": "Egg, larva, pupa",
+        "C": "Larva, egg, pupa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who is credited with inventing dynamite?",
+      "answers": {
+        "A": "Alfred Nobel",
+        "B": "Robert Fulton",
+        "C": "Humphry Davy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is tilted on its side, with an axial tilt of approximately 98 degrees?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Uranus",
+        "C": "Mercury"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What thermodynamic process occurs at constant pressure?",
+      "answers": {
+        "A": "Isobaric",
+        "B": "Isochoric",
+        "C": "Isothermal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the primary function of an escapement in a mechanical clock?",
+      "answers": {
+        "A": "To illuminate the clock face",
+        "B": "To control the release of energy from the driving mechanism at regular intervals",
+        "C": "To increase the temperature of the clock mechanism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What are mammoths most closely related to among living animals?",
+      "answers": {
+        "A": "Rhinoceroses",
+        "B": "Elephants",
+        "C": "Hippopotamuses"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which language is primarily spoken in Argentina?",
+      "answers": {
+        "A": "Portuguese",
+        "B": "Spanish",
+        "C": "Italian"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European capital is divided into two parts by the River Danube: Buda and Pest?",
+      "answers": {
+        "A": "Belgrade",
+        "B": "Budapest",
+        "C": "Bratislava"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese technique of cultivating miniature trees in containers?",
+      "answers": {
+        "A": "Ikebana",
+        "B": "Bonsai",
+        "C": "Origami"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which enzyme breaks down lactose into glucose and galactose?",
+      "answers": {
+        "A": "Lipase",
+        "B": "Lactase",
+        "C": "Pepsin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature uses a specialised organ called a radula to scrape or cut food?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Snail",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which NASA mission became the first spacecraft to orbit Jupiter?",
+      "answers": {
+        "A": "Galileo",
+        "B": "Juno",
+        "C": "Pioneer 10"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural movement is known for fragmented and unconventional forms?",
+      "answers": {
+        "A": "Deconstructivism",
+        "B": "Neoclassicism",
+        "C": "Romanesque"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fungus is widely used in the fermentation of soybeans to produce foods such as miso?",
+      "answers": {
+        "A": "Aspergillus oryzae",
+        "B": "Amanita muscaria",
+        "C": "Candida albicans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the Danakil Depression, one of the hottest and lowest regions on Earth?",
+      "answers": {
+        "A": "Ethiopia",
+        "B": "Namibia",
+        "C": "Botswana"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the capital of Senegal?",
+      "answers": {
+        "A": "Dakar",
+        "B": "Bamako",
+        "C": "Conakry"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which measurement is commonly obtained using spirometry?",
+      "answers": {
+        "A": "Lung volumes and airflow",
+        "B": "Blood glucose only",
+        "C": "Bone density"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In music, what does the Italian instruction 'adagio' indicate?",
+      "answers": {
+        "A": "Very fast",
+        "B": "Slow and relaxed",
+        "C": "Loud and forceful"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the traditional birthplace of the noodle dish pad Thai?",
+      "answers": {
+        "A": "Vietnam",
+        "B": "Thailand",
+        "C": "Cambodia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's largest number of natural lakes?",
+      "answers": {
+        "A": "Russia",
+        "B": "Canada",
+        "C": "Finland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is traditionally associated with the origin of the culinary dish ceviche?",
+      "answers": {
+        "A": "Ecuador",
+        "B": "Chile",
+        "C": "Peru"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the boundary beyond which Earth's gravitational pull is too weak to keep an object in orbit around Earth?",
+      "answers": {
+        "A": "Magnetopause",
+        "B": "Mesopause",
+        "C": "There is no single fixed boundary of this kind"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which blood vessels carry blood back towards the heart?",
+      "answers": {
+        "A": "Veins",
+        "B": "Arteries",
+        "C": "Capillaries"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which structures are responsible for protein synthesis in bacteria?",
+      "answers": {
+        "A": "Lysosomes",
+        "B": "Centrioles",
+        "C": "Ribosomes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does a flower's nectar commonly provide to pollinators?",
+      "answers": {
+        "A": "Structural support",
+        "B": "A source of food",
+        "C": "Protection from ultraviolet light"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer continued creating music after becoming profoundly deaf, including completing his Ninth Symphony?",
+      "answers": {
+        "A": "Wolfgang Amadeus Mozart",
+        "B": "Ludwig van Beethoven",
+        "C": "Franz Schubert"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the acronym CAPTCHA refer to?",
+      "answers": {
+        "A": "A test distinguishing humans from automated programs",
+        "B": "A system for encrypting online payments",
+        "C": "A protocol for transferring digital images"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument did Niccolò Paganini famously play?",
+      "answers": {
+        "A": "Cello",
+        "B": "Piano",
+        "C": "Violin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which civilisation developed the sophisticated quipu recording system using knotted cords?",
+      "answers": {
+        "A": "Ancient Egyptians",
+        "B": "Incas",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why does a traditional mercury thermometer show a rising liquid column when heated?",
+      "answers": {
+        "A": "Mercury expands when its temperature increases",
+        "B": "Mercury becomes magnetised",
+        "C": "Atmospheric pressure increases inside the thermometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ancient library was located in Egypt?",
+      "answers": {
+        "A": "Library of Pergamum",
+        "B": "Library of Alexandria",
+        "C": "Library of Nineveh"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the Roman Senate originally composed of?",
+      "answers": {
+        "A": "Elders from prominent families",
+        "B": "Provincial governors",
+        "C": "Foreign ambassadors"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which 19th-century invention by Louis Braille enabled blind people to read and write using raised dots?",
+      "answers": {
+        "A": "Morse code",
+        "B": "Braille system",
+        "C": "Semaphore"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the legal principle that no person is above the law?",
+      "answers": {
+        "A": "Separation of powers",
+        "B": "Rule of law",
+        "C": "Judicial review"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural style draws inspiration from ancient Greek and Roman buildings?",
+      "answers": {
+        "A": "Expressionism",
+        "B": "Deconstructivism",
+        "C": "Neoclassicism"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The study of place names is called ____.",
+      "answers": {
+        "A": "Topography",
+        "B": "Onomastics",
+        "C": "Etymology"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In classical mythology, who was condemned to roll a boulder uphill for eternity?",
+      "answers": {
+        "A": "Tantalus",
+        "B": "Sisyphus",
+        "C": "Prometheus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird is the fastest animal in a stoop, or hunting dive?",
+      "answers": {
+        "A": "Golden eagle",
+        "B": "White-throated needletail",
+        "C": "Peregrine falcon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which substance is responsible for the characteristic smell of freshly cut grass?",
+      "answers": {
+        "A": "Green leaf volatiles",
+        "B": "Lactic acid",
+        "C": "Citric acid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What kind of clock uses atomic transitions to maintain extremely precise time?",
+      "answers": {
+        "A": "Atomic clock",
+        "B": "Solar clock",
+        "C": "Candle clock"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient device, discovered in a shipwreck near the Greek island of Antikythera, is often described as the world's first known analogue computer?",
+      "answers": {
+        "A": "Antikythera mechanism",
+        "B": "Astrolabe of Hipparchus",
+        "C": "Archimedes' water clock"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical concept describes the number of edges meeting at a vertex in a network?",
+      "answers": {
+        "A": "Degree",
+        "B": "Gradient",
+        "C": "Magnitude"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the salinity of water?",
+      "answers": {
+        "A": "Hydrometer",
+        "B": "Altimeter",
+        "C": "Salinometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African mammal is known to have the longest neck relative to its body size?",
+      "answers": {
+        "A": "Giraffe",
+        "B": "Okapi",
+        "C": "Gerenuk"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of triad has a minor third and a diminished fifth?",
+      "answers": {
+        "A": "Diminished triad",
+        "B": "Major triad",
+        "C": "Augmented triad"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous painting was created by Sandro Botticelli?",
+      "answers": {
+        "A": "The Birth of Venus",
+        "B": "The School of Athens",
+        "C": "The Last Supper"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architect-engineer designed the famous spiral staircase at the Vatican Museums, completed in 1932?",
+      "answers": {
+        "A": "Giuseppe Momo",
+        "B": "Gian Lorenzo Bernini",
+        "C": "Donato Bramante"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the world's oldest surviving epic poem?",
+      "answers": {
+        "A": "The Odyssey",
+        "B": "The Epic of Gilgamesh",
+        "C": "The Aeneid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical sequence is formed by adding the two preceding terms to produce the next term?",
+      "answers": {
+        "A": "Fibonacci sequence",
+        "B": "Arithmetic sequence",
+        "C": "Harmonic sequence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the philosophical book 'The Prince', published in the 16th century?",
+      "answers": {
+        "A": "Niccolò Machiavelli",
+        "B": "Thomas Hobbes",
+        "C": "John Locke"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who wrote the book The Art of War?",
+      "answers": {
+        "A": "Sun Tzu",
+        "B": "Confucius",
+        "C": "Laozi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the human brain is primarily responsible for regulating breathing and heart rate?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hippocampus",
+        "C": "Medulla oblongata"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which composer wrote the ballet Petrushka?",
+      "answers": {
+        "A": "Sergei Prokofiev",
+        "B": "Igor Stravinsky",
+        "C": "Dmitri Shostakovich"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient wonder stood in Olympia?",
+      "answers": {
+        "A": "Colossus of Rhodes",
+        "B": "Lighthouse of Alexandria",
+        "C": "Statue of Zeus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I introduced the printing press with movable metal type to Europe around the mid-15th century.",
+      "answers": {
+        "A": "Johannes Gutenberg",
+        "B": "William Caxton",
+        "C": "Aldus Manutius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient archaeological site of Bagan?",
+      "answers": {
+        "A": "Cambodia",
+        "B": "Myanmar",
+        "C": "Laos"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the standard number of players on the field for one rugby union team?",
+      "answers": {
+        "A": "13",
+        "B": "15",
+        "C": "11"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the gradual change in the frequency of a sound or light wave caused by relative motion between source and observer?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is essential for the normal functioning of the blood-clotting system?",
+      "answers": {
+        "A": "Vitamin K",
+        "B": "Vitamin E",
+        "C": "Vitamin B6"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What term describes the strong contrast between light and dark used in painting?",
+      "answers": {
+        "A": "Pointillism",
+        "B": "Chiaroscuro",
+        "C": "Frottage"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist created the installation The Weather Project at Tate Modern?",
+      "answers": {
+        "A": "Olafur Eliasson",
+        "B": "Anish Kapoor",
+        "C": "James Turrell"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process used to convert sound vibrations into electrical signals in a microphone?",
+      "answers": {
+        "A": "Transduction",
+        "B": "Modulation",
+        "C": "Rectification"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which plant hormone is primarily responsible for promoting cell elongation?",
+      "answers": {
+        "A": "Ethylene",
+        "B": "Auxin",
+        "C": "Abscisic acid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is the birthplace of the traditional martial art of judo?",
+      "answers": {
+        "A": "China",
+        "B": "South Korea",
+        "C": "Japan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Spanish dish made primarily from saffron-flavoured rice?",
+      "answers": {
+        "A": "Paella",
+        "B": "Gazpacho",
+        "C": "Tortilla española"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the ability to produce a powerful electrical discharge using specialised electrocytes?",
+      "answers": {
+        "A": "Electric ray",
+        "B": "Electric catfish",
+        "C": "Electric eel"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the primary innovation of Guido of Arezzo's approach to musical notation?",
+      "answers": {
+        "A": "The invention of electric musical instruments",
+        "B": "The introduction of recorded sound",
+        "C": "The use of lines and spaces to represent specific pitches"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a deep-sea fish famous for producing light through specialised organs containing symbiotic bacteria. What am I?",
+      "answers": {
+        "A": "Anglerfish",
+        "B": "Swordfish",
+        "C": "Barracuda"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which island is divided between Indonesia, Malaysia and Brunei?",
+      "answers": {
+        "A": "Sumatra",
+        "B": "Borneo",
+        "C": "Sulawesi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer continued composing music after becoming profoundly deaf?",
+      "answers": {
+        "A": "Frédéric Chopin",
+        "B": "Ludwig van Beethoven",
+        "C": "Johann Sebastian Bach"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main ingredient used to produce traditional Japanese sake?",
+      "answers": {
+        "A": "Rice",
+        "B": "Barley",
+        "C": "Wheat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the biological process by which organisms produce offspring without fertilisation?",
+      "answers": {
+        "A": "Sexual reproduction",
+        "B": "Cross-pollination",
+        "C": "Asexual reproduction"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

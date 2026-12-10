@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which financial term describes a sustained general increase in prices across an economy?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Inflation",
+        "C": "Depreciation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the famous space telescope launched in 1990?",
+      "answers": {
+        "A": "Kepler Space Telescope",
+        "B": "Hubble Space Telescope",
+        "C": "James Webb Space Telescope"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which novelist wrote The Left Hand of Darkness?",
+      "answers": {
+        "A": "Margaret Atwood",
+        "B": "Ursula K. Le Guin",
+        "C": "Octavia E. Butler"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a word borrowed from another language and adopted into everyday use?",
+      "answers": {
+        "A": "Loanword",
+        "B": "Onomatopoeia",
+        "C": "Neologism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the moon called Phobos?",
+      "answers": {
+        "A": "Mars",
+        "B": "Jupiter",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What feature of Roman amphitheaters allowed spectators to enter and exit efficiently?",
+      "answers": {
+        "A": "Vomitoria",
+        "B": "Oculi",
+        "C": "Cellae"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the technical term for the fear of the number 13?",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Triskaidekaphobia",
+        "C": "Claustrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the scientific term for an animal that eats both plants and meat?",
+      "answers": {
+        "A": "Herbivore",
+        "B": "Carnivore",
+        "C": "Omnivore"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which law relates the magnetic field around a current to the current producing it?",
+      "answers": {
+        "A": "Ohm's law",
+        "B": "Ampere's law",
+        "C": "Boyle's law"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is green hydrogen generally produced using?",
+      "answers": {
+        "A": "Electrolysis powered by renewable electricity",
+        "B": "Coal combustion",
+        "C": "Oil refining"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who composed the ballet The Rite of Spring, whose 1913 Paris premiere famously provoked a riotous audience reaction?",
+      "answers": {
+        "A": "Igor Stravinsky",
+        "B": "Sergei Rachmaninoff",
+        "C": "Pyotr Tchaikovsky"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the famous glass pyramid at the Louvre Museum in Paris?",
+      "answers": {
+        "A": "I. M. Pei",
+        "B": "Norman Foster",
+        "C": "Renzo Piano"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which weather condition is commonly associated with a strong low-pressure system?",
+      "answers": {
+        "A": "Rising air and potentially unsettled weather",
+        "B": "Permanently clear skies everywhere",
+        "C": "No movement of air"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year did the Berlin Wall officially open, allowing free passage between East and West Berlin?",
+      "answers": {
+        "A": "1987",
+        "B": "1989",
+        "C": "1991"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In chess, what is the only move that allows two pieces to move simultaneously?",
+      "answers": {
+        "A": "Castling",
+        "B": "En passant",
+        "C": "Promotion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the city of Porto as its second-largest city?",
+      "answers": {
+        "A": "Spain",
+        "B": "Italy",
+        "C": "Portugal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ship carried Charles Darwin on his famous voyage beginning in 1831?",
+      "answers": {
+        "A": "HMS Beagle",
+        "B": "HMS Endeavour",
+        "C": "HMS Victory"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country introduced the concept of the Bauhaus design school?",
+      "answers": {
+        "A": "Austria",
+        "B": "Germany",
+        "C": "Switzerland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which telescope first provided strong evidence for the existence of an atmosphere around an exoplanet through transmission spectroscopy?",
+      "answers": {
+        "A": "Kepler Space Telescope",
+        "B": "Chandra X-ray Observatory",
+        "C": "Hubble Space Telescope"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a marine mammal whose heart can slow dramatically during deep dives, conserving oxygen. What am I?",
+      "answers": {
+        "A": "Blue whale",
+        "B": "Bottlenose dolphin",
+        "C": "Sea otter"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which process removes dissolved salts from seawater to produce freshwater?",
+      "answers": {
+        "A": "Desalination",
+        "B": "Sedimentation",
+        "C": "Chlorination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous Swiss watchmaker and inventor created intricate writing and drawing automata in the 18th century?",
+      "answers": {
+        "A": "Abraham-Louis Breguet",
+        "B": "John Harrison",
+        "C": "Pierre Jaquet-Droz"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country operates the world's first commercial high-speed maglev railway?",
+      "answers": {
+        "A": "Japan",
+        "B": "China",
+        "C": "South Korea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which physical principle explains why a spinning gyroscope resists changes to its orientation?",
+      "answers": {
+        "A": "Archimedes' principle",
+        "B": "Bernoulli's principle",
+        "C": "Conservation of angular momentum"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which medical imaging technique uses strong magnetic fields and radio waves?",
+      "answers": {
+        "A": "Computed tomography",
+        "B": "Magnetic resonance imaging",
+        "C": "Positron emission tomography"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a special collections library primarily known for?",
+      "answers": {
+        "A": "Holding rare, unique, or historically significant materials",
+        "B": "Containing only children's books",
+        "C": "Lending only electronic games"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the scientific term for the loss of water vapour from plant leaves?",
+      "answers": {
+        "A": "Respiration",
+        "B": "Photosynthesis",
+        "C": "Transpiration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet's largest moon, Ganymede, is actually larger than the planet Mercury?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical operation reverses exponentiation?",
+      "answers": {
+        "A": "Logarithm",
+        "B": "Differentiation",
+        "C": "Factorisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which traditional Japanese garden feature consists of a basin used for ritual hand washing?",
+      "answers": {
+        "A": "Torii",
+        "B": "Pagoda",
+        "C": "Tsukubai"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who introduced the concept of the periodic table in its early widely recognised form in 1869?",
+      "answers": {
+        "A": "Dmitri Mendeleev",
+        "B": "Antoine Lavoisier",
+        "C": "John Dalton"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional instrument used to measure the relative humidity of air?",
+      "answers": {
+        "A": "Hygrometer",
+        "B": "Thermocouple",
+        "C": "Pyranometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is famous for having a tongue that can extend farther than its body length?",
+      "answers": {
+        "A": "Chameleon",
+        "B": "Komodo dragon",
+        "C": "Iguana"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the chemical symbol for the element whose name derives from the Latin word for gold?",
+      "answers": {
+        "A": "Au",
+        "B": "Ag",
+        "C": "Fe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year did the first successful powered, controlled and sustained aeroplane flight take place at Kitty Hawk?",
+      "answers": {
+        "A": "1903",
+        "B": "1899",
+        "C": "1912"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which computer memory type retains its contents without electrical power?",
+      "answers": {
+        "A": "SRAM",
+        "B": "DRAM",
+        "C": "ROM"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet is known for its exceptionally high surface temperatures due to a runaway greenhouse effect?",
+      "answers": {
+        "A": "Venus",
+        "B": "Mercury",
+        "C": "Mars"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which invention is Johannes Gutenberg most famously associated with in Europe during the 15th century?",
+      "answers": {
+        "A": "Movable-type printing press",
+        "B": "Mechanical clock",
+        "C": "Telescope"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the foliot in a medieval mechanical clock?",
+      "answers": {
+        "A": "A horizontal bar with adjustable weights that oscillated back and forth",
+        "B": "A circular glass dial",
+        "C": "A coiled metal spring"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: In computing, the hexadecimal number system uses sixteen symbols, from 0 to 9 and the letters A to ____.",
+      "answers": {
+        "A": "E",
+        "B": "F",
+        "C": "G"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which movement emerged partly as a reaction against the horrors of World War I?",
+      "answers": {
+        "A": "Baroque",
+        "B": "Dada",
+        "C": "Renaissance"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the biological process by which plants release water vapour through tiny pores in their leaves?",
+      "answers": {
+        "A": "Transpiration",
+        "B": "Germination",
+        "C": "Pollination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country gave the Statue of Liberty to the United States as a gift in the 19th century?",
+      "answers": {
+        "A": "France",
+        "B": "Spain",
+        "C": "Italy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What color results from combining green and blue light?",
+      "answers": {
+        "A": "Cyan",
+        "B": "Yellow",
+        "C": "Magenta"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is famous for having the most prominent ring system?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Saturn",
+        "C": "Uranus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which plant hormone is associated with fruit ripening?",
+      "answers": {
+        "A": "Ethylene",
+        "B": "Cytokinin",
+        "C": "Auxin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous explorer led the expedition that first circumnavigated the globe, although he died in the Philippines?",
+      "answers": {
+        "A": "Ferdinand Magellan",
+        "B": "Francis Drake",
+        "C": "Vasco da Gama"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Parisian Gothic monument is especially famous for its enormous stained-glass windows and slender stone framework?",
+      "answers": {
+        "A": "Panthéon",
+        "B": "Palace of Versailles",
+        "C": "Sainte-Chapelle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What are free-floating planets?",
+      "answers": {
+        "A": "Planets that do not orbit a host star",
+        "B": "Planets that orbit two stars simultaneously",
+        "C": "Planets that have escaped their own gravitational fields"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the biological process in which cells destroy and recycle their own damaged components?",
+      "answers": {
+        "A": "Apoptosis",
+        "B": "Mitosis",
+        "C": "Autophagy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "If a substance has a pH of 3, is it acidic, neutral or alkaline?",
+      "answers": {
+        "A": "Acidic",
+        "B": "Neutral",
+        "C": "Alkaline"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the conversion of ammonia into nitrites by bacteria?",
+      "answers": {
+        "A": "Nitrification",
+        "B": "Denitrification",
+        "C": "Fermentation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process in which certain bacteria convert atmospheric nitrogen into compounds plants can use?",
+      "answers": {
+        "A": "Nitrification",
+        "B": "Denitrification",
+        "C": "Nitrogen fixation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous mathematician was born in the town of Woolsthorpe, England, in 1643?",
+      "answers": {
+        "A": "Isaac Newton",
+        "B": "Charles Babbage",
+        "C": "Michael Faraday"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon where a star appears to change position because Earth moves around the Sun?",
+      "answers": {
+        "A": "Stellar parallax",
+        "B": "Redshift",
+        "C": "Gravitational lensing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient board game discovered in Egyptian tombs and associated with the Old Kingdom?",
+      "answers": {
+        "A": "Senet",
+        "B": "Mancala",
+        "C": "Backgammon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why do astronauts appear taller after spending extended periods in microgravity?",
+      "answers": {
+        "A": "Their bones permanently lengthen",
+        "B": "The spinal discs expand because there is less gravitational compression",
+        "C": "Their muscles increase in size"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the technical name for the study of flags?",
+      "answers": {
+        "A": "Vexillology",
+        "B": "Heraldry",
+        "C": "Numismatics"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author wrote the novel The Catcher in the Rye?",
+      "answers": {
+        "A": "John Steinbeck",
+        "B": "J. D. Salinger",
+        "C": "Jack Kerouac"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which metal is commonly used in galvanising iron and steel to prevent corrosion?",
+      "answers": {
+        "A": "Nickel",
+        "B": "Chromium",
+        "C": "Zinc"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Mexican sauce made with ingredients including chillies and often chocolate?",
+      "answers": {
+        "A": "Pico de gallo",
+        "B": "Mole",
+        "C": "Guacamole"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artistic movement is associated with Kazimir Malevich's Black Square?",
+      "answers": {
+        "A": "Futurism",
+        "B": "Constructivism",
+        "C": "Suprematism"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is the fastest animal in a horizontal powered flight?",
+      "answers": {
+        "A": "Common swift",
+        "B": "Peregrine falcon",
+        "C": "Golden eagle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African country was historically known as Abyssinia?",
+      "answers": {
+        "A": "Sudan",
+        "B": "Eritrea",
+        "C": "Ethiopia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for a legal system based primarily on judicial precedents?",
+      "answers": {
+        "A": "Civil law",
+        "B": "Common law",
+        "C": "Canon law"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician introduced the concept of the imaginary unit, represented by i?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Carl Friedrich Gauss",
+        "C": "René Descartes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal possesses a tongue covered in backward-facing spines that help it remove meat from bones?",
+      "answers": {
+        "A": "Lion",
+        "B": "Giraffe",
+        "C": "Panda"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composite uses carbon fibers embedded in a polymer matrix?",
+      "answers": {
+        "A": "Reinforced concrete",
+        "B": "Carbon-fiber-reinforced polymer",
+        "C": "Brass"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of bone tissue forms the dense outer layer of most bones?",
+      "answers": {
+        "A": "Spongy bone",
+        "B": "Cartilage",
+        "C": "Compact bone"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Roman emperor commissioned the construction of the Pantheon in its present form?",
+      "answers": {
+        "A": "Hadrian",
+        "B": "Augustus",
+        "C": "Nero"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist is associated with the discovery of the structure of benzene?",
+      "answers": {
+        "A": "August Kekulé",
+        "B": "Dmitri Mendeleev",
+        "C": "Jöns Jacob Berzelius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural feature projecting from a building to support a structure above it without a supporting column?",
+      "answers": {
+        "A": "Corbel",
+        "B": "Pediment",
+        "C": "Pilaster"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which minerals commonly contribute to the white appearance of white smoker chimneys?",
+      "answers": {
+        "A": "Gold and platinum",
+        "B": "Iron and magnesium",
+        "C": "Barium, calcium and silica compounds"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who wrote the philosophical work 'Beyond Good and Evil'?",
+      "answers": {
+        "A": "Jean-Paul Sartre",
+        "B": "Arthur Schopenhauer",
+        "C": "Friedrich Nietzsche"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist developed the technique known as frottage?",
+      "answers": {
+        "A": "Max Ernst",
+        "B": "Paul Cézanne",
+        "C": "Henri Matisse"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is bokashi in ukiyo-e printing?",
+      "answers": {
+        "A": "A technique for embossing gold foil",
+        "B": "A graduated colour-printing technique",
+        "C": "A method of carving circular patterns"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which board game features the pieces called bishops, knights and rooks?",
+      "answers": {
+        "A": "Chess",
+        "B": "Shogi",
+        "C": "Backgammon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sedimentary rock is composed largely of silt-sized particles?",
+      "answers": {
+        "A": "Conglomerate",
+        "B": "Siltstone",
+        "C": "Breccia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the coloured part of a pearl that creates its characteristic iridescent appearance?",
+      "answers": {
+        "A": "Patina",
+        "B": "Nacre",
+        "C": "Quartz"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a spinning top appears to wobble as it rotates?",
+      "answers": {
+        "A": "Precession",
+        "B": "Refraction",
+        "C": "Diffusion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for its ability to imitate complex human speech?",
+      "answers": {
+        "A": "African grey parrot",
+        "B": "Peregrine falcon",
+        "C": "Barn owl"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the name of the roadside facilities that provided accommodation and supplies for travellers and officials?",
+      "answers": {
+        "A": "Tambos",
+        "B": "Colosseums",
+        "C": "Ziggurats"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the fear of confined or enclosed spaces?",
+      "answers": {
+        "A": "Acrophobia",
+        "B": "Claustrophobia",
+        "C": "Agoraphobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician introduced the concept of the algorithm's namesake?",
+      "answers": {
+        "A": "Al-Khwarizmi",
+        "B": "Euclid",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I developed the first practical telephone transmitter and received the first US patent for the telephone in 1876.",
+      "answers": {
+        "A": "Alexander Graham Bell",
+        "B": "Thomas Edison",
+        "C": "Guglielmo Marconi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the phenomenon in which an object appears to bend when placed in water?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Refraction",
+        "C": "Interference"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a newly created word or expression called?",
+      "answers": {
+        "A": "Neologism",
+        "B": "Antonym",
+        "C": "Archaism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with inventing the croissant's modern predecessor, the kipferl?",
+      "answers": {
+        "A": "France",
+        "B": "Italy",
+        "C": "Austria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which civilisation is credited with developing an early alphabet that influenced Greek and Latin writing?",
+      "answers": {
+        "A": "Babylonians",
+        "B": "Phoenicians",
+        "C": "Incas"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the concept of zero as a number independently in the Americas?",
+      "answers": {
+        "A": "Maya",
+        "B": "Olmec",
+        "C": "Inca"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why do passenger aircraft cabins typically maintain a pressure equivalent to a much lower altitude than their cruising altitude?",
+      "answers": {
+        "A": "To prevent hypoxia and maintain safe breathing conditions",
+        "B": "To reduce aircraft drag",
+        "C": "To prevent fuel from freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architect designed the Sagrada Família in Barcelona, taking over the project in 1883?",
+      "answers": {
+        "A": "Antoni Gaudí",
+        "B": "Lluís Domènech i Montaner",
+        "C": "Santiago Calatrava"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a stratigraphic layer containing archaeological remains commonly called?",
+      "answers": {
+        "A": "Context",
+        "B": "Artifact",
+        "C": "Lithic"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The fear of enclosed spaces is called ____.",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Claustrophobia",
+        "C": "Acrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "A standard chessboard contains how many squares in total when every possible square size is counted?",
+      "answers": {
+        "A": "64",
+        "B": "128",
+        "C": "204"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "I am a mammal that lays eggs, have a duck-like bill and possess electroreceptors that help me detect prey. What am I?",
+      "answers": {
+        "A": "Platypus",
+        "B": "Otter",
+        "C": "Beaver"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Shakespeare tragedy features the characters Cassio and Desdemona?",
+      "answers": {
+        "A": "Othello",
+        "B": "Macbeth",
+        "C": "Hamlet"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is primarily responsible for the distinctive smell that sometimes follows a lightning strike?",
+      "answers": {
+        "A": "Methane",
+        "B": "Ozone",
+        "C": "Carbon dioxide"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the city of Bergen?",
+      "answers": {
+        "A": "Sweden",
+        "B": "Norway",
+        "C": "Finland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature is characteristic of traditional Islamic buildings and used to call worshippers to prayer?",
+      "answers": {
+        "A": "Minaret",
+        "B": "Apse",
+        "C": "Campanile"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which sea creature has five pairs of eyes and can detect both visible and ultraviolet light?",
+      "answers": {
+        "A": "Mantis shrimp",
+        "B": "Scallop",
+        "C": "Nautilus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who invented the first practical polaroid camera?",
+      "answers": {
+        "A": "Edwin Land",
+        "B": "George Eastman",
+        "C": "Louis Daguerre"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the hormone that regulates the body's sleep-wake cycle and is produced mainly by the pineal gland?",
+      "answers": {
+        "A": "Adrenaline",
+        "B": "Melatonin",
+        "C": "Insulin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who developed the first practical mechanical television system?",
+      "answers": {
+        "A": "John Logie Baird",
+        "B": "Philo Farnsworth",
+        "C": "Guglielmo Marconi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese philosophy of finding beauty in imperfection and impermanence?",
+      "answers": {
+        "A": "Wabi-sabi",
+        "B": "Bushido",
+        "C": "Kaizen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which grain is traditionally used to make Italian polenta?",
+      "answers": {
+        "A": "Cornmeal",
+        "B": "Barley",
+        "C": "Wheat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the overall spacing between characters across a block of text called?",
+      "answers": {
+        "A": "Tracking",
+        "B": "Leading",
+        "C": "Baseline"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the primary language of scholarship in the early Ptolemaic Library of Alexandria?",
+      "answers": {
+        "A": "Latin",
+        "B": "Ancient Greek",
+        "C": "Arabic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the highest population density among sovereign states?",
+      "answers": {
+        "A": "Singapore",
+        "B": "Monaco",
+        "C": "Malta"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the deepest layer of the ocean, below approximately 6,000 metres?",
+      "answers": {
+        "A": "Bathyal zone",
+        "B": "Abyssal zone",
+        "C": "Hadal zone"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process used by some deep-sea organisms to produce light?",
+      "answers": {
+        "A": "Bioluminescence",
+        "B": "Fluorescence",
+        "C": "Phosphorescence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is associated with the ancient Nabataean civilisation?",
+      "answers": {
+        "A": "Oman",
+        "B": "Jordan",
+        "C": "Lebanon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is associated with the traditional textile art of batik?",
+      "answers": {
+        "A": "Indonesia",
+        "B": "Sweden",
+        "C": "Peru"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The fear of confined spaces is called _____.",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Claustrophobia",
+        "C": "Acrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary purpose of a lighthouse?",
+      "answers": {
+        "A": "Measure tides",
+        "B": "Guide ships and warn of hazards",
+        "C": "Predict rainfall"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which compound is responsible for the sour taste of citrus fruits such as lemons?",
+      "answers": {
+        "A": "Acetic acid",
+        "B": "Lactic acid",
+        "C": "Citric acid"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "In which order should these geological periods be arranged from oldest to youngest?",
+      "answers": {
+        "A": "Jurassic, Triassic, Cretaceous",
+        "B": "Triassic, Jurassic, Cretaceous",
+        "C": "Cretaceous, Jurassic, Triassic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who wrote the philosophical work The Republic, which presents the allegory of the cave?",
+      "answers": {
+        "A": "Aristotle",
+        "B": "Plato",
+        "C": "Socrates"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek device used to measure the distance travelled by a vehicle?",
+      "answers": {
+        "A": "Odometer",
+        "B": "Astrolabe",
+        "C": "Gnomon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The Japanese art of repairing broken pottery with gold or silver is called ____.",
+      "answers": {
+        "A": "Origami",
+        "B": "Ikebana",
+        "C": "Kintsugi"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which two note-name letters were commonly used to identify important pitch lines in early staff notation?",
+      "answers": {
+        "A": "A and G",
+        "B": "F and C",
+        "C": "D and E"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which river joins the Mississippi near St. Louis, Missouri?",
+      "answers": {
+        "A": "Ohio River",
+        "B": "Missouri River",
+        "C": "Arkansas River"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mammal is famous for having a prehensile tail that it uses to grasp branches?",
+      "answers": {
+        "A": "Spider monkey",
+        "B": "Red panda",
+        "C": "Koala"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African empire was ruled by Askia Muhammad during its height in the 16th century?",
+      "answers": {
+        "A": "Ghana Empire",
+        "B": "Mali Empire",
+        "C": "Songhai Empire"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon where certain materials produce an electric charge when mechanically stressed?",
+      "answers": {
+        "A": "Magnetostriction",
+        "B": "Electrolysis",
+        "C": "Piezoelectricity"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is provenance in archival description?",
+      "answers": {
+        "A": "Information about the origin or ownership history of records",
+        "B": "The physical size of an archive box",
+        "C": "The number of pages in a manuscript"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the architectural structure that distributes the weight of a dome to its supporting piers?",
+      "answers": {
+        "A": "Buttress",
+        "B": "Lintel",
+        "C": "Pendentive"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the layer of tissue that connects a muscle to a bone?",
+      "answers": {
+        "A": "Ligament",
+        "B": "Tendon",
+        "C": "Cartilage"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist is associated with the painting The Son of Man, featuring a face obscured by a green apple?",
+      "answers": {
+        "A": "René Magritte",
+        "B": "Max Ernst",
+        "C": "Joan Miró"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the concentration of dissolved salts in a liquid by measuring electrical conductivity?",
+      "answers": {
+        "A": "Conductivity meter",
+        "B": "Calorimeter",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous mathematician developed the concept of the Fibonacci sequence in Europe?",
+      "answers": {
+        "A": "Blaise Pascal",
+        "B": "René Descartes",
+        "C": "Leonardo of Pisa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was a medieval fortified residence of a lord or monarch commonly called?",
+      "answers": {
+        "A": "Castle",
+        "B": "Guildhall",
+        "C": "Basilica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature allows a Gothic cathedral to have exceptionally large windows?",
+      "answers": {
+        "A": "Flying buttresses",
+        "B": "Doric columns",
+        "C": "Corbelled arches"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why was cauterization sometimes used in ancient surgery?",
+      "answers": {
+        "A": "To improve eyesight",
+        "B": "To measure pulse rate",
+        "C": "To control bleeding or destroy unwanted tissue"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of a computer performs most general-purpose calculations?",
+      "answers": {
+        "A": "Monitor",
+        "B": "Keyboard",
+        "C": "CPU"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the instrument used to measure the moisture content of wood, soil or other materials?",
+      "answers": {
+        "A": "Calorimeter",
+        "B": "Moisture meter",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country was the birthplace of the Renaissance artist Artemisia Gentileschi?",
+      "answers": {
+        "A": "Spain",
+        "B": "Italy",
+        "C": "Netherlands"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which realm is associated with primordial ice and cold?",
+      "answers": {
+        "A": "Niflheim",
+        "B": "Muspelheim",
+        "C": "Asgard"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is famous for creating the abstract painting Composition VIII?",
+      "answers": {
+        "A": "Wassily Kandinsky",
+        "B": "Piet Mondrian",
+        "C": "Kazimir Malevich"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese traditional theatre featuring puppets?",
+      "answers": {
+        "A": "Bunraku",
+        "B": "Kabuki",
+        "C": "Noh"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic measure that calculates the total value of goods and services produced within a country?",
+      "answers": {
+        "A": "Consumer Price Index",
+        "B": "Gross Domestic Product",
+        "C": "Balance of Payments"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the effect in which a moving observer perceives a change in the frequency of a sound?",
+      "answers": {
+        "A": "Doppler effect",
+        "B": "Compton effect",
+        "C": "Photoelectric effect"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main function of myelin surrounding nerve fibres?",
+      "answers": {
+        "A": "To speed up electrical signal transmission",
+        "B": "To produce neurotransmitters",
+        "C": "To generate red blood cells"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African country contains the ancient pyramids of Giza?",
+      "answers": {
+        "A": "Egypt",
+        "B": "Sudan",
+        "C": "Libya"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is an alphabet?",
+      "answers": {
+        "A": "A writing system using symbols that generally represent individual sounds",
+        "B": "A system using only pictures to represent objects",
+        "C": "A system that records only numbers"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Identify the programming language originally developed by Guido van Rossum and first released in 1991.",
+      "answers": {
+        "A": "Ruby",
+        "B": "Python",
+        "C": "Java"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organ helps filter blood and removes old red blood cells?",
+      "answers": {
+        "A": "Spleen",
+        "B": "Thyroid",
+        "C": "Gallbladder"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is classification in a library context?",
+      "answers": {
+        "A": "Assigning resources to organized subject categories",
+        "B": "Determining whether a book is fictional",
+        "C": "Estimating how quickly a book will sell"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic concept describing the total value of final goods and services produced within a country over a period?",
+      "answers": {
+        "A": "Consumer Price Index",
+        "B": "Gross Domestic Product",
+        "C": "Balance of Payments"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Renaissance artist and inventor designed numerous mechanical devices and automata?",
+      "answers": {
+        "A": "Michelangelo",
+        "B": "Leonardo da Vinci",
+        "C": "Raphael"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Polynesian method of navigating using stars, ocean swells and bird behaviour?",
+      "answers": {
+        "A": "Celestial navigation",
+        "B": "Wayfinding",
+        "C": "Dead reckoning"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous aircraft was used by Charles Lindbergh for his 1927 transatlantic flight?",
+      "answers": {
+        "A": "Spirit of St. Louis",
+        "B": "Ryan NYP",
+        "C": "Ford Trimotor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which British monarch reigned during the Spanish Armada's attempted invasion of England in 1588?",
+      "answers": {
+        "A": "Elizabeth I",
+        "B": "Mary I",
+        "C": "James I"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician developed the famous sequence in which each number is the sum of the two preceding numbers?",
+      "answers": {
+        "A": "Fibonacci",
+        "B": "Euclid",
+        "C": "Pascal"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the famous annual cycling race held in France?",
+      "answers": {
+        "A": "Giro d'Italia",
+        "B": "Tour de France",
+        "C": "Vuelta a España"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon of Jupiter is known for its subsurface ocean and extensive fractured icy surface?",
+      "answers": {
+        "A": "Io",
+        "B": "Europa",
+        "C": "Callisto"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the name Velociraptor roughly mean?",
+      "answers": {
+        "A": "Swift robber",
+        "B": "Horned face",
+        "C": "Heavy lizard"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organelle is responsible for assembling proteins using instructions carried by messenger RNA?",
+      "answers": {
+        "A": "Lysosome",
+        "B": "Ribosome",
+        "C": "Golgi apparatus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has a specialised organ called an ampullae of Lorenzini that detects electrical fields?",
+      "answers": {
+        "A": "Shark",
+        "B": "Dolphin",
+        "C": "Swordfish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which international organisation was established in 1945 to promote international peace and cooperation?",
+      "answers": {
+        "A": "World Trade Organization",
+        "B": "United Nations",
+        "C": "League of Nations"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has the longest migration route of any mammal?",
+      "answers": {
+        "A": "African elephant",
+        "B": "Humpback whale",
+        "C": "Arctic fox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's oldest surviving national anthem still in official use?",
+      "answers": {
+        "A": "Japan",
+        "B": "United Kingdom",
+        "C": "Netherlands"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main purpose of a clock escapement?",
+      "answers": {
+        "A": "To regulate the release of energy",
+        "B": "To display the date",
+        "C": "To amplify sound"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which German mathematician developed the Mollweide projection in 1805?",
+      "answers": {
+        "A": "Carl Friedrich Gauss",
+        "B": "Johann Heinrich Lambert",
+        "C": "Karl Brandan Mollweide"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the code of conduct associated with the samurai later called?",
+      "answers": {
+        "A": "Shinto",
+        "B": "Bushido",
+        "C": "Zen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The conversion of a liquid into a solid is called ____.",
+      "answers": {
+        "A": "Solidification",
+        "B": "Sublimation",
+        "C": "Vaporisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mollusk is the largest known species of bivalve?",
+      "answers": {
+        "A": "Giant clam",
+        "B": "Blue mussel",
+        "C": "Pacific oyster"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which brain structure is strongly involved in processing fear and emotional responses?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Pons",
+        "C": "Amygdala"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient Roman public square that served as a centre of political and commercial activity?",
+      "answers": {
+        "A": "Forum",
+        "B": "Colosseum",
+        "C": "Pantheon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which volcanic product consists of tiny fragments of rock and glass that can become airborne?",
+      "answers": {
+        "A": "Ash",
+        "B": "Lava",
+        "C": "Magma"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer wrote The Magic Flute?",
+      "answers": {
+        "A": "Beethoven",
+        "B": "Bach",
+        "C": "Mozart"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does the abbreviation RAM stand for in computing?",
+      "answers": {
+        "A": "Read Access Memory",
+        "B": "Reliable Application Module",
+        "C": "Random Access Memory"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the device used to measure the salinity of liquids?",
+      "answers": {
+        "A": "Salinometer",
+        "B": "Calorimeter",
+        "C": "Manometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What distinguishes a supernova from an ordinary nova?",
+      "answers": {
+        "A": "A supernova occurs only on planets",
+        "B": "A nova is always brighter than a supernova",
+        "C": "A supernova involves a far more energetic stellar explosion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the Japanese fermented soybean dish traditionally characterised by a sticky texture?",
+      "answers": {
+        "A": "Miso",
+        "B": "Natto",
+        "C": "Tofu"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the human brain is primarily involved in regulating hunger, thirst and body temperature?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hippocampus",
+        "C": "Hypothalamus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sedimentary rock is primarily made from very fine clay- and silt-sized particles?",
+      "answers": {
+        "A": "Shale",
+        "B": "Conglomerate",
+        "C": "Coquina"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who discovered the phenomenon of electromagnetic induction?",
+      "answers": {
+        "A": "Michael Faraday",
+        "B": "James Clerk Maxwell",
+        "C": "André-Marie Ampère"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese poetic form traditionally consisting of five, seven and five sound units?",
+      "answers": {
+        "A": "Haiku",
+        "B": "Tanka",
+        "C": "Renga"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which astronomical phenomenon occurs when a planet passes directly between Earth and the Sun?",
+      "answers": {
+        "A": "Planetary transit",
+        "B": "Lunar eclipse",
+        "C": "Occultation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The branch of biology concerned with the classification of organisms is called ______.",
+      "answers": {
+        "A": "Ecology",
+        "B": "Taxonomy",
+        "C": "Physiology"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's oldest surviving underground railway system, opened in 1863?",
+      "answers": {
+        "A": "France",
+        "B": "United Kingdom",
+        "C": "United States"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Complete the phrase: The conversion of a gas directly into a solid without passing through a liquid state is called ____.",
+      "answers": {
+        "A": "Sublimation",
+        "B": "Deposition",
+        "C": "Vaporisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek concept referring to a person's excellence or fulfilment of their potential?",
+      "answers": {
+        "A": "Ataraxia",
+        "B": "Arete",
+        "C": "Hubris"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the rigid outer layer of Earth called?",
+      "answers": {
+        "A": "Lithosphere",
+        "B": "Mesosphere",
+        "C": "Asthenosphere"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What name is given to the boundary surrounding a black hole beyond which nothing can escape?",
+      "answers": {
+        "A": "Accretion disc",
+        "B": "Event horizon",
+        "C": "Photon belt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which atmospheric phenomenon occurs when ice crystals in cirrus clouds create bright spots on either side of the Sun?",
+      "answers": {
+        "A": "Sun dogs",
+        "B": "Green flash",
+        "C": "Corona"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city was formerly known as Constantinople?",
+      "answers": {
+        "A": "Athens",
+        "B": "Istanbul",
+        "C": "Sofia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a major benefit of cover crops?",
+      "answers": {
+        "A": "They eliminate the need for sunlight",
+        "B": "They prevent all insect activity",
+        "C": "They can reduce soil erosion and improve soil health"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "The ancient Phoenicians are particularly associated with the development and spread of which important invention?",
+      "answers": {
+        "A": "A phonetic alphabet",
+        "B": "The printing press",
+        "C": "The decimal number system"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the architectural movement known as Deconstructivism?",
+      "answers": {
+        "A": "Zaha Hadid",
+        "B": "Andrea Palladio",
+        "C": "Antoni Gaudí"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the world's largest inland body of water?",
+      "answers": {
+        "A": "Caspian Sea",
+        "B": "Lake Superior",
+        "C": "Lake Victoria"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral is the principal source of the traditional red earth pigment known as red ochre?",
+      "answers": {
+        "A": "Malachite",
+        "B": "Hematite",
+        "C": "Gypsum"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the smallest unit of life that can function independently?",
+      "answers": {
+        "A": "Cell",
+        "B": "Molecule",
+        "C": "Organelle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sensory receptors detect light in the retina?",
+      "answers": {
+        "A": "Rods and cones",
+        "B": "Taste buds",
+        "C": "Hair cells"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical concept describes a shape that remains unchanged under certain transformations?",
+      "answers": {
+        "A": "Asymptote",
+        "B": "Symmetry",
+        "C": "Convergence"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical concept describes a shape that remains similar to itself at different scales?",
+      "answers": {
+        "A": "Fractal",
+        "B": "Polyhedron",
+        "C": "Tessellation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous scientist developed the first successful polio vaccine using inactivated virus?",
+      "answers": {
+        "A": "Albert Sabin",
+        "B": "Jonas Salk",
+        "C": "Edward Jenner"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which author created the fictional detective Cormoran Strike?",
+      "answers": {
+        "A": "Robert Galbraith",
+        "B": "Ian Rankin",
+        "C": "Anthony Horowitz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Merv, an important historical centre on the Silk Road?",
+      "answers": {
+        "A": "Turkmenistan",
+        "B": "Uzbekistan",
+        "C": "Tajikistan"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which country contains the ancient rock-cut city of Petra?",
+      "answers": {
+        "A": "Jordan",
+        "B": "Lebanon",
+        "C": "Egypt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which board game was originally marketed as The Landlord's Game's commercial successor in the 1930s?",
+      "answers": {
+        "A": "Cluedo",
+        "B": "Monopoly",
+        "C": "Scrabble"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are coral reefs sometimes called the rainforests of the sea?",
+      "answers": {
+        "A": "Because they support exceptionally high biodiversity",
+        "B": "Because they receive the most rainfall on Earth",
+        "C": "Because they contain terrestrial trees"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the instrument used to determine the density of liquids?",
+      "answers": {
+        "A": "Calorimeter",
+        "B": "Spectrometer",
+        "C": "Hydrometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which island is home to the ancient Moai statues?",
+      "answers": {
+        "A": "Madagascar",
+        "B": "Easter Island",
+        "C": "Bali"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which moon's name comes from the Greek mythology figure who was the mother of the gods and a Titan?",
+      "answers": {
+        "A": "Rhea",
+        "B": "Dione",
+        "C": "Phoebe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the world's largest inland delta, the Okavango Delta?",
+      "answers": {
+        "A": "Namibia",
+        "B": "Botswana",
+        "C": "Zambia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which planet has the most pronounced axial tilt, rotating almost on its side?",
+      "answers": {
+        "A": "Saturn",
+        "B": "Uranus",
+        "C": "Venus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who is Romeo's love interest in Romeo and Juliet?",
+      "answers": {
+        "A": "Desdemona",
+        "B": "Cordelia",
+        "C": "Juliet"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is associated with the ancient city of Persepolis?",
+      "answers": {
+        "A": "Iraq",
+        "B": "Afghanistan",
+        "C": "Iran"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is home to the ancient city of Hattusa, the capital of the Hittite Empire?",
+      "answers": {
+        "A": "Syria",
+        "B": "Iraq",
+        "C": "Türkiye"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the large-scale movement of warm and cold ocean water that influences global climate?",
+      "answers": {
+        "A": "Thermohaline circulation",
+        "B": "Tidal resonance",
+        "C": "Oceanic upwelling"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A chess player moves their king and rook simultaneously under specific conditions. What is this move called?",
+      "answers": {
+        "A": "En passant",
+        "B": "Castling",
+        "C": "Promotion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the probability of rolling an even number on a fair six-sided die?",
+      "answers": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "2/3"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which a liquid turns into a gas at temperatures below its boiling point?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which medieval African empire was ruled by Mansa Musa, famously regarded as one of history's wealthiest individuals?",
+      "answers": {
+        "A": "Songhai Empire",
+        "B": "Mali Empire",
+        "C": "Ghana Empire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological feature forms when magma solidifies beneath Earth's surface?",
+      "answers": {
+        "A": "Lava plateau",
+        "B": "Volcanic cone",
+        "C": "Pluton"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the imaginary line around which a spinning top rotates?",
+      "answers": {
+        "A": "Equator",
+        "B": "Axis",
+        "C": "Meridian"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which unusual property makes gallium particularly interesting to scientists?",
+      "answers": {
+        "A": "It melts at approximately 30°C",
+        "B": "It is the lightest metal",
+        "C": "It remains liquid at room temperature"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the process of a caterpillar turning into a butterfly called?",
+      "answers": {
+        "A": "Metamorphosis",
+        "B": "Photosynthesis",
+        "C": "Pollination"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation used the city of Ur as a major centre?",
+      "answers": {
+        "A": "Sumerian",
+        "B": "Minoan",
+        "C": "Hittite"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which particle carries the electromagnetic force?",
+      "answers": {
+        "A": "Gluon",
+        "B": "Photon",
+        "C": "W boson"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the boundary beyond which a star's gravity prevents light from escaping?",
+      "answers": {
+        "A": "Event horizon",
+        "B": "Solar boundary",
+        "C": "Radiation belt"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has a national parliament known as the Althing, one of the world's oldest parliamentary institutions?",
+      "answers": {
+        "A": "Denmark",
+        "B": "Iceland",
+        "C": "Ireland"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element has the highest atomic number among the naturally occurring elements?",
+      "answers": {
+        "A": "Uranium",
+        "B": "Plutonium",
+        "C": "Thorium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of cloud is commonly associated with thunderstorms and can extend vertically through much of the troposphere?",
+      "answers": {
+        "A": "Cirrus",
+        "B": "Cumulonimbus",
+        "C": "Stratus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which atmospheric layer contains most of Earth's weather phenomena?",
+      "answers": {
+        "A": "Stratosphere",
+        "B": "Mesosphere",
+        "C": "Troposphere"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for the study of ancient writing systems and the deciphering of inscriptions?",
+      "answers": {
+        "A": "Epigraphy",
+        "B": "Cartography",
+        "C": "Numismatics"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the scientific class name for sea cucumbers?",
+      "answers": {
+        "A": "Holothuroidea",
+        "B": "Asteroidea",
+        "C": "Echinoidea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the original name of the city now known as Ho Chi Minh City?",
+      "answers": {
+        "A": "Hanoi",
+        "B": "Saigon",
+        "C": "Hue"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the approximate value of the mathematical constant e?",
+      "answers": {
+        "A": "1.618",
+        "B": "3.142",
+        "C": "2.718"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the protective outer covering of a seed called?",
+      "answers": {
+        "A": "Endosperm",
+        "B": "Cotyledon",
+        "C": "Testa"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the wheel flange?",
+      "answers": {
+        "A": "A braking disc",
+        "B": "A raised portion of a railway wheel that helps keep it guided on the rail",
+        "C": "A removable axle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which rock is an example of an intrusive igneous rock?",
+      "answers": {
+        "A": "Granite",
+        "B": "Basalt",
+        "C": "Obsidian"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which river is formed by the confluence of the White Nile and Blue Nile?",
+      "answers": {
+        "A": "Nile",
+        "B": "Congo",
+        "C": "Zambezi"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous English document, sealed in 1215, limited the powers of the monarchy?",
+      "answers": {
+        "A": "Petition of Right",
+        "B": "Magna Carta",
+        "C": "Bill of Rights"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which structure was built as a tomb for Pharaoh Khufu?",
+      "answers": {
+        "A": "The Lighthouse of Alexandria",
+        "B": "The Temple of Karnak",
+        "C": "The Great Pyramid of Giza"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the ancient Greek mathematician who is traditionally credited with proving the theorem about the sides of a right-angled triangle?",
+      "answers": {
+        "A": "Pythagoras",
+        "B": "Euclid",
+        "C": "Archimedes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese dish consisting of vinegared rice and seafood?",
+      "answers": {
+        "A": "Ramen",
+        "B": "Sushi",
+        "C": "Tempura"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine mammal uses specialised whiskers to detect water movements created by nearby prey?",
+      "answers": {
+        "A": "Dugong",
+        "B": "Sea otter",
+        "C": "Harbour seal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea lies between the Arabian Peninsula and India?",
+      "answers": {
+        "A": "Arabian Sea",
+        "B": "Aegean Sea",
+        "C": "Baltic Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A person who studies fungi is known as a what?",
+      "answers": {
+        "A": "Mycologist",
+        "B": "Entomologist",
+        "C": "Bryologist"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "answers": {
+        "A": "Venus",
+        "B": "Mars",
+        "C": "Jupiter"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which city is known as the birthplace of the Renaissance?",
+      "answers": {
+        "A": "Venice",
+        "B": "Florence",
+        "C": "Naples"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which functional group contains phosphorus in organophosphates?",
+      "answers": {
+        "A": "Phosphate",
+        "B": "Hydroxyl",
+        "C": "Carbonyl"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the scientific instrument used to measure the moisture content of soil?",
+      "answers": {
+        "A": "Tensiometer",
+        "B": "Soil moisture sensor",
+        "C": "Barograph"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which star system contains the closest known exoplanet to Earth?",
+      "answers": {
+        "A": "Alpha Centauri",
+        "B": "Sirius",
+        "C": "Vega"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which international agreement established the framework for the protection of wetlands of international importance?",
+      "answers": {
+        "A": "Kyoto Protocol",
+        "B": "Ramsar Convention",
+        "C": "Montreal Protocol"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which river flows from the Canadian Rockies toward the Arctic Ocean through Alaska?",
+      "answers": {
+        "A": "Fraser River",
+        "B": "Columbia River",
+        "C": "Yukon River"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Indian string instrument with a long neck and resonating gourd?",
+      "answers": {
+        "A": "Sitar",
+        "B": "Tabla",
+        "C": "Shehnai"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In Japanese theatre, what is the name of the traditional dramatic art characterised by elaborate costumes, stylised movements and painted faces?",
+      "answers": {
+        "A": "Noh",
+        "B": "Kabuki",
+        "C": "Bunraku"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which room in a Roman bath was typically the hot room?",
+      "answers": {
+        "A": "Frigidarium",
+        "B": "Caldarium",
+        "C": "Apodyterium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known for having fingerprints remarkably similar to human fingerprints?",
+      "answers": {
+        "A": "Gorilla",
+        "B": "Koala",
+        "C": "Giant panda"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European country has the world's oldest continuously operating public zoo, established in 1752?",
+      "answers": {
+        "A": "France",
+        "B": "Austria",
+        "C": "Germany"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the tiny structures on a gecko's feet that allow it to cling to smooth surfaces?",
+      "answers": {
+        "A": "Setae",
+        "B": "Cilia",
+        "C": "Scales"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Roman structure that supplied water to cities using gravity?",
+      "answers": {
+        "A": "Aqueduct",
+        "B": "Amphitheatre",
+        "C": "Basilica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the capital of the Philippines?",
+      "answers": {
+        "A": "Cebu",
+        "B": "Davao",
+        "C": "Manila"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural innovation allows the dome of Florence Cathedral to stand without traditional external wooden centring during its construction?",
+      "answers": {
+        "A": "A double-shell dome with a herringbone brick pattern",
+        "B": "A reinforced concrete framework",
+        "C": "A suspended iron cable system"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is home to the ancient ruins of Palmyra?",
+      "answers": {
+        "A": "Syria",
+        "B": "Jordan",
+        "C": "Lebanon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures humidity in the atmosphere?",
+      "answers": {
+        "A": "Hygrometer",
+        "B": "Barometer",
+        "C": "Anemometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which unusual property makes the mineral cinnabar historically important?",
+      "answers": {
+        "A": "It is the principal ore of mercury",
+        "B": "It is the hardest naturally occurring mineral",
+        "C": "It is a natural source of uranium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which line determines whether a shot is worth two or three points?",
+      "answers": {
+        "A": "The free-throw line",
+        "B": "The half-court line",
+        "C": "The three-point line"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why does adding salt to ice make it possible for the mixture to reach temperatures below 0°C?",
+      "answers": {
+        "A": "Salt releases heat into the ice",
+        "B": "Salt increases the freezing point",
+        "C": "Salt lowers the freezing point of water"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician developed the Cartesian coordinate system?",
+      "answers": {
+        "A": "Isaac Newton",
+        "B": "René Descartes",
+        "C": "Euclid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Spanish dish made with rice, saffron and various ingredients, often including seafood?",
+      "answers": {
+        "A": "Paella",
+        "B": "Gazpacho",
+        "C": "Tortilla española"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who was the Egyptian queen whose death marked the end of the Ptolemaic dynasty?",
+      "answers": {
+        "A": "Cleopatra VII",
+        "B": "Nefertiti",
+        "C": "Hatshepsut"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Japanese garment secured with a wide sash called?",
+      "answers": {
+        "A": "Hanbok",
+        "B": "Cheongsam",
+        "C": "Kimono"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What phenomenon causes a spoon partly submerged in water to appear bent?",
+      "answers": {
+        "A": "Reflection",
+        "B": "Refraction",
+        "C": "Diffraction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for an organism retaining juvenile characteristics into adulthood?",
+      "answers": {
+        "A": "Metamorphosis",
+        "B": "Neoteny",
+        "C": "Regeneration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which dwarf planet has a surface featuring a large heart-shaped region called Tombaugh Regio?",
+      "answers": {
+        "A": "Eris",
+        "B": "Pluto",
+        "C": "Haumea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which language was primarily spoken in the Roman Empire before Latin became dominant in its western territories?",
+      "answers": {
+        "A": "Etruscan",
+        "B": "Latin",
+        "C": "Phoenician"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What are the dense networks of intersecting directional lines found on portolan charts called?",
+      "answers": {
+        "A": "Contour lines",
+        "B": "Isobars",
+        "C": "Rhumb lines or compass lines"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which cloud type often forms a low, uniform layer covering much of the sky?",
+      "answers": {
+        "A": "Cirrocumulus",
+        "B": "Altocumulus",
+        "C": "Stratus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bread commonly contains caraway seeds?",
+      "answers": {
+        "A": "Rye bread",
+        "B": "Brioche",
+        "C": "Focaccia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a projecting stone or timber support beneath a structure?",
+      "answers": {
+        "A": "Corbel",
+        "B": "Pilaster",
+        "C": "Pediment"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style is characterised by large domes, symmetry and elaborate ornamentation?",
+      "answers": {
+        "A": "Gothic",
+        "B": "Baroque",
+        "C": "Brutalist"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which telescope was launched into orbit in 1990 and revolutionised observations of distant galaxies?",
+      "answers": {
+        "A": "James Webb Space Telescope",
+        "B": "Hubble Space Telescope",
+        "C": "Chandra X-ray Observatory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which board game uses properties such as Park Place and Boardwalk?",
+      "answers": {
+        "A": "Monopoly",
+        "B": "Cluedo",
+        "C": "Scrabble"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A substance that changes directly from a solid into a gas without becoming liquid undergoes which process?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Deposition",
+        "C": "Sublimation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous composer wrote The Blue Danube?",
+      "answers": {
+        "A": "Franz Liszt",
+        "B": "Johannes Brahms",
+        "C": "Johann Strauss II"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which echinoderms usually have five or more arms radiating from a central disc?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Sea cucumbers",
+        "C": "Sea urchins"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mammal has the longest tongue relative to its body size among living mammals?",
+      "answers": {
+        "A": "Pangolin",
+        "B": "Giraffe",
+        "C": "Anteater"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which unusual animal has three hearts, blue blood and neurons distributed throughout its eight arms?",
+      "answers": {
+        "A": "Octopus",
+        "B": "Horseshoe crab",
+        "C": "Nautilus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the chemical name for common table sugar?",
+      "answers": {
+        "A": "Glucose",
+        "B": "Sucrose",
+        "C": "Fructose"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Arrange these historical events in chronological order, earliest to latest: the American Declaration of Independence, the French Revolution and the Russian Revolution.",
+      "answers": {
+        "A": "American Declaration, French Revolution, Russian Revolution",
+        "B": "French Revolution, American Declaration, Russian Revolution",
+        "C": "Russian Revolution, French Revolution, American Declaration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main function of the human cerebellum?",
+      "answers": {
+        "A": "Coordination and balance",
+        "B": "Hormone production",
+        "C": "Blood filtration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a ship's draft?",
+      "answers": {
+        "A": "The distance from the waterline to the keel",
+        "B": "The height of the tallest mast",
+        "C": "The length of the main deck"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is famous for the ancient city of Kyoto?",
+      "answers": {
+        "A": "China",
+        "B": "South Korea",
+        "C": "Japan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the expression: The shortest distance between two points on a sphere is part of a ____.",
+      "answers": {
+        "A": "Great circle",
+        "B": "Parabola",
+        "C": "Spiral"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sport uses the term love to indicate a score of zero?",
+      "answers": {
+        "A": "Badminton",
+        "B": "Tennis",
+        "C": "Volleyball"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which scientist is credited with discovering the first exoplanet orbiting a Sun-like star in 1995, alongside Didier Queloz?",
+      "answers": {
+        "A": "Michel Mayor",
+        "B": "Geoffrey Marcy",
+        "C": "Aleksander Wolszczan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the mind-body problem?",
+      "answers": {
+        "A": "The problem of determining how old the human body is",
+        "B": "The philosophical question of how mental states relate to physical states",
+        "C": "The question of whether exercise improves memory"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher famously said, 'I think, therefore I am'?",
+      "answers": {
+        "A": "René Descartes",
+        "B": "John Locke",
+        "C": "Immanuel Kant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What phenomenon occurs when two sound waves combine and produce regions of reinforcement and cancellation?",
+      "answers": {
+        "A": "Interference",
+        "B": "Refraction",
+        "C": "Polarization"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which volcano began erupting on 19 March 2021 after approximately 800 years of relative volcanic quiescence in the area?",
+      "answers": {
+        "A": "Eyjafjallajökull",
+        "B": "Fagradalsfjall",
+        "C": "Hekla"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the phenomenon where a liquid rises or falls in a narrow tube due to adhesive and cohesive forces?",
+      "answers": {
+        "A": "Osmosis",
+        "B": "Capillary action",
+        "C": "Diffusion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a traditional violin is responsible for transferring string vibrations to the body?",
+      "answers": {
+        "A": "The chin rest",
+        "B": "The tailpiece",
+        "C": "The bridge"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the alphabet that became an important foundation for Greek and Latin writing systems?",
+      "answers": {
+        "A": "Hittites",
+        "B": "Assyrians",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the protein that gives spider silk its remarkable tensile strength?",
+      "answers": {
+        "A": "Keratin",
+        "B": "Collagen",
+        "C": "Spidroin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country operates the world's only rotating hotel, the Tianjin Eye being a separate attraction?",
+      "answers": {
+        "A": "United Arab Emirates",
+        "B": "Germany",
+        "C": "Sweden"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

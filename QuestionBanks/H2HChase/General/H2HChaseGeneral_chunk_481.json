@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the name of the mathematical branch concerned with the properties of shapes, sizes and spatial relationships?",
+      "answers": {
+        "A": "Algebra",
+        "B": "Geometry",
+        "C": "Statistics"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a railway tunnel designed to do?",
+      "answers": {
+        "A": "Carry a railway through or beneath an obstacle",
+        "B": "Store passenger carriages permanently",
+        "C": "Generate traction power"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist developed the first successful practical method of pasteurisation?",
+      "answers": {
+        "A": "Louis Pasteur",
+        "B": "Joseph Lister",
+        "C": "Robert Hooke"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine organism is responsible for creating much of the calcium carbonate framework of coral reefs?",
+      "answers": {
+        "A": "Coral polyps",
+        "B": "Sea urchins",
+        "C": "Krill"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does systole refer to?",
+      "answers": {
+        "A": "Contraction of the heart chambers",
+        "B": "Relaxation of the heart chambers",
+        "C": "Filling of the lungs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical object has a surface with only one side and one boundary?",
+      "answers": {
+        "A": "Möbius strip",
+        "B": "Torus",
+        "C": "Klein bottle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the basic functional cell of the nervous system?",
+      "answers": {
+        "A": "Platelet",
+        "B": "Neuron",
+        "C": "Osteocyte"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Inca ruler is commonly associated with the construction of Machu Picchu?",
+      "answers": {
+        "A": "Pachacuti",
+        "B": "Atahualpa",
+        "C": "Manco Inca Yupanqui"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What process involves minerals gradually replacing the original material of a fossil?",
+      "answers": {
+        "A": "Permineralization",
+        "B": "Evaporation",
+        "C": "Erosion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: A group of flamingos is commonly called a ______.",
+      "answers": {
+        "A": "Parliament",
+        "B": "Flamboyance",
+        "C": "Murder"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which textile fiber is derived from a regenerated form of cellulose?",
+      "answers": {
+        "A": "Rayon",
+        "B": "Wool",
+        "C": "Silk"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bone is commonly known as the collarbone?",
+      "answers": {
+        "A": "Scapula",
+        "B": "Sternum",
+        "C": "Clavicle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of a computer performs most general-purpose processing?",
+      "answers": {
+        "A": "RAM",
+        "B": "CPU",
+        "C": "SSD"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mammal has the unusual ability to enter a state of torpor during extremely hot and dry conditions?",
+      "answers": {
+        "A": "Fat-tailed dwarf lemur",
+        "B": "African elephant",
+        "C": "Red kangaroo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a projecting structure supported by brackets or corbels and extending beyond a wall?",
+      "answers": {
+        "A": "Dome",
+        "B": "Oriel window",
+        "C": "Buttress"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which language is predominantly spoken in Ethiopia?",
+      "answers": {
+        "A": "Amharic",
+        "B": "Swahili",
+        "C": "Somali"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has blue blood because its oxygen-carrying pigment contains copper rather than iron?",
+      "answers": {
+        "A": "Dolphin",
+        "B": "Sea turtle",
+        "C": "Horseshoe crab"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical constant equal to the sum of the angles in a triangle on a Euclidean plane minus 180 degrees?",
+      "answers": {
+        "A": "Angular excess",
+        "B": "Curvature",
+        "C": "Torsion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the primary function of the tiny hair-like structures called cilia in the human respiratory tract?",
+      "answers": {
+        "A": "Move mucus and trapped particles towards the throat",
+        "B": "Produce oxygen for the bloodstream",
+        "C": "Absorb nutrients from inhaled air"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many chromosomes are normally found in a human gamete?",
+      "answers": {
+        "A": "46",
+        "B": "23 pairs",
+        "C": "23"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical operation that determines the area under a curve?",
+      "answers": {
+        "A": "Differentiation",
+        "B": "Factorisation",
+        "C": "Integration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mammal has the highest recorded jumping ability relative to its body size?",
+      "answers": {
+        "A": "Flea",
+        "B": "Kangaroo rat",
+        "C": "Jerboa"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which chess piece can move diagonally any number of unobstructed squares but cannot change its square colour?",
+      "answers": {
+        "A": "Bishop",
+        "B": "Queen",
+        "C": "Knight"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon of Neptune travels in a retrograde orbit?",
+      "answers": {
+        "A": "Proteus",
+        "B": "Nereid",
+        "C": "Triton"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientific field studies the interactions between organisms and their environment?",
+      "answers": {
+        "A": "Taxonomy",
+        "B": "Anatomy",
+        "C": "Ecology"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which author created the character Ebenezer Scrooge?",
+      "answers": {
+        "A": "Thomas Hardy",
+        "B": "Charles Dickens",
+        "C": "Oscar Wilde"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am an astronomical object so dense that a teaspoon of my material would weigh billions of tonnes. What am I?",
+      "answers": {
+        "A": "White dwarf",
+        "B": "Neutron star",
+        "C": "Red giant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who painted The Kiss, a famous work of the Vienna Secession?",
+      "answers": {
+        "A": "Egon Schiele",
+        "B": "Gustav Klimt",
+        "C": "Oskar Kokoschka"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European city is home to the historic Alhambra palace complex?",
+      "answers": {
+        "A": "Granada",
+        "B": "Seville",
+        "C": "Córdoba"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist proposed the three laws of motion that form the foundation of classical mechanics?",
+      "answers": {
+        "A": "Galileo Galilei",
+        "B": "James Clerk Maxwell",
+        "C": "Isaac Newton"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who composed the orchestral work The Planets, which includes the movement Mars, the Bringer of War?",
+      "answers": {
+        "A": "Edward Elgar",
+        "B": "Claude Debussy",
+        "C": "Gustav Holst"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician is credited with introducing the infinity symbol (∞) into mathematical notation in 1655?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "John Wallis",
+        "C": "Blaise Pascal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which atmospheric gas is sometimes investigated as a potential biosignature on an exoplanet?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Neon",
+        "C": "Argon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fish is famous for having a sword-like upper jaw?",
+      "answers": {
+        "A": "Swordfish",
+        "B": "Manta ray",
+        "C": "Sunfish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which glaciers carve U-shaped valleys?",
+      "answers": {
+        "A": "Deposition",
+        "B": "Glacial erosion",
+        "C": "Chemical weathering"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the process by which a liquid changes into a gas below its boiling point?",
+      "answers": {
+        "A": "Evaporation",
+        "B": "Condensation",
+        "C": "Freezing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which exoplanet detection technique uses gravitational lensing to reveal distant planets?",
+      "answers": {
+        "A": "Transit photometry",
+        "B": "Gravitational microlensing",
+        "C": "Radio interferometry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which element is responsible for the blue colour of many copper compounds?",
+      "answers": {
+        "A": "Copper",
+        "B": "Cobalt",
+        "C": "Nickel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation constructed the extensive road network known as the Qhapaq Ñan?",
+      "answers": {
+        "A": "Inca",
+        "B": "Aztec",
+        "C": "Maya"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which writing system was used by the ancient Maya civilisation?",
+      "answers": {
+        "A": "Cuneiform",
+        "B": "Phoenician alphabet",
+        "C": "Maya hieroglyphic script"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilization developed some of the earliest known forms of printing using carved wooden blocks?",
+      "answers": {
+        "A": "Ancient Greece",
+        "B": "China",
+        "C": "Ancient Egypt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature has a specialised organ called a siphon that helps it propel itself through water?",
+      "answers": {
+        "A": "Squid",
+        "B": "Starfish",
+        "C": "Sea urchin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical constant is represented by the symbol φ?",
+      "answers": {
+        "A": "Euler's number",
+        "B": "Golden ratio",
+        "C": "Apéry's constant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country was the first to introduce compulsory education for both boys and girls nationwide, in 1882?",
+      "answers": {
+        "A": "France",
+        "B": "Japan",
+        "C": "Germany"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the first woman to win a Nobel Prize in Physics?",
+      "answers": {
+        "A": "Lise Meitner",
+        "B": "Marie Curie",
+        "C": "Maria Goeppert Mayer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which sea creature is famous for producing pearls?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Sea cucumber",
+        "C": "Oyster"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the main purpose of the human epiglottis?",
+      "answers": {
+        "A": "To produce saliva",
+        "B": "To help prevent food entering the windpipe",
+        "C": "To regulate vocal cord tension"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which clouds are typically thin, wispy, and found at high altitudes?",
+      "answers": {
+        "A": "Cumulus",
+        "B": "Cirrus",
+        "C": "Stratus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What type of circulatory system do insects have?",
+      "answers": {
+        "A": "Closed circulatory system",
+        "B": "Open circulatory system",
+        "C": "Double circulatory system"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal represented the underworld or inner world in a common interpretation of Inca cosmology?",
+      "answers": {
+        "A": "Serpent",
+        "B": "Condor",
+        "C": "Puma"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style is characterised by massive walls, rounded arches and barrel vaults?",
+      "answers": {
+        "A": "Gothic",
+        "B": "Baroque",
+        "C": "Romanesque"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why does the boiling point of water decrease at high altitudes?",
+      "answers": {
+        "A": "The water contains less oxygen",
+        "B": "Atmospheric pressure is lower",
+        "C": "Gravity becomes stronger"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am a mathematical constant approximately equal to 1.618, frequently found in geometry and art. What am I?",
+      "answers": {
+        "A": "Euler's number",
+        "B": "The golden ratio",
+        "C": "Pi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European city hosted the first modern Olympic Games in 1896?",
+      "answers": {
+        "A": "Paris",
+        "B": "Athens",
+        "C": "London"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural structure was originally built to carry water into ancient Roman cities?",
+      "answers": {
+        "A": "Obelisk",
+        "B": "Aqueduct",
+        "C": "Amphitheatre"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation developed the monumental city of Mohenjo-daro?",
+      "answers": {
+        "A": "Indus Valley civilisation",
+        "B": "Mesopotamian civilisation",
+        "C": "Ancient Egyptian civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is singing without instrumental accompaniment called?",
+      "answers": {
+        "A": "A cappella",
+        "B": "Recitative",
+        "C": "Bel canto"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical paradox involves a hotel with infinitely many rooms that can still accommodate additional guests?",
+      "answers": {
+        "A": "Zeno's paradox",
+        "B": "Hilbert's paradox of the Grand Hotel",
+        "C": "Russell's paradox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous scientist was born in the town of Ulm in Germany in 1879?",
+      "answers": {
+        "A": "Max Planck",
+        "B": "Albert Einstein",
+        "C": "Werner Heisenberg"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the chemical formula for table salt?",
+      "answers": {
+        "A": "NaCl",
+        "B": "KCl",
+        "C": "CaCO3"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name for the conversion of a solid directly into a gas without passing through the liquid state?",
+      "answers": {
+        "A": "Condensation",
+        "B": "Sublimation",
+        "C": "Deposition"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "A person who speaks several languages fluently is commonly described by which term?",
+      "answers": {
+        "A": "Polyglot",
+        "B": "Philatelist",
+        "C": "Cartographer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure in Paris was originally built as a temporary exhibition entrance?",
+      "answers": {
+        "A": "Eiffel Tower",
+        "B": "Arc de Triomphe",
+        "C": "Louvre Pyramid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation used the cuneiform writing system?",
+      "answers": {
+        "A": "Sumerians",
+        "B": "Incas",
+        "C": "Minoans"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is pawn promotion?",
+      "answers": {
+        "A": "Changing a pawn into another piece upon reaching the final rank",
+        "B": "Moving a pawn backward",
+        "C": "Capturing two pieces with one pawn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main function of the eardrum?",
+      "answers": {
+        "A": "Producing earwax",
+        "B": "Controlling balance",
+        "C": "Vibrating in response to sound waves"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the legal document signed in 1215 that limited the powers of the English king?",
+      "answers": {
+        "A": "Magna Carta",
+        "B": "Petition of Right",
+        "C": "Bill of Rights"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has five pairs of gills and is capable of regenerating lost limbs?",
+      "answers": {
+        "A": "Starfish",
+        "B": "Seahorse",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which musician was nicknamed 'The Wolf'?",
+      "answers": {
+        "A": "Howlin' Wolf",
+        "B": "Sonny Boy Williamson",
+        "C": "Buddy Guy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the distance from a lens's optical center to its focal point called?",
+      "answers": {
+        "A": "Radius of curvature",
+        "B": "Optical diameter",
+        "C": "Focal length"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the phrase: The smallest unit of meaning in a language is called a ______.",
+      "answers": {
+        "A": "Phoneme",
+        "B": "Morpheme",
+        "C": "Syllable"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is used to measure the relative density of liquids?",
+      "answers": {
+        "A": "Caliper",
+        "B": "Manometer",
+        "C": "Hydrometer"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: A word borrowed from another language without translation is called a ______.",
+      "answers": {
+        "A": "Neologism",
+        "B": "Loanword",
+        "C": "Acronym"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of aircraft uses a rotating wing to generate lift?",
+      "answers": {
+        "A": "Glider",
+        "B": "Helicopter",
+        "C": "Jet aircraft"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mode of heat transfer involves bulk movement of a fluid?",
+      "answers": {
+        "A": "Radiation",
+        "B": "Conduction",
+        "C": "Convection"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic concept describing the total value of goods and services produced within a country?",
+      "answers": {
+        "A": "Gross domestic product",
+        "B": "Consumer price index",
+        "C": "Balance of trade"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The chemical symbol for potassium is ____.",
+      "answers": {
+        "A": "P",
+        "B": "K",
+        "C": "Pt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main source of energy driving Earth's weather?",
+      "answers": {
+        "A": "Earth's inner core",
+        "B": "The Moon",
+        "C": "The Sun"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which analytical technique can help archaeologists identify the elemental composition and possible geographical origin of Roman glass?",
+      "answers": {
+        "A": "Dendrochronology",
+        "B": "X-ray fluorescence spectroscopy",
+        "C": "Magnetic resonance imaging"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process in which rocks break down through exposure to the environment?",
+      "answers": {
+        "A": "Erosion",
+        "B": "Deposition",
+        "C": "Weathering"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which sea creature is known for changing its colour to camouflage?",
+      "answers": {
+        "A": "Seahorse",
+        "B": "Starfish",
+        "C": "Cuttlefish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Complete the phrase: In chess, a situation in which a player has no legal moves but is not in check is called ______.",
+      "answers": {
+        "A": "Castling",
+        "B": "Stalemate",
+        "C": "En passant"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation is credited with developing the earliest known form of concrete?",
+      "answers": {
+        "A": "Romans",
+        "B": "Ancient Egyptians",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How can common mycorrhizal networks influence plant competition?",
+      "answers": {
+        "A": "They eliminate all competition between plants",
+        "B": "They can alter resource availability and the competitive relationships between connected plants",
+        "C": "They prevent plants from growing near one another"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the primary role of a Roman consul during the Republic?",
+      "answers": {
+        "A": "Serving as one of the chief elected magistrates",
+        "B": "Managing provincial temples only",
+        "C": "Operating the imperial treasury"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician developed the famous incompleteness theorems published in 1931?",
+      "answers": {
+        "A": "Alan Turing",
+        "B": "Bertrand Russell",
+        "C": "Kurt Gödel"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the pigment that allows flamingos to develop their pink coloration?",
+      "answers": {
+        "A": "Carotenoids",
+        "B": "Melanin",
+        "C": "Porphyrins"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the traditional Hawaiian name for the method of surfing on a board?",
+      "answers": {
+        "A": "He'e nalu",
+        "B": "Hula",
+        "C": "Lei"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine mammal uses a long tusk that is actually an elongated tooth?",
+      "answers": {
+        "A": "Walrus",
+        "B": "Narwhal",
+        "C": "Manatee"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which branch of mathematics studies the properties and relationships of angles, lines and shapes?",
+      "answers": {
+        "A": "Calculus",
+        "B": "Geometry",
+        "C": "Statistics"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which reptile can detach its tail as a defense mechanism?",
+      "answers": {
+        "A": "Many lizards",
+        "B": "Crocodiles",
+        "C": "Tortoises"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What unusual shape are wombat droppings famously known to have?",
+      "answers": {
+        "A": "Cubes",
+        "B": "Spheres",
+        "C": "Pyramids"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is known for producing silk?",
+      "answers": {
+        "A": "Silkworm",
+        "B": "Earthworm",
+        "C": "Caterpillar hawk moth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which strait separates the island of Madagascar from mainland Africa?",
+      "answers": {
+        "A": "Mozambique Channel",
+        "B": "Bering Strait",
+        "C": "Strait of Malacca"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist first proposed the uncertainty principle?",
+      "answers": {
+        "A": "Werner Heisenberg",
+        "B": "Max Planck",
+        "C": "Niels Bohr"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a word that has opposite meanings depending on its context?",
+      "answers": {
+        "A": "Contronym",
+        "B": "Homophone",
+        "C": "Heteronym"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indian garment often worn with a blouse?",
+      "answers": {
+        "A": "Sari",
+        "B": "Kimono",
+        "C": "Hanbok"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is tubular reabsorption?",
+      "answers": {
+        "A": "Movement of blood into the kidney",
+        "B": "Movement of useful substances from tubular fluid back into the blood",
+        "C": "Movement of urine into the bladder"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural style is associated with Antoni Gaudí's Sagrada Família?",
+      "answers": {
+        "A": "Brutalism",
+        "B": "Catalan Modernisme",
+        "C": "Bauhaus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Chinese martial art commonly known as Tai Chi?",
+      "answers": {
+        "A": "Taijiquan",
+        "B": "Kung Fu",
+        "C": "Wing Chun"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

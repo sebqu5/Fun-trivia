@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the name of the Japanese island famous for its population of free-roaming deer?",
+      "answers": {
+        "A": "Hokkaido",
+        "B": "Miyajima",
+        "C": "Okinawa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known for having black and white stripes?",
+      "answers": {
+        "A": "Leopard",
+        "B": "Zebra",
+        "C": "Cheetah"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the architectural structure that supports a bridge from below using a triangular framework?",
+      "answers": {
+        "A": "Truss",
+        "B": "Arch",
+        "C": "Cantilever"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which food is made by fermenting milk with specific bacteria?",
+      "answers": {
+        "A": "Meringue",
+        "B": "Yoghurt",
+        "C": "Shortbread"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher wrote the work The Prince, a treatise on political power and statecraft?",
+      "answers": {
+        "A": "Niccolò Machiavelli",
+        "B": "Thomas Hobbes",
+        "C": "John Locke"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature allows a dome to rest on a square room?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Flying buttress",
+        "C": "Corbel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The scientific study of earthquakes and the propagation of seismic waves is called ____.",
+      "answers": {
+        "A": "Geodesy",
+        "B": "Seismology",
+        "C": "Petrology"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which plant is famous for producing the spice saffron from its flowers?",
+      "answers": {
+        "A": "Vanilla orchid",
+        "B": "Cinnamon tree",
+        "C": "Crocus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has a national postal service that famously delivers mail to remote settlements using reindeer in winter?",
+      "answers": {
+        "A": "Finland",
+        "B": "Norway",
+        "C": "Russia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mammal is capable of regenerating damaged heart tissue to a remarkable extent?",
+      "answers": {
+        "A": "Zebrafish",
+        "B": "Axolotl",
+        "C": "Starfish"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which food preservation method uses beneficial microorganisms to convert sugars into acids or alcohol?",
+      "answers": {
+        "A": "Dehydration",
+        "B": "Fermentation",
+        "C": "Pasteurisation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the mathematical method used to find the shortest route between nodes in a weighted network?",
+      "answers": {
+        "A": "Dijkstra's algorithm",
+        "B": "Euclidean algorithm",
+        "C": "Newton's method"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country first introduced the metric system as its national measurement system?",
+      "answers": {
+        "A": "France",
+        "B": "Germany",
+        "C": "Sweden"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which moon in the Solar System has active methane lakes on its surface?",
+      "answers": {
+        "A": "Europa",
+        "B": "Titan",
+        "C": "Ganymede"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous archaeological discovery was instrumental in deciphering Egyptian hieroglyphs?",
+      "answers": {
+        "A": "Rosetta Stone",
+        "B": "Dead Sea Scrolls",
+        "C": "Antikythera Mechanism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the minimum number of votes required for a legislative body to conduct official business?",
+      "answers": {
+        "A": "Quorum",
+        "B": "Mandate",
+        "C": "Veto"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What type of galaxy is the Milky Way?",
+      "answers": {
+        "A": "Elliptical galaxy",
+        "B": "Irregular galaxy",
+        "C": "Barred spiral galaxy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which muscle is primarily responsible for flexing the elbow?",
+      "answers": {
+        "A": "Triceps",
+        "B": "Biceps brachii",
+        "C": "Quadriceps"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "If a star is described as a red giant, what does this generally indicate about its evolutionary stage?",
+      "answers": {
+        "A": "It is a newly formed star",
+        "B": "It has expanded after exhausting hydrogen in its core",
+        "C": "It has collapsed into a neutron star"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which distant spherical region is thought to surround the Solar System and contain long-period comets?",
+      "answers": {
+        "A": "Kuiper Belt",
+        "B": "Oort Cloud",
+        "C": "Asteroid Belt"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which explorer completed the first expedition to circumnavigate the globe, although he died before it was completed?",
+      "answers": {
+        "A": "Francis Drake",
+        "B": "Ferdinand Magellan",
+        "C": "James Cook"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which traditional Korean fermented dish is primarily made from salted and seasoned vegetables?",
+      "answers": {
+        "A": "Kimchi",
+        "B": "Sashimi",
+        "C": "Ratatouille"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the Guggenheim Museum in New York, which opened in 1959?",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Philip Johnson",
+        "C": "Louis Kahn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is associated with the traditional dish moussaka?",
+      "answers": {
+        "A": "Turkey",
+        "B": "Lebanon",
+        "C": "Greece"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the economic term for a sustained increase in the general price level?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Inflation",
+        "C": "Stagnation"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which organisms are commonly studied in micropaleontology?",
+      "answers": {
+        "A": "Foraminifera",
+        "B": "Elephants",
+        "C": "Tyrannosaurs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are railway tracks laid with small gaps or expansion provisions in some traditional track designs?",
+      "answers": {
+        "A": "To accommodate thermal expansion of the rails",
+        "B": "To reduce the weight of trains",
+        "C": "To improve electrical conductivity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has blue blood because of a copper-based oxygen carrier?",
+      "answers": {
+        "A": "Horseshoe crab",
+        "B": "Great white shark",
+        "C": "Blue whale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which fermented food is traditionally made from soybeans using the fungus Rhizopus?",
+      "answers": {
+        "A": "Tempeh",
+        "B": "Miso",
+        "C": "Natto"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sport features the pommel horse and parallel bars?",
+      "answers": {
+        "A": "Fencing",
+        "B": "Diving",
+        "C": "Artistic gymnastics"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which scientist established the periodic law that underpins the modern periodic table?",
+      "answers": {
+        "A": "Antoine Lavoisier",
+        "B": "Dmitri Mendeleev",
+        "C": "John Dalton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The specialised cells responsible for producing antibodies are called ____ cells.",
+      "answers": {
+        "A": "Red blood",
+        "B": "Plasma",
+        "C": "Stem"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ocean current helps keep Western Europe warmer than other regions at similar latitudes?",
+      "answers": {
+        "A": "California Current",
+        "B": "Gulf Stream and its North Atlantic extension",
+        "C": "Peru Current"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who painted the famous work 'The Garden of Earthly Delights'?",
+      "answers": {
+        "A": "Hieronymus Bosch",
+        "B": "Pieter Bruegel the Elder",
+        "C": "Jan van Eyck"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the expression: In computing, the smallest unit of digital information is called a ______.",
+      "answers": {
+        "A": "Byte",
+        "B": "Bit",
+        "C": "Nibble"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who developed the first successful gasoline-powered automobile?",
+      "answers": {
+        "A": "Karl Benz",
+        "B": "Henry Ford",
+        "C": "Rudolf Diesel"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which blood vessels have walls only one cell thick to allow the exchange of substances with tissues?",
+      "answers": {
+        "A": "Capillaries",
+        "B": "Arteries",
+        "C": "Veins"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country introduced the concept of the modern public postal system under Emperor Augustus?",
+      "answers": {
+        "A": "Roman Empire",
+        "B": "Persian Empire",
+        "C": "Byzantine Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist developed the first successful method of blood transfusion using blood groups?",
+      "answers": {
+        "A": "Karl Landsteiner",
+        "B": "William Harvey",
+        "C": "Joseph Lister"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which process allows plants to convert atmospheric carbon dioxide into organic compounds using sunlight?",
+      "answers": {
+        "A": "Photosynthesis",
+        "B": "Fermentation",
+        "C": "Transpiration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is known for having a very large storm called the Great Dark Spot observed by Voyager 2?",
+      "answers": {
+        "A": "Neptune",
+        "B": "Mercury",
+        "C": "Earth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the archaeological site of Taxila?",
+      "answers": {
+        "A": "Pakistan",
+        "B": "Afghanistan",
+        "C": "India"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has rectangular pupils that help provide panoramic vision?",
+      "answers": {
+        "A": "Eagle",
+        "B": "Tiger",
+        "C": "Goat"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is famous for using tools to extract insects from tree bark?",
+      "answers": {
+        "A": "Woodpecker finch",
+        "B": "Peregrine falcon",
+        "C": "Barn owl"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which HTML element is used for the largest standard heading?",
+      "answers": {
+        "A": "<h6>",
+        "B": "<h1>",
+        "C": "<head>"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is traditionally associated with the invention of sushi?",
+      "answers": {
+        "A": "China",
+        "B": "South Korea",
+        "C": "Japan"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which is the largest island in the world that is not considered a continent?",
+      "answers": {
+        "A": "Borneo",
+        "B": "Greenland",
+        "C": "Madagascar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the lightest chemical element?",
+      "answers": {
+        "A": "Hydrogen",
+        "B": "Helium",
+        "C": "Lithium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Where does most reabsorption of filtered water and solutes occur in the nephron?",
+      "answers": {
+        "A": "Collecting duct",
+        "B": "Loop of Henle",
+        "C": "Proximal convoluted tubule"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the capital of Honduras?",
+      "answers": {
+        "A": "Tegucigalpa",
+        "B": "San Salvador",
+        "C": "Managua"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the world's largest cave chamber by volume, known as Hang Sơn Đoòng?",
+      "answers": {
+        "A": "Laos",
+        "B": "Vietnam",
+        "C": "Thailand"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What primarily causes large-scale wind to move from one region to another?",
+      "answers": {
+        "A": "Differences in air pressure",
+        "B": "Differences in ocean salinity alone",
+        "C": "The phases of the Moon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which spacecraft first landed humans on the Moon in 1969?",
+      "answers": {
+        "A": "Apollo 11",
+        "B": "Apollo 13",
+        "C": "Apollo 8"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African lake is famous for its enormous population of colourful cichlid fish?",
+      "answers": {
+        "A": "Lake Malawi",
+        "B": "Lake Victoria",
+        "C": "Lake Chad"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which law of 445 BCE permitted marriage between patricians and plebeians?",
+      "answers": {
+        "A": "Lex Hortensia",
+        "B": "Lex Canuleia",
+        "C": "Lex Aquilia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a half step in Western music?",
+      "answers": {
+        "A": "Two whole tones",
+        "B": "One semitone",
+        "C": "Three semitones"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spacecraft first successfully landed on an asteroid and returned samples to Earth?",
+      "answers": {
+        "A": "OSIRIS-REx",
+        "B": "Hayabusa",
+        "C": "Dawn"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the archaeological site of Great Zimbabwe?",
+      "answers": {
+        "A": "Zimbabwe",
+        "B": "Zambia",
+        "C": "Botswana"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Peruvian textile technique that uses knots in cords to record information?",
+      "answers": {
+        "A": "Quipu",
+        "B": "Batik",
+        "C": "Tapa"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a musical instrument with 47 strings and seven pedals. What am I?",
+      "answers": {
+        "A": "Concert harp",
+        "B": "Harpsichord",
+        "C": "Cimbalom"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure in Istanbul served as a Byzantine cathedral, an Ottoman mosque and later a museum?",
+      "answers": {
+        "A": "Blue Mosque",
+        "B": "Hagia Sophia",
+        "C": "Suleymaniye Mosque"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the imaginary line that divides Earth into Northern and Southern Hemispheres?",
+      "answers": {
+        "A": "Equator",
+        "B": "Prime Meridian",
+        "C": "Tropic of Cancer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which historical figure wrote the political treatise The Prince?",
+      "answers": {
+        "A": "Niccolò Machiavelli",
+        "B": "Thomas More",
+        "C": "Francis Bacon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mineral is commonly used in pencil cores?",
+      "answers": {
+        "A": "Talc",
+        "B": "Graphite",
+        "C": "Feldspar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bridge is famous for connecting Manhattan and Brooklyn?",
+      "answers": {
+        "A": "Golden Gate Bridge",
+        "B": "Brooklyn Bridge",
+        "C": "Charles Bridge"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal is known for having a pouch and laying eggs?",
+      "answers": {
+        "A": "Kangaroo",
+        "B": "Platypus",
+        "C": "Koala"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What cellular structure does the tardigrade Dsup protein associate with to help protect DNA?",
+      "answers": {
+        "A": "Mitochondrial membrane",
+        "B": "Chromatin",
+        "C": "Cell wall"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which playwright wrote Rosencrantz and Guildenstern Are Dead?",
+      "answers": {
+        "A": "Harold Pinter",
+        "B": "Tom Stoppard",
+        "C": "Samuel Beckett"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician is credited with introducing the modern notation for the square root symbol?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "Isaac Newton",
+        "C": "Christoph Rudolff"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What does the Japanese term Shinkansen commonly refer to?",
+      "answers": {
+        "A": "High-speed railway system",
+        "B": "Underground railway station",
+        "C": "Steam locomotive class"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a glaze?",
+      "answers": {
+        "A": "A tool for carving clay",
+        "B": "A glass-like coating fused to a ceramic surface",
+        "C": "A type of raw clay"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek astronomer developed an influential geocentric model of the universe?",
+      "answers": {
+        "A": "Aristarchus",
+        "B": "Claudius Ptolemy",
+        "C": "Eratosthenes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the first vertebra in the human spine, which supports the skull?",
+      "answers": {
+        "A": "Axis",
+        "B": "Sacrum",
+        "C": "Atlas"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which interval spans three semitones?",
+      "answers": {
+        "A": "Major third",
+        "B": "Perfect fourth",
+        "C": "Minor third"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which gas is released when baking soda reacts with vinegar?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Hydrogen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European capital city was historically known as Constantinople until 1930?",
+      "answers": {
+        "A": "Athens",
+        "B": "Istanbul",
+        "C": "Sofia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematical concept measures the number of independent cycles in a connected graph?",
+      "answers": {
+        "A": "Cyclomatic number",
+        "B": "Eigenvalue",
+        "C": "Determinant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Arrange these geological periods from oldest to youngest: Jurassic, Triassic and Cretaceous. Which order is correct?",
+      "answers": {
+        "A": "Jurassic, Triassic, Cretaceous",
+        "B": "Cretaceous, Jurassic, Triassic",
+        "C": "Triassic, Jurassic, Cretaceous"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why is steel reinforcement commonly placed in concrete?",
+      "answers": {
+        "A": "To make concrete transparent",
+        "B": "To provide greater resistance to tensile forces",
+        "C": "To eliminate the need for curing"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilisation used quipu devices to record numerical information?",
+      "answers": {
+        "A": "Maya",
+        "B": "Inca",
+        "C": "Phoenicians"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is traditionally associated with Indian classical percussion?",
+      "answers": {
+        "A": "Tabla",
+        "B": "Bodhrán",
+        "C": "Djembe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who developed the first mechanical computer design known as the Analytical Engine?",
+      "answers": {
+        "A": "Charles Babbage",
+        "B": "Alan Turing",
+        "C": "John von Neumann"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which type of resource is commonly considered a reference work?",
+      "answers": {
+        "A": "Encyclopedia",
+        "B": "Blank notebook",
+        "C": "Library chair"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is traditionally associated with the invention of the accordion?",
+      "answers": {
+        "A": "Italy",
+        "B": "Austria",
+        "C": "Spain"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which autonomic division generally promotes 'rest and digest' functions?",
+      "answers": {
+        "A": "Sympathetic division",
+        "B": "Parasympathetic division",
+        "C": "Somatic division"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which author wrote the novel The Handmaid's Tale?",
+      "answers": {
+        "A": "Margaret Atwood",
+        "B": "Ursula K. Le Guin",
+        "C": "Doris Lessing"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which physicist is associated with the thought experiment involving a cat that is simultaneously alive and dead?",
+      "answers": {
+        "A": "Erwin Schrödinger",
+        "B": "Max Planck",
+        "C": "Paul Dirac"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is known for having three hearts and blue blood?",
+      "answers": {
+        "A": "Octopus",
+        "B": "Sea turtle",
+        "C": "Manta ray"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which musical instrument is traditionally associated with the Scottish Highlands and uses a bag of air to maintain continuous sound?",
+      "answers": {
+        "A": "Uilleann pipes",
+        "B": "Great Highland bagpipe",
+        "C": "Shawm"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek mathematician is associated with the calculation of the circumference of Earth using shadows?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Eratosthenes",
+        "C": "Ptolemy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal has the longest migration route?",
+      "answers": {
+        "A": "Arctic fox",
+        "B": "Arctic tern",
+        "C": "Monarch butterfly"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which mathematician is associated with the famous unsolved conjecture concerning the distribution of prime numbers?",
+      "answers": {
+        "A": "Fermat",
+        "B": "Riemann",
+        "C": "Pascal"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country developed the traditional board game Go?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "India"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Fill in the blank: The branch of linguistics concerned with the meaning of words and sentences is called ______.",
+      "answers": {
+        "A": "Phonetics",
+        "B": "Semantics",
+        "C": "Syntax"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country introduced the world's first paper currency?",
+      "answers": {
+        "A": "China",
+        "B": "Italy",
+        "C": "India"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the highest recorded jumping ability relative to its body length?",
+      "answers": {
+        "A": "Kangaroo",
+        "B": "Flea",
+        "C": "Froghopper"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which amphibian is famous for its ability to regenerate lost limbs?",
+      "answers": {
+        "A": "Bullfrog",
+        "B": "Toad",
+        "C": "Axolotl"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet is known for having the largest known canyon in the Solar System?",
+      "answers": {
+        "A": "Mars",
+        "B": "Venus",
+        "C": "Mercury"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the boundary around a plant seed that protects the embryo and stored food?",
+      "answers": {
+        "A": "Seed coat",
+        "B": "Cotyledon",
+        "C": "Radicle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has the longest lifespan among vertebrates?",
+      "answers": {
+        "A": "Galápagos tortoise",
+        "B": "Greenland shark",
+        "C": "Bowhead whale"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

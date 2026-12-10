@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "What is the name of the ancient Roman technique of constructing buildings using a mixture of lime, water, and volcanic ash?",
+      "answers": {
+        "A": "Roman concrete",
+        "B": "Adobe",
+        "C": "Terrazzo"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which author created the fictional detective Inspector Maigret?",
+      "answers": {
+        "A": "Raymond Chandler",
+        "B": "Georges Simenon",
+        "C": "Ian Fleming"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European city contains the historic district of Alfama?",
+      "answers": {
+        "A": "Seville",
+        "B": "Naples",
+        "C": "Lisbon"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Why do mineral chimneys develop around many hydrothermal vents?",
+      "answers": {
+        "A": "Corals construct them over centuries",
+        "B": "Dissolved minerals precipitate when hot fluids mix with cold seawater",
+        "C": "Underwater earthquakes compress sediment into towers"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where light changes direction when passing from one medium into another?",
+      "answers": {
+        "A": "Reflection",
+        "B": "Refraction",
+        "C": "Interference"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the largest moon of Saturn?",
+      "answers": {
+        "A": "Titan",
+        "B": "Europa",
+        "C": "Phobos"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which publication by Wang Zhen described the organization and production of wooden movable type?",
+      "answers": {
+        "A": "The Book of Rites",
+        "B": "Nong Shu",
+        "C": "The Analects"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which book begins with the sentence 'Call me Ishmael'?",
+      "answers": {
+        "A": "Moby-Dick",
+        "B": "Treasure Island",
+        "C": "The Old Man and the Sea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is used to detect underwater objects using sound waves?",
+      "answers": {
+        "A": "Sonar",
+        "B": "Radar",
+        "C": "Lidar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A person who studies the origins and development of words is known as what?",
+      "answers": {
+        "A": "Etymologist",
+        "B": "Lexicographer",
+        "C": "Phonetician"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What adaptation allows lungfish to obtain oxygen from atmospheric air?",
+      "answers": {
+        "A": "A swim bladder functioning as a lung",
+        "B": "Specialized scales",
+        "C": "A larger lateral line"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does a metronome help a musician maintain?",
+      "answers": {
+        "A": "Pitch accuracy",
+        "B": "A steady tempo",
+        "C": "Volume consistency"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher wrote 'The Prince', a famous work on political power?",
+      "answers": {
+        "A": "Thomas Hobbes",
+        "B": "Niccolò Machiavelli",
+        "C": "Jean-Jacques Rousseau"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist is associated with the invention and popularisation of the drip painting technique?",
+      "answers": {
+        "A": "Mark Rothko",
+        "B": "Willem de Kooning",
+        "C": "Jackson Pollock"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the scale used to measure the intensity of tropical cyclones in the Atlantic and eastern Pacific?",
+      "answers": {
+        "A": "Saffir-Simpson scale",
+        "B": "Fujita scale",
+        "C": "Mercalli scale"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which certain plants release water vapour through tiny openings in their leaves?",
+      "answers": {
+        "A": "Germination",
+        "B": "Transpiration",
+        "C": "Respiration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Greek mathematician is credited with the method for approximating pi using polygons?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Archimedes",
+        "C": "Apollonius"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What causes auroras on Earth?",
+      "answers": {
+        "A": "Charged particles interacting with Earth's upper atmosphere",
+        "B": "Reflections from the oceans",
+        "C": "Volcanic gases reaching space"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Greek city-state was famous for its military society?",
+      "answers": {
+        "A": "Sparta",
+        "B": "Corinth",
+        "C": "Thebes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the largest axial tilt after Uranus?",
+      "answers": {
+        "A": "Venus",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which process returns water vapor from plant leaves to the atmosphere?",
+      "answers": {
+        "A": "Infiltration",
+        "B": "Condensation",
+        "C": "Transpiration"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who composed the famous Four Seasons concertos?",
+      "answers": {
+        "A": "Antonio Vivaldi",
+        "B": "Johann Sebastian Bach",
+        "C": "Wolfgang Amadeus Mozart"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: In the human digestive system, most nutrient absorption takes place in the ______.",
+      "answers": {
+        "A": "Small intestine",
+        "B": "Stomach",
+        "C": "Large intestine"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name for the fear of confined or enclosed spaces?",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Claustrophobia",
+        "C": "Acrophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which space mission first successfully returned samples from an asteroid to Earth?",
+      "answers": {
+        "A": "Hayabusa",
+        "B": "Rosetta",
+        "C": "Dawn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural feature is a projecting structure supported by brackets and extending beyond a wall?",
+      "answers": {
+        "A": "Pediment",
+        "B": "Pilaster",
+        "C": "Corbel"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which legendary hero defeated the Minotaur?",
+      "answers": {
+        "A": "Perseus",
+        "B": "Theseus",
+        "C": "Heracles"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which physicist formulated the laws of black-body radiation that helped initiate quantum theory?",
+      "answers": {
+        "A": "Max Planck",
+        "B": "Erwin Schrödinger",
+        "C": "Paul Dirac"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was an English mathematician whose 1852 work on map colouring helped inspire the four-colour theorem.",
+      "answers": {
+        "A": "Ada Lovelace",
+        "B": "Augustus De Morgan",
+        "C": "William Rowan Hamilton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "I am the only continent crossed by all lines of longitude. What am I?",
+      "answers": {
+        "A": "Asia",
+        "B": "Antarctica",
+        "C": "Africa"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which gas is essential for ordinary combustion?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Nitrogen",
+        "C": "Helium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the biological relationship in which both organisms benefit?",
+      "answers": {
+        "A": "Mutualism",
+        "B": "Parasitism",
+        "C": "Amensalism"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which disease was declared eradicated worldwide by the World Health Organization in 1980?",
+      "answers": {
+        "A": "Polio",
+        "B": "Smallpox",
+        "C": "Measles"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Japanese theatre form in which performers wear elaborate costumes and stylised makeup?",
+      "answers": {
+        "A": "Noh",
+        "B": "Bunraku",
+        "C": "Kabuki"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the statistical error that occurs when a sample does not represent the population?",
+      "answers": {
+        "A": "Sampling bias",
+        "B": "Rounding error",
+        "C": "Measurement precision"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which RNA is used to synthesise a protein?",
+      "answers": {
+        "A": "Replication",
+        "B": "Transcription",
+        "C": "Translation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the traditional Japanese theatre form characterised by elaborate costumes and stylised movements?",
+      "answers": {
+        "A": "Kabuki",
+        "B": "Noh",
+        "C": "Bunraku"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical paradox involves a hotel with infinitely many rooms that can accommodate additional guests even when full?",
+      "answers": {
+        "A": "Russell's paradox",
+        "B": "Hilbert's hotel paradox",
+        "C": "Zeno's paradox"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with developing the modern game of badminton?",
+      "answers": {
+        "A": "China",
+        "B": "England",
+        "C": "India"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient civilization is associated with the palace complex at Knossos?",
+      "answers": {
+        "A": "Minoans",
+        "B": "Sumerians",
+        "C": "Hittites"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea is shrinking dramatically because rivers feeding it were diverted for agricultural irrigation?",
+      "answers": {
+        "A": "Dead Sea",
+        "B": "Caspian Sea",
+        "C": "Aral Sea"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon in which light changes direction as it passes through a narrow opening or around an obstacle?",
+      "answers": {
+        "A": "Polarisation",
+        "B": "Diffraction",
+        "C": "Dispersion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where water droplets scatter sunlight into a spectrum of colours?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Polarisation",
+        "C": "Dispersion"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country contains the world's oldest known continuously inhabited city, often identified as Damascus?",
+      "answers": {
+        "A": "Lebanon",
+        "B": "Jordan",
+        "C": "Syria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a dike in volcanic geology?",
+      "answers": {
+        "A": "A surface lava lake",
+        "B": "A type of volcanic bomb",
+        "C": "A sheet of magma that cuts across existing rock layers"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which force keeps planets in orbit around the Sun?",
+      "answers": {
+        "A": "Magnetism",
+        "B": "Friction",
+        "C": "Gravity"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the scientific discipline that studies the ageing process?",
+      "answers": {
+        "A": "Gerontology",
+        "B": "Genealogy",
+        "C": "Epidemiology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am the mathematical term for a polygon with twelve sides. What am I?",
+      "answers": {
+        "A": "Decagon",
+        "B": "Dodecagon",
+        "C": "Hexagon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the movement of sediment along a coastline caused by waves approaching at an angle called?",
+      "answers": {
+        "A": "Longshore drift",
+        "B": "Upwelling",
+        "C": "Thermohaline circulation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the primary purpose of the ancient Inca road network?",
+      "answers": {
+        "A": "Connecting settlements and facilitating communication",
+        "B": "Transporting ocean-going ships",
+        "C": "Marking astronomical constellations"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which philosopher wrote the political work 'The Republic', featuring the allegory of the cave?",
+      "answers": {
+        "A": "Aristotle",
+        "B": "Socrates",
+        "C": "Plato"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the architectural structure used to support a dome?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Cornice",
+        "C": "Pilaster"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which valve controls blood flow from the left ventricle into the aorta?",
+      "answers": {
+        "A": "Mitral valve",
+        "B": "Pulmonary valve",
+        "C": "Aortic valve"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which a cell divides its cytoplasm after nuclear division?",
+      "answers": {
+        "A": "Cytokinesis",
+        "B": "Meiosis",
+        "C": "Apoptosis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Scottish instrument consisting of a set of pipes supplied with air from a bag?",
+      "answers": {
+        "A": "Hurdy-gurdy",
+        "B": "Bagpipes",
+        "C": "Shawm"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In a deck of playing cards, which king is traditionally depicted without a moustache?",
+      "answers": {
+        "A": "King of Hearts",
+        "B": "King of Diamonds",
+        "C": "King of Clubs"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which plants convert nitrogen gas into usable compounds?",
+      "answers": {
+        "A": "Nitrogen fixation",
+        "B": "Transpiration",
+        "C": "Photosynthesis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of a place-value positional number system using zero as a placeholder?",
+      "answers": {
+        "A": "The Babylonians",
+        "B": "The Romans",
+        "C": "The Phoenicians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "The Gregorian calendar replaced which earlier calendar in many countries?",
+      "answers": {
+        "A": "Islamic calendar",
+        "B": "Julian calendar",
+        "C": "Mayan calendar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese art of beautiful handwriting?",
+      "answers": {
+        "A": "Ikebana",
+        "B": "Origami",
+        "C": "Shodo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The fear of the number 13 is known as ______.",
+      "answers": {
+        "A": "Triskaidekaphobia",
+        "B": "Tetraphobia",
+        "C": "Arithmophobia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Shakespeare character is known for saying 'To be, or not to be'?",
+      "answers": {
+        "A": "Macbeth",
+        "B": "Hamlet",
+        "C": "Prospero"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who was the first person to circumnavigate the globe, although he did not survive the voyage?",
+      "answers": {
+        "A": "Vasco da Gama",
+        "B": "Ferdinand Magellan",
+        "C": "Christopher Columbus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer is associated with the musical technique known as musique concrète?",
+      "answers": {
+        "A": "Philip Glass",
+        "B": "Pierre Schaeffer",
+        "C": "John Cage"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country contains the Okavango Delta?",
+      "answers": {
+        "A": "Botswana",
+        "B": "Namibia",
+        "C": "Zambia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Greek unit of measurement equivalent to approximately 185 metres and used in navigation?",
+      "answers": {
+        "A": "Stadion",
+        "B": "Talent",
+        "C": "Drachma"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument measures the concentration of dissolved particles in a liquid through its freezing-point depression?",
+      "answers": {
+        "A": "Osmometer",
+        "B": "Calorimeter",
+        "C": "Spectrometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which amphibian group is characterized by a long tail in adults?",
+      "answers": {
+        "A": "Anurans",
+        "B": "Caecilians",
+        "C": "Salamanders"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for the angle between magnetic north and true north at a given location?",
+      "answers": {
+        "A": "Magnetic declination",
+        "B": "Magnetic inclination",
+        "C": "Latitude"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Greek letter commonly used to represent wavelength in physics?",
+      "answers": {
+        "A": "Lambda",
+        "B": "Sigma",
+        "C": "Omega"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which ocean would you find the Mariana Trench?",
+      "answers": {
+        "A": "Atlantic Ocean",
+        "B": "Pacific Ocean",
+        "C": "Indian Ocean"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist pioneered the technique known as pointillism?",
+      "answers": {
+        "A": "Georges Seurat",
+        "B": "Claude Monet",
+        "C": "Paul Cézanne"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Scottish garment worn as a knee-length skirt, often made from tartan fabric?",
+      "answers": {
+        "A": "Kilt",
+        "B": "Sporran",
+        "C": "Plaid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal has a tongue that can extend to a length greater than its own body?",
+      "answers": {
+        "A": "Chameleon",
+        "B": "Giant anteater",
+        "C": "Giraffe"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which large bone connects the hip to the knee?",
+      "answers": {
+        "A": "Tibia",
+        "B": "Femur",
+        "C": "Fibula"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which civilisation constructed the ancient city of Tenochtitlan?",
+      "answers": {
+        "A": "Aztec",
+        "B": "Olmec",
+        "C": "Zapotec"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the most widely used method for discovering exoplanets?",
+      "answers": {
+        "A": "Transit method",
+        "B": "Direct imaging",
+        "C": "Radio-wave detection"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which principle states that no two electrons in an atom can have identical values for all four quantum numbers?",
+      "answers": {
+        "A": "Pauli exclusion principle",
+        "B": "Heisenberg uncertainty principle",
+        "C": "Aufbau principle"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which plant group includes ferns?",
+      "answers": {
+        "A": "Bryophytes",
+        "B": "Pteridophytes",
+        "C": "Gymnosperms"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist sculpted David during the Renaissance?",
+      "answers": {
+        "A": "Michelangelo",
+        "B": "Donatello",
+        "C": "Bernini"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which composer created the orchestral work The Planets, with movements named after celestial bodies?",
+      "answers": {
+        "A": "Edward Elgar",
+        "B": "Gustav Holst",
+        "C": "Claude Debussy"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why are airplane cabin windows generally rounded rather than square?",
+      "answers": {
+        "A": "To reduce sunlight entering the cabin",
+        "B": "To reduce stress concentrations in the structure",
+        "C": "To improve the passengers' peripheral vision"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is the largest and lowest-pitched member of the standard violin family?",
+      "answers": {
+        "A": "Viola",
+        "B": "Cello",
+        "C": "Double bass"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Greek city-state is traditionally regarded as the birthplace of democracy?",
+      "answers": {
+        "A": "Athens",
+        "B": "Sparta",
+        "C": "Thebes"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which hormone is primarily responsible for stimulating the production of red blood cells?",
+      "answers": {
+        "A": "Insulin",
+        "B": "Thyroxine",
+        "C": "Erythropoietin"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet has the largest storm system in the Solar System known as the Great Red Spot?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Neptune",
+        "C": "Saturn"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which organ produces urea as part of nitrogen metabolism?",
+      "answers": {
+        "A": "Liver",
+        "B": "Kidney",
+        "C": "Spleen"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process in which bacteria convert atmospheric nitrogen into ammonia?",
+      "answers": {
+        "A": "Transpiration",
+        "B": "Photosynthesis",
+        "C": "Nitrogen fixation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which European capital is situated at the confluence of the Vltava and Berounka rivers?",
+      "answers": {
+        "A": "Prague",
+        "B": "Vienna",
+        "C": "Bratislava"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The fear of the number 13 is called ______.",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Triskaidekaphobia",
+        "C": "Trypophobia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which lake in Israel and Jordan is famous for its extremely high salinity?",
+      "answers": {
+        "A": "Dead Sea",
+        "B": "Sea of Galilee",
+        "C": "Lake Hula"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the first known large-scale urban drainage systems at Mohenjo-daro?",
+      "answers": {
+        "A": "Indus Valley Civilisation",
+        "B": "Ancient Egyptian Civilisation",
+        "C": "Minoan Civilisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is commonly released in large quantities by volcanoes?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Helium",
+        "C": "Water vapor"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which is the smallest ocean in the world?",
+      "answers": {
+        "A": "Arctic Ocean",
+        "B": "Indian Ocean",
+        "C": "Southern Ocean"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process plants use to lose water through their leaves?",
+      "answers": {
+        "A": "Respiration",
+        "B": "Transpiration",
+        "C": "Pollination"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which artist created the famous series of paintings known as The Haystacks?",
+      "answers": {
+        "A": "Claude Monet",
+        "B": "Camille Pissarro",
+        "C": "Alfred Sisley"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the brain is primarily responsible for regulating body temperature?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hippocampus",
+        "C": "Hypothalamus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which architectural feature allows the Pantheon in Rome to illuminate its interior naturally?",
+      "answers": {
+        "A": "A circular opening in its dome",
+        "B": "Glass panels in its floor",
+        "C": "A series of underground mirrors"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which molecule is the main pigment responsible for absorbing light during photosynthesis?",
+      "answers": {
+        "A": "Chlorophyll",
+        "B": "Keratin",
+        "C": "Haemoglobin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea is the saltiest major body of water commonly studied in oceanography?",
+      "answers": {
+        "A": "Baltic Sea",
+        "B": "Red Sea",
+        "C": "Dead Sea"
+      },
+      "correct_answer": "C"
+    }
+  ]
+}

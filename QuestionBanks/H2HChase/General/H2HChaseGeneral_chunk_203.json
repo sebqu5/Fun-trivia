@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which structure helps some owls locate prey using sound?",
+      "answers": {
+        "A": "Their asymmetrical ear openings",
+        "B": "Their tail feathers alone",
+        "C": "Their crop"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which pancreatic hormone raises blood glucose?",
+      "answers": {
+        "A": "Insulin",
+        "B": "Glucagon",
+        "C": "Somatostatin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument is traditionally associated with Indian classical music?",
+      "answers": {
+        "A": "Balalaika",
+        "B": "Sitar",
+        "C": "Accordion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which material is commonly used for window glass?",
+      "answers": {
+        "A": "Cast iron",
+        "B": "Carbon fiber",
+        "C": "Soda-lime glass"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient writing system used wedge-shaped marks pressed into clay tablets?",
+      "answers": {
+        "A": "Cuneiform",
+        "B": "Hieroglyphics",
+        "C": "Linear B"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird family includes crows, ravens, and jays?",
+      "answers": {
+        "A": "Accipitridae",
+        "B": "Corvidae",
+        "C": "Psittacidae"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer wrote the 'Trout Quintet'?",
+      "answers": {
+        "A": "Franz Schubert",
+        "B": "Robert Schumann",
+        "C": "Johannes Brahms"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for its elaborate courtship dance and decorative display feathers?",
+      "answers": {
+        "A": "Flamingo",
+        "B": "Bird of paradise",
+        "C": "Albatross"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is core-forming in ancient glass manufacture?",
+      "answers": {
+        "A": "Grinding glass into powder",
+        "B": "Building a vessel around a shaped temporary core",
+        "C": "Blowing molten glass into a wooden container"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which instrument typically has a circular body, a long neck, and a drum-like head?",
+      "answers": {
+        "A": "Banjo",
+        "B": "Mandolin",
+        "C": "Sitar"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the scale used to measure the hardness of minerals, with talc at 1 and diamond at 10?",
+      "answers": {
+        "A": "Richter scale",
+        "B": "Mohs scale",
+        "C": "Beaufort scale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who invented the first commercially successful mechanical typewriter?",
+      "answers": {
+        "A": "Alexander Graham Bell",
+        "B": "Samuel Morse",
+        "C": "Christopher Latham Sholes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient Roman structure is famous for its enormous unreinforced concrete dome?",
+      "answers": {
+        "A": "The Pantheon",
+        "B": "The Colosseum",
+        "C": "The Circus Maximus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element is the main constituent of natural gas?",
+      "answers": {
+        "A": "Ethane",
+        "B": "Methane",
+        "C": "Propane"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does relative humidity compare?",
+      "answers": {
+        "A": "Wind speed with air pressure",
+        "B": "Actual water vapor with the maximum possible at a given temperature",
+        "C": "Rainfall with annual snowfall"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the layer of connective tissue that surrounds an individual muscle fibre?",
+      "answers": {
+        "A": "Perimysium",
+        "B": "Endomysium",
+        "C": "Epimysium"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the ancient Greek vessel designed to transport large quantities of wine and olive oil?",
+      "answers": {
+        "A": "Trireme",
+        "B": "Amphora",
+        "C": "Galley"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural and artistic style followed the Renaissance and emphasized drama and movement?",
+      "answers": {
+        "A": "Baroque",
+        "B": "Gothic",
+        "C": "Romanesque"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element has the highest melting point of all pure metals?",
+      "answers": {
+        "A": "Iron",
+        "B": "Platinum",
+        "C": "Tungsten"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bacterial species commonly forms a symbiotic relationship with the Hawaiian bobtail squid?",
+      "answers": {
+        "A": "Escherichia coli",
+        "B": "Vibrio fischeri",
+        "C": "Streptococcus pneumoniae"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural innovation allowed Gothic cathedrals to have much larger windows than earlier Romanesque buildings?",
+      "answers": {
+        "A": "Flying buttresses",
+        "B": "Concrete domes",
+        "C": "Timber trusses"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which archaeological technique uses laser pulses from aircraft to reveal structures hidden beneath dense vegetation?",
+      "answers": {
+        "A": "LiDAR",
+        "B": "Radiocarbon dating",
+        "C": "Dendrochronology"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure is designed to transfer the weight of a dome onto a square base?",
+      "answers": {
+        "A": "Pendentive",
+        "B": "Lintel",
+        "C": "Flying buttress"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient counting device consisting of beads sliding along rods or wires?",
+      "answers": {
+        "A": "Astrolabe",
+        "B": "Abacus",
+        "C": "Odometer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which particle has a negative electric charge?",
+      "answers": {
+        "A": "Electron",
+        "B": "Proton",
+        "C": "Neutron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the point in a river where it begins?",
+      "answers": {
+        "A": "Estuary",
+        "B": "Source",
+        "C": "Delta"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which geological phenomenon creates naturally occurring columns of polygonal rock, such as those found at the Giant's Causeway?",
+      "answers": {
+        "A": "Columnar jointing",
+        "B": "Karst erosion",
+        "C": "Glacial abrasion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the inner ear converts mechanical vibrations into neural signals for hearing?",
+      "answers": {
+        "A": "Cochlea",
+        "B": "Pinna",
+        "C": "Eardrum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the brain is most closely associated with memory formation?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Amygdala",
+        "C": "Hippocampus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a poem's group of lines called?",
+      "answers": {
+        "A": "Chapter",
+        "B": "Stanza",
+        "C": "Paragraph"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the imaginary astronomical line along which the Sun appears to move across the sky throughout the year?",
+      "answers": {
+        "A": "Ecliptic",
+        "B": "Celestial meridian",
+        "C": "Prime vertical"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist discovered the circulation of blood through the human body, publishing his findings in 1628?",
+      "answers": {
+        "A": "William Harvey",
+        "B": "Andreas Vesalius",
+        "C": "Robert Hooke"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "The Oxford Electric Bell has been ringing almost continuously since which year?",
+      "answers": {
+        "A": "1840",
+        "B": "1876",
+        "C": "1901"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a legal system based primarily on judicial decisions and precedent?",
+      "answers": {
+        "A": "Common law",
+        "B": "Civil law",
+        "C": "Canon law"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematical branch studies the properties of shapes that remain unchanged under continuous deformation?",
+      "answers": {
+        "A": "Topology",
+        "B": "Algebra",
+        "C": "Trigonometry"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient Roman public square used for markets and civic activities?",
+      "answers": {
+        "A": "Forum",
+        "B": "Amphitheatre",
+        "C": "Basilica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country invented paper money during the medieval period?",
+      "answers": {
+        "A": "China",
+        "B": "India",
+        "C": "Greece"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the algorithm that finds the shortest path between nodes in a weighted graph with non-negative edge weights?",
+      "answers": {
+        "A": "Dijkstra's algorithm",
+        "B": "Quicksort",
+        "C": "Binary search"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which company introduced the first commercially successful handheld mobile phone?",
+      "answers": {
+        "A": "Nokia",
+        "B": "Motorola",
+        "C": "Ericsson"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the Great Red Spot on Jupiter?",
+      "answers": {
+        "A": "A massive storm",
+        "B": "A volcanic crater",
+        "C": "A mountain range"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country operates the world's largest single-dish radio telescope, FAST?",
+      "answers": {
+        "A": "China",
+        "B": "Australia",
+        "C": "United States"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which element was discovered in the mineral pitchblende by Marie and Pierre Curie?",
+      "answers": {
+        "A": "Polonium",
+        "B": "Radium",
+        "C": "Both polonium and radium"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country introduced the concept of the modern public postal service under Emperor Wu of Han?",
+      "answers": {
+        "A": "China",
+        "B": "Persia",
+        "C": "Greece"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which bird is famous for its elaborate courtship dance and colourful tail feathers?",
+      "answers": {
+        "A": "Flamingo",
+        "B": "Peacock",
+        "C": "Crane"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a word created by rearranging the letters of another word?",
+      "answers": {
+        "A": "Palindrome",
+        "B": "Anagram",
+        "C": "Acronym"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the international agreement that regulates trade in endangered species?",
+      "answers": {
+        "A": "Ramsar Convention",
+        "B": "Basel Convention",
+        "C": "CITES"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird is famous for using its exceptionally long tongue to extract insects from tree bark?",
+      "answers": {
+        "A": "Woodpecker",
+        "B": "Kingfisher",
+        "C": "Puffin"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is atmospheric pressure generally caused by?",
+      "answers": {
+        "A": "The weight of the air above a given area",
+        "B": "The speed of Earth's orbit",
+        "C": "The amount of sunlight reflected by clouds"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine animal is famous for its ability to change both colour and skin texture?",
+      "answers": {
+        "A": "Cuttlefish",
+        "B": "Dugong",
+        "C": "Manta ray"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the optical phenomenon in which light is split into its component colours?",
+      "answers": {
+        "A": "Dispersion",
+        "B": "Diffraction",
+        "C": "Polarisation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is an ebb current?",
+      "answers": {
+        "A": "A tidal current flowing generally away from shore or out of an estuary",
+        "B": "A current caused exclusively by wind",
+        "C": "A current flowing only around islands"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country invented the modern system of braille?",
+      "answers": {
+        "A": "France",
+        "B": "Germany",
+        "C": "United Kingdom"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the main ingredient in traditional gazpacho?",
+      "answers": {
+        "A": "Tomatoes",
+        "B": "Potatoes",
+        "C": "Carrots"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which traditional instrument from Australia is made from a hollowed tree trunk and produces a distinctive drone?",
+      "answers": {
+        "A": "Didgeridoo",
+        "B": "Balalaika",
+        "C": "Erhu"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which component removes contaminants from engine oil?",
+      "answers": {
+        "A": "Air filter",
+        "B": "Oil filter",
+        "C": "Spark plug"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the world's oldest continuously operating parliament?",
+      "answers": {
+        "A": "Iceland",
+        "B": "Norway",
+        "C": "Denmark"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the process by which bacteria divide into two cells?",
+      "answers": {
+        "A": "Budding",
+        "B": "Meiosis",
+        "C": "Binary fission"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city hosted the signing of the Treaty of Versailles in 1919?",
+      "answers": {
+        "A": "Berlin",
+        "B": "Versailles",
+        "C": "Vienna"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which board game was originally marketed in the United Kingdom under the name 'Lexiko' before becoming Scrabble?",
+      "answers": {
+        "A": "Scrabble",
+        "B": "Boggle",
+        "C": "Bananagrams"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which astronomical object produces regular pulses of electromagnetic radiation as it rotates?",
+      "answers": {
+        "A": "Red giant",
+        "B": "White dwarf",
+        "C": "Pulsar"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which tiny structures in the nasal passages help trap particles?",
+      "answers": {
+        "A": "Alveoli",
+        "B": "Villi",
+        "C": "Nasal hairs and mucus"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the imaginary line at 0° longitude?",
+      "answers": {
+        "A": "Equator",
+        "B": "Prime Meridian",
+        "C": "Tropic of Cancer"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the surgical procedure used to replace a damaged heart valve with an artificial or biological valve?",
+      "answers": {
+        "A": "Valve replacement",
+        "B": "Angioplasty",
+        "C": "Ablation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has a transparent body and can produce bioluminescent displays?",
+      "answers": {
+        "A": "Comb jelly",
+        "B": "Starfish",
+        "C": "Sea cucumber"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist is associated with the invention of the mobile, a type of kinetic sculpture?",
+      "answers": {
+        "A": "Alexander Calder",
+        "B": "Henry Moore",
+        "C": "Marcel Duchamp"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which scientist formulated the laws of planetary motion?",
+      "answers": {
+        "A": "Johannes Kepler",
+        "B": "Galileo Galilei",
+        "C": "Edwin Hubble"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country pioneered the development of the modern postal code system in 1941?",
+      "answers": {
+        "A": "Germany",
+        "B": "United Kingdom",
+        "C": "United States"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is famous for its blue colour caused partly by atmospheric methane?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Neptune",
+        "C": "Mercury"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a complete set of characters in a particular type design and size traditionally called?",
+      "answers": {
+        "A": "Font",
+        "B": "Paragraph",
+        "C": "Grid"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the historical trade network connecting the Mediterranean with East Asia through Central Asia?",
+      "answers": {
+        "A": "Hanseatic League",
+        "B": "Silk Road",
+        "C": "Trans-Saharan route"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Fill in the blank: The fear of being without one's mobile phone is commonly called ______.",
+      "answers": {
+        "A": "Agoraphobia",
+        "B": "Claustrophobia",
+        "C": "Nomophobia"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which type of root system is characterized by many similarly sized roots?",
+      "answers": {
+        "A": "Taproot system",
+        "B": "Fibrous root system",
+        "C": "Prop root system"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country has the ancient city of Bagan, famous for its thousands of temples?",
+      "answers": {
+        "A": "Myanmar",
+        "B": "Cambodia",
+        "C": "Laos"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which strait separates Europe from Africa at their closest point?",
+      "answers": {
+        "A": "Bosphorus",
+        "B": "Strait of Gibraltar",
+        "C": "Dardanelles"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which composer created the opera The Marriage of Figaro?",
+      "answers": {
+        "A": "Gioachino Rossini",
+        "B": "Wolfgang Amadeus Mozart",
+        "C": "Richard Wagner"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the scientific instrument used to measure the humidity of the air?",
+      "answers": {
+        "A": "Hygrometer",
+        "B": "Altimeter",
+        "C": "Calorimeter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country has the world's oldest continuously inhabited city, often identified as Damascus?",
+      "answers": {
+        "A": "Lebanon",
+        "B": "Syria",
+        "C": "Jordan"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which animal produces a powerful snapping sound using a specialised claw that creates a cavitation bubble?",
+      "answers": {
+        "A": "Mantis shrimp",
+        "B": "Pistol shrimp",
+        "C": "Lobster"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who is credited with promoting the architectural innovations at the Abbey of Saint-Denis?",
+      "answers": {
+        "A": "Leonardo da Vinci",
+        "B": "Filippo Brunelleschi",
+        "C": "Abbot Suger"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal possesses the largest wingspan of any living bird?",
+      "answers": {
+        "A": "Wandering albatross",
+        "B": "Andean condor",
+        "C": "California condor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the Spanish word for a small savoury dish or snack?",
+      "answers": {
+        "A": "Paella",
+        "B": "Tapa",
+        "C": "Gazpacho"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which European city is home to the famous Rijksmuseum?",
+      "answers": {
+        "A": "Brussels",
+        "B": "Amsterdam",
+        "C": "Copenhagen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process by which rocks break down over time?",
+      "answers": {
+        "A": "Deposition",
+        "B": "Erosion",
+        "C": "Weathering"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which empire constructed the extensive road system known as the Royal Road, linking Susa with Sardis?",
+      "answers": {
+        "A": "Persian Empire",
+        "B": "Mongol Empire",
+        "C": "Ottoman Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which nut is traditionally used to make marzipan?",
+      "answers": {
+        "A": "Almond",
+        "B": "Hazelnut",
+        "C": "Pistachio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "I am a scale used to measure the hardness of minerals by comparing their resistance to scratching. What am I?",
+      "answers": {
+        "A": "Richter scale",
+        "B": "Mohs scale",
+        "C": "Beaufort scale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who composed the opera Madame Butterfly?",
+      "answers": {
+        "A": "Giuseppe Verdi",
+        "B": "Georges Bizet",
+        "C": "Giacomo Puccini"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which empire constructed the extensive road system known as the Royal Road, connecting Sardis with Susa?",
+      "answers": {
+        "A": "Persian Empire",
+        "B": "Roman Empire",
+        "C": "Mongol Empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which grain is traditionally used to make risotto?",
+      "answers": {
+        "A": "Arborio rice",
+        "B": "Bulgur wheat",
+        "C": "Pearl barley"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What material is traditionally used to make Venetian glass?",
+      "answers": {
+        "A": "Lead crystal",
+        "B": "Soda-lime glass",
+        "C": "Borosilicate"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of organism is most likely to have the highest concentration of a biomagnifying pollutant?",
+      "answers": {
+        "A": "Apex predator",
+        "B": "Primary producer",
+        "C": "Decomposer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which naturally occurring substance is used as the reference mineral with a hardness of 10 on the Mohs scale?",
+      "answers": {
+        "A": "Corundum",
+        "B": "Quartz",
+        "C": "Diamond"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What term refers to the strong winds or typhoons traditionally credited with helping defeat the Mongol fleets?",
+      "answers": {
+        "A": "Kamikaze",
+        "B": "Shogun",
+        "C": "Bushido"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which programming language was originally developed by Guido van Rossum?",
+      "answers": {
+        "A": "Python",
+        "B": "Ruby",
+        "C": "Java"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many players are on a football (soccer) team on the pitch?",
+      "answers": {
+        "A": "9",
+        "B": "10",
+        "C": "11"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is Bluetooth primarily designed for?",
+      "answers": {
+        "A": "Short-range wireless communication",
+        "B": "Long-distance satellite navigation",
+        "C": "Generating household electricity"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the longest-running science fiction television series in history?",
+      "answers": {
+        "A": "Doctor Who",
+        "B": "Star Trek",
+        "C": "The Twilight Zone"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the largest axial tilt relative to its orbital plane?",
+      "answers": {
+        "A": "Uranus",
+        "B": "Venus",
+        "C": "Neptune"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the architect of the famous Fallingwater house, built over a waterfall in Pennsylvania.",
+      "answers": {
+        "A": "Frank Lloyd Wright",
+        "B": "Ludwig Mies van der Rohe",
+        "C": "Le Corbusier"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural style is associated with the Hagia Sophia's original sixth-century construction?",
+      "answers": {
+        "A": "Gothic",
+        "B": "Byzantine",
+        "C": "Romanesque"
+      },
+      "correct_answer": "B"
+    }
+  ]
+}

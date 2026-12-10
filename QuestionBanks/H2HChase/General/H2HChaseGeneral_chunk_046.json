@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which country developed the first successful mechanical television system?",
+      "answers": {
+        "A": "Scotland",
+        "B": "Germany",
+        "C": "United States"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The point on Earth's surface directly above an earthquake's focus is called the ______.",
+      "answers": {
+        "A": "Epicentre",
+        "B": "Hypocentre",
+        "C": "Fault line"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which mathematician is credited with introducing the symbol for infinity (∞) in mathematics?",
+      "answers": {
+        "A": "Leonhard Euler",
+        "B": "John Wallis",
+        "C": "Isaac Newton"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the device used to measure the altitude of an aircraft?",
+      "answers": {
+        "A": "Altimeter",
+        "B": "Gyroscope",
+        "C": "Tachometer"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does sonar primarily use to detect underwater objects or measure depth?",
+      "answers": {
+        "A": "Sound waves",
+        "B": "Visible light",
+        "C": "Radioactive particles"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does the term 'decibel' measure?",
+      "answers": {
+        "A": "Electrical resistance",
+        "B": "Sound intensity level",
+        "C": "Frequency of vibration"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What phenomenon makes cold air feel colder because of wind?",
+      "answers": {
+        "A": "Heat index",
+        "B": "Wind chill",
+        "C": "Thermal inversion"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chemical element is the primary constituent of natural diamonds?",
+      "answers": {
+        "A": "Carbon",
+        "B": "Silicon",
+        "C": "Boron"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What effect does aldosterone generally have on the kidney?",
+      "answers": {
+        "A": "It promotes sodium reabsorption and potassium secretion",
+        "B": "It prevents all water reabsorption",
+        "C": "It increases glucose filtration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese theatre form traditionally featuring elaborate costumes, stylised movement and male performers in all roles?",
+      "answers": {
+        "A": "Noh",
+        "B": "Kabuki",
+        "C": "Bunraku"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a loop used for in programming?",
+      "answers": {
+        "A": "Encrypting a hard drive",
+        "B": "Installing an operating system",
+        "C": "Repeating a block of instructions"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which language was used to write the original text of the Rosetta Stone's decree alongside Egyptian scripts?",
+      "answers": {
+        "A": "Latin",
+        "B": "Ancient Greek",
+        "C": "Aramaic"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which bird has nostrils located near the tip of its long bill and uses its bill to probe muddy ground?",
+      "answers": {
+        "A": "Long-billed curlew",
+        "B": "Peregrine falcon",
+        "C": "Common kingfisher"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A person who studies flags and their symbolism is known as what?",
+      "answers": {
+        "A": "Heraldist",
+        "B": "Cartographer",
+        "C": "Vexillologist"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the condition in which the body's immune system attacks its own healthy tissues?",
+      "answers": {
+        "A": "Autoimmune disease",
+        "B": "Immunodeficiency",
+        "C": "Allergic reaction"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the ancient trade network connecting the Mediterranean with regions of Asia and Africa through the exchange of spices?",
+      "answers": {
+        "A": "Spice Route",
+        "B": "Amber Road",
+        "C": "Inca Trail"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a plant embryo develops into the first root during germination?",
+      "answers": {
+        "A": "Plumule",
+        "B": "Radicle",
+        "C": "Cotyledon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which blood group is the universal recipient for red blood cell transfusions?",
+      "answers": {
+        "A": "O negative",
+        "B": "AB positive",
+        "C": "A positive"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In traditional printing, what does the abbreviation 'DPI' stand for?",
+      "answers": {
+        "A": "Dots Per Inch",
+        "B": "Digital Print Index",
+        "C": "Density Per Image"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In human genetics, which chromosome pair typically determines biological sex?",
+      "answers": {
+        "A": "Chromosomes 1 and 2",
+        "B": "Chromosomes 21 and 22",
+        "C": "The 23rd chromosome pair"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which artist created the ceiling frescoes of the Sistine Chapel?",
+      "answers": {
+        "A": "Michelangelo",
+        "B": "Leonardo da Vinci",
+        "C": "Caravaggio"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which African lake is the world's largest tropical lake by surface area?",
+      "answers": {
+        "A": "Lake Tanganyika",
+        "B": "Lake Malawi",
+        "C": "Lake Victoria"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous bridge connects Manhattan and Brooklyn?",
+      "answers": {
+        "A": "Golden Gate Bridge",
+        "B": "Tower Bridge",
+        "C": "Brooklyn Bridge"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which tree produces the fruit known as a cashew apple?",
+      "answers": {
+        "A": "Almond tree",
+        "B": "Cashew tree",
+        "C": "Pistachio tree"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the primary function of the human body's hypothalamus?",
+      "answers": {
+        "A": "Regulating internal processes such as temperature and hunger",
+        "B": "Producing red blood cells",
+        "C": "Filtering toxins from the blood"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I developed the first successful smallpox vaccine in 1796.",
+      "answers": {
+        "A": "Louis Pasteur",
+        "B": "Edward Jenner",
+        "C": "Alexander Fleming"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which type of organism may be attracted to glowing mushrooms and potentially assist in fungal spore dispersal?",
+      "answers": {
+        "A": "Deep-sea whales",
+        "B": "Freshwater crocodiles",
+        "C": "Nocturnal insects"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which famous fossil site in Tanzania has yielded important early hominin discoveries?",
+      "answers": {
+        "A": "Olduvai Gorge",
+        "B": "Yellowstone",
+        "C": "Grand Canyon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for the speed or pace of a piece of music?",
+      "answers": {
+        "A": "Tempo",
+        "B": "Timbre",
+        "C": "Harmony"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous fashion designer created the New Look collection in 1947?",
+      "answers": {
+        "A": "Yves Saint Laurent",
+        "B": "Coco Chanel",
+        "C": "Christian Dior"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the economic indicator that measures the average change in prices paid by consumers?",
+      "answers": {
+        "A": "Consumer Price Index",
+        "B": "Gross Domestic Product",
+        "C": "Producer Price Index"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous structure was built by the Nabataeans and carved directly into sandstone cliffs?",
+      "answers": {
+        "A": "Colosseum",
+        "B": "Petra",
+        "C": "Parthenon"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which spice is obtained from the dried seeds of the cumin plant?",
+      "answers": {
+        "A": "Coriander",
+        "B": "Cumin",
+        "C": "Caraway"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the medical imaging technique that uses strong magnetic fields and radio waves?",
+      "answers": {
+        "A": "Computed tomography",
+        "B": "Magnetic resonance imaging",
+        "C": "Ultrasonography"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the official language of Austria?",
+      "answers": {
+        "A": "Hungarian",
+        "B": "German",
+        "C": "French"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I wrote the novel 'One Hundred Years of Solitude', which helped popularise magical realism.",
+      "answers": {
+        "A": "Jorge Luis Borges",
+        "B": "Gabriel García Márquez",
+        "C": "Pablo Neruda"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which living bird has the largest wingspan?",
+      "answers": {
+        "A": "Wandering albatross",
+        "B": "Andean condor",
+        "C": "Dalmatian pelican"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is known for its ability to leap long distances and is native to Australia?",
+      "answers": {
+        "A": "Kangaroo",
+        "B": "Wombat",
+        "C": "Tasmanian devil"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of the human brain controls breathing and heart rate?",
+      "answers": {
+        "A": "Cerebellum",
+        "B": "Hippocampus",
+        "C": "Medulla oblongata"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the natural phenomenon in which the Earth's magnetic field is temporarily disturbed by solar activity?",
+      "answers": {
+        "A": "Solar eclipse",
+        "B": "Aurora",
+        "C": "Geomagnetic storm"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon in which an organism benefits while its host is harmed?",
+      "answers": {
+        "A": "Mutualism",
+        "B": "Parasitism",
+        "C": "Commensalism"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which philosopher wrote the political work Leviathan?",
+      "answers": {
+        "A": "Thomas Hobbes",
+        "B": "John Stuart Mill",
+        "C": "Jean-Jacques Rousseau"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In chess, what is the special move in which a king and rook move simultaneously?",
+      "answers": {
+        "A": "Castling",
+        "B": "En passant",
+        "C": "Promotion"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous ship was the first to transmit the distress signal CQD and later SOS during its sinking in 1912?",
+      "answers": {
+        "A": "Titanic",
+        "B": "Lusitania",
+        "C": "Britannic"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the specialised structure that allows a Venus flytrap to detect prey?",
+      "answers": {
+        "A": "Trigger hairs",
+        "B": "Root nodules",
+        "C": "Stomata"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who am I? I was the ancient Greek physician traditionally associated with the oath still bearing my name.",
+      "answers": {
+        "A": "Galen",
+        "B": "Aristotle",
+        "C": "Hippocrates"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is the birthplace of the modern art movement known as Cubism?",
+      "answers": {
+        "A": "France",
+        "B": "Italy",
+        "C": "Spain"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the only sea without a land coastline?",
+      "answers": {
+        "A": "Coral Sea",
+        "B": "Sargasso Sea",
+        "C": "Arabian Sea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is a tide with a smaller difference between high and low water called?",
+      "answers": {
+        "A": "Spring tide",
+        "B": "Neap tide",
+        "C": "King tide"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which architectural feature allows the Pantheon's enormous concrete dome to remain standing while reducing its weight towards the top?",
+      "answers": {
+        "A": "A network of iron suspension cables",
+        "B": "Coffered recesses and progressively lighter concrete",
+        "C": "A central granite support pillar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of the eye controls the amount of light entering by changing the pupil's size?",
+      "answers": {
+        "A": "Cornea",
+        "B": "Retina",
+        "C": "Iris"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which planet was the target of the Soviet Venera missions?",
+      "answers": {
+        "A": "Mars",
+        "B": "Venus",
+        "C": "Jupiter"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which board game was originally developed in the Soviet Union in 1984 by Alexey Pajitnov?",
+      "answers": {
+        "A": "Minesweeper",
+        "B": "Tetris",
+        "C": "Chessmaster"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which ancient Mediterranean vessel was primarily powered by oars?",
+      "answers": {
+        "A": "Clipper",
+        "B": "Galley",
+        "C": "Schooner"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the only mammalian group capable of true sustained flight?",
+      "answers": {
+        "A": "Flying squirrels",
+        "B": "Bats",
+        "C": "Sugar gliders"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many sides does a nonagon have?",
+      "answers": {
+        "A": "Eight",
+        "B": "Nine",
+        "C": "Ten"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the mathematical name for a number equal to the sum of its proper divisors?",
+      "answers": {
+        "A": "Prime number",
+        "B": "Fibonacci number",
+        "C": "Perfect number"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon in which light changes direction as it passes between materials?",
+      "answers": {
+        "A": "Reflection",
+        "B": "Refraction",
+        "C": "Diffraction"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the optical phenomenon that produces a rainbow?",
+      "answers": {
+        "A": "Refraction, dispersion and internal reflection",
+        "B": "Diffraction and polarisation",
+        "C": "Absorption and fluorescence"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is absurdist theatre particularly associated with?",
+      "answers": {
+        "A": "Strict historical reconstruction",
+        "B": "Traditional heroic epics",
+        "C": "Themes of meaninglessness, uncertainty, and the absurd"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which composer wrote the famous piano cycle Children's Corner?",
+      "answers": {
+        "A": "Claude Debussy",
+        "B": "Frédéric Chopin",
+        "C": "Robert Schumann"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which vitamin is essential for the absorption of calcium and phosphorus?",
+      "answers": {
+        "A": "Vitamin D",
+        "B": "Vitamin C",
+        "C": "Vitamin K"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet is home to the largest volcano in the solar system, Olympus Mons?",
+      "answers": {
+        "A": "Venus",
+        "B": "Mars",
+        "C": "Mercury"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who am I? I was an English mathematician whose 17th-century work on probability included correspondence with Pierre de Fermat.",
+      "answers": {
+        "A": "Blaise Pascal",
+        "B": "Isaac Newton",
+        "C": "John Wallis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What happens to a star's core temperature as gravitational contraction proceeds during formation?",
+      "answers": {
+        "A": "It generally increases",
+        "B": "It always decreases",
+        "C": "It remains exactly constant"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In Greek mythology, who was condemned to hold up the sky?",
+      "answers": {
+        "A": "Prometheus",
+        "B": "Atlas",
+        "C": "Sisyphus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which chemical element is responsible for the bright green colour of many fireworks?",
+      "answers": {
+        "A": "Barium",
+        "B": "Strontium",
+        "C": "Sodium"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which animal is known to use echolocation to navigate and locate prey?",
+      "answers": {
+        "A": "Fruit bat",
+        "B": "Dolphin",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country's flag has a blue field with a yellow map of the country?",
+      "answers": {
+        "A": "Kosovo",
+        "B": "Cyprus",
+        "C": "Bosnia and Herzegovina"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which traveler is traditionally associated with bringing European accounts of Yuan China to a wide Western audience?",
+      "answers": {
+        "A": "Marco Polo",
+        "B": "Ibn Battuta",
+        "C": "Ferdinand Magellan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country contains the ancient city of Dholavira, associated with the Indus Valley civilisation?",
+      "answers": {
+        "A": "India",
+        "B": "Pakistan",
+        "C": "Afghanistan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indonesian textile technique using wax-resist dyeing?",
+      "answers": {
+        "A": "Batik",
+        "B": "Ikat",
+        "C": "Songket"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the economic principle describing how people respond to incentives?",
+      "answers": {
+        "A": "Behavioural economics",
+        "B": "Law of diminishing returns",
+        "C": "Comparative advantage"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are excavation plans and section drawings important?",
+      "answers": {
+        "A": "They replace all written records",
+        "B": "They provide spatial and stratigraphic documentation",
+        "C": "They determine the market value of artifacts"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which desert is located in western China?",
+      "answers": {
+        "A": "Sahara",
+        "B": "Taklamakan",
+        "C": "Sonoran"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the structure that connects two nerve cells and allows signals to pass between them?",
+      "answers": {
+        "A": "Axon",
+        "B": "Synapse",
+        "C": "Dendrite"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What microorganism is primarily responsible for alcoholic fermentation in bread and beer?",
+      "answers": {
+        "A": "Yeast",
+        "B": "Mold",
+        "C": "Algae"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which car manufacturer produced the famous 2CV?",
+      "answers": {
+        "A": "Citroën",
+        "B": "Renault",
+        "C": "Peugeot"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artist sculpted the Renaissance masterpiece David, completed in 1504?",
+      "answers": {
+        "A": "Donatello",
+        "B": "Bernini",
+        "C": "Michelangelo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is an operating system?",
+      "answers": {
+        "A": "Software that manages computer hardware and provides services for applications",
+        "B": "A type of computer processor",
+        "C": "A network cable standard"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What does an ellipsoid represent in geodesy?",
+      "answers": {
+        "A": "A mathematical approximation of Earth's shape",
+        "B": "A type of seismic wave",
+        "C": "A layer of Earth's atmosphere"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "A person who studies flags is known as what?",
+      "answers": {
+        "A": "Heraldist",
+        "B": "Vexillologist",
+        "C": "Numismatist"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the term mappa mundi mean?",
+      "answers": {
+        "A": "Sailing compass",
+        "B": "Maritime instrument",
+        "C": "Map of the world"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which mathematician is famous for the theorem about right-angled triangles?",
+      "answers": {
+        "A": "Euclid",
+        "B": "Archimedes",
+        "C": "Pythagoras"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which material was traditionally used to make the earliest known Venetian mirrors?",
+      "answers": {
+        "A": "Polished bronze",
+        "B": "Glass with a reflective metal backing",
+        "C": "Silver-coated wood"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the bone commonly known as the kneecap?",
+      "answers": {
+        "A": "Fibula",
+        "B": "Tibia",
+        "C": "Patella"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which ancient civilisation developed the monumental temple complex of Angkor Wat?",
+      "answers": {
+        "A": "Khmer Empire",
+        "B": "Srivijaya Empire",
+        "C": "Pagan Kingdom"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why are the Dead Sea's waters exceptionally salty compared with most oceans?",
+      "answers": {
+        "A": "It receives unusually salty seawater from the Mediterranean",
+        "B": "High evaporation and the lack of an outlet concentrate dissolved salts",
+        "C": "Its water contains large quantities of volcanic ash"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the phenomenon where an animal's body temperature changes with its surrounding environment?",
+      "answers": {
+        "A": "Endothermy",
+        "B": "Homeothermy",
+        "C": "Ectothermy"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal uses electroreception to detect electrical signals produced by other organisms?",
+      "answers": {
+        "A": "Platypus",
+        "B": "Red panda",
+        "C": "Meerkat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which planet has the most prominent rings?",
+      "answers": {
+        "A": "Jupiter",
+        "B": "Uranus",
+        "C": "Saturn"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which African country was historically known as the Gold Coast before independence in 1957?",
+      "answers": {
+        "A": "Nigeria",
+        "B": "Ghana",
+        "C": "Sierra Leone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What does the term 'amphibious' literally describe in biology?",
+      "answers": {
+        "A": "Living both on land and in water",
+        "B": "Living exclusively underground",
+        "C": "Being active only at night"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is binocular vision?",
+      "answers": {
+        "A": "Vision using only one eye",
+        "B": "Vision limited to bright light",
+        "C": "Vision using information from both eyes"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the collective noun commonly used for a group of flamingos?",
+      "answers": {
+        "A": "A parliament",
+        "B": "A murder",
+        "C": "A flamboyance"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a variety of language chosen according to a particular social situation or level of formality called?",
+      "answers": {
+        "A": "Register",
+        "B": "Phoneme",
+        "C": "Morpheme"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In which year did the first email message get sent between two computers on ARPANET?",
+      "answers": {
+        "A": "1969",
+        "B": "1971",
+        "C": "1983"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which language uses the Cyrillic alphabet and is the official language of Bulgaria?",
+      "answers": {
+        "A": "Romanian",
+        "B": "Hungarian",
+        "C": "Bulgarian"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is capable of producing a defensive ink cloud to confuse predators?",
+      "answers": {
+        "A": "Sea cucumber",
+        "B": "Nautilus",
+        "C": "Squid"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the term for the ability of certain organisms to produce light through chemical reactions?",
+      "answers": {
+        "A": "Bioluminescence",
+        "B": "Fluorescence",
+        "C": "Phosphorescence"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}

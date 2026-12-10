@@ -1,0 +1,904 @@
+{
+  "questions": [
+    {
+      "question": "Which Japanese warrior class served feudal lords?",
+      "answers": {
+        "A": "Samurai",
+        "B": "Peasants",
+        "C": "Merchants"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which city is home to the famous Eiffel Tower?",
+      "answers": {
+        "A": "Rome",
+        "B": "Paris",
+        "C": "Vienna"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Swedish scientist is widely regarded as the father of modern biological classification?",
+      "answers": {
+        "A": "Charles Darwin",
+        "B": "Carl Linnaeus",
+        "C": "Gregor Mendel"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which device converts printed documents into digital images?",
+      "answers": {
+        "A": "Projector",
+        "B": "Router",
+        "C": "Scanner"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The study of ancient human languages through written records is called ____.",
+      "answers": {
+        "A": "Anthropology",
+        "B": "Archaeometry",
+        "C": "Historical linguistics"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country is famous for the ancient Inca city of Machu Picchu?",
+      "answers": {
+        "A": "Peru",
+        "B": "Mexico",
+        "C": "Chile"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sea creature has a skeleton made primarily of calcium carbonate and belongs to the phylum Cnidaria?",
+      "answers": {
+        "A": "Sea cucumber",
+        "B": "Sea urchin",
+        "C": "Stony coral"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which bird species is known for having the largest wingspan of any living bird?",
+      "answers": {
+        "A": "Wandering albatross",
+        "B": "Andean condor",
+        "C": "Dalmatian pelican"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the fictional school attended by Harry Potter?",
+      "answers": {
+        "A": "Beauxbatons",
+        "B": "Durmstrang",
+        "C": "Hogwarts"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who was the Carthaginian general famous for crossing the Alps with elephants?",
+      "answers": {
+        "A": "Scipio Africanus",
+        "B": "Julius Caesar",
+        "C": "Hannibal"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What type of pasta is shaped like small rice grains?",
+      "answers": {
+        "A": "Orzo",
+        "B": "Rigatoni",
+        "C": "Fusilli"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is a group of flamingos commonly called?",
+      "answers": {
+        "A": "A parliament",
+        "B": "A colony",
+        "C": "A flamboyance"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which element is primarily responsible for the blue colour of lapis lazuli?",
+      "answers": {
+        "A": "Sulfur",
+        "B": "Cobalt",
+        "C": "Copper"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which artery carries deoxygenated blood from the heart to the lungs?",
+      "answers": {
+        "A": "Pulmonary artery",
+        "B": "Aorta",
+        "C": "Carotid artery"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Why does gallium have the unusual property of melting in a warm hand?",
+      "answers": {
+        "A": "It reacts chemically with skin moisture",
+        "B": "Its melting point is approximately 29.8°C",
+        "C": "It absorbs infrared radiation exceptionally quickly"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is an open market operation?",
+      "answers": {
+        "A": "A government auction of farmland",
+        "B": "A central bank's purchase or sale of financial assets to influence monetary conditions",
+        "C": "A system for setting retail prices"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What happens to the boiling point of water when atmospheric pressure decreases?",
+      "answers": {
+        "A": "It decreases",
+        "B": "It increases",
+        "C": "It remains unchanged"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Indian garment consisting of a long piece of cloth draped around the body?",
+      "answers": {
+        "A": "Salwar kameez",
+        "B": "Sari",
+        "C": "Lehenga"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the deliberate removal or destruction of a country's cultural heritage?",
+      "answers": {
+        "A": "Cultural iconoclasm",
+        "B": "Urbanisation",
+        "C": "Assimilation"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who designed the iconic Barcelona church known as the Sagrada Família?",
+      "answers": {
+        "A": "Antoni Gaudí",
+        "B": "Santiago Calatrava",
+        "C": "Lluís Domènech i Montaner"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Put these inventions in chronological order, from earliest to latest: printing press, telephone, television.",
+      "answers": {
+        "A": "Printing press, telephone, television",
+        "B": "Telephone, printing press, television",
+        "C": "Television, telephone, printing press"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which ancient civilisation developed the earliest known form of the 365-day calendar?",
+      "answers": {
+        "A": "Ancient Egyptians",
+        "B": "Ancient Romans",
+        "C": "Ancient Persians"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which part of a neuron receives signals from other nerve cells?",
+      "answers": {
+        "A": "Axon",
+        "B": "Myelin sheath",
+        "C": "Dendrites"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which economic concept describes the benefit lost when choosing one alternative over another?",
+      "answers": {
+        "A": "Marginal utility",
+        "B": "Opportunity cost",
+        "C": "Economies of scale"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Where do ectomycorrhizal fungi typically form their characteristic fungal sheath?",
+      "answers": {
+        "A": "Around plant leaves",
+        "B": "Inside the central vascular cylinder",
+        "C": "Around the outside of fine plant roots"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which country has the city of Trondheim?",
+      "answers": {
+        "A": "Denmark",
+        "B": "Sweden",
+        "C": "Norway"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which part of the human brain is primarily responsible for coordinating balance and movement?",
+      "answers": {
+        "A": "Hypothalamus",
+        "B": "Cerebellum",
+        "C": "Amygdala"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the nautical unit of speed called?",
+      "answers": {
+        "A": "Mile",
+        "B": "Knot",
+        "C": "Fathom"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who designed the Guggenheim Museum in Bilbao?",
+      "answers": {
+        "A": "I. M. Pei",
+        "B": "Frank Gehry",
+        "C": "Zaha Hadid"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the first artificial satellite launched into Earth's orbit?",
+      "answers": {
+        "A": "Explorer 1",
+        "B": "Sputnik 1",
+        "C": "Vanguard 1"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which enzyme in pineapple is responsible for breaking down proteins and causing a tingling sensation in the mouth?",
+      "answers": {
+        "A": "Papain",
+        "B": "Bromelain",
+        "C": "Amylase"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is home to the ancient Inca city of Machu Picchu?",
+      "answers": {
+        "A": "Peru",
+        "B": "Chile",
+        "C": "Bolivia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which sport features the positions of skip, lead and vice-skip?",
+      "answers": {
+        "A": "Lawn bowls",
+        "B": "Curling",
+        "C": "Boccia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which enzyme breaks down dietary fats?",
+      "answers": {
+        "A": "Pepsin",
+        "B": "Lipase",
+        "C": "Amylase"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which material was traditionally used to make the earliest known form of paper in ancient China?",
+      "answers": {
+        "A": "Bamboo, hemp and other plant fibres",
+        "B": "Cotton wool",
+        "C": "Animal hide exclusively"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which gas is produced when yeast ferments sugars in bread dough?",
+      "answers": {
+        "A": "Oxygen",
+        "B": "Carbon dioxide",
+        "C": "Nitrogen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is an angle measuring more than 90 degrees but less than 180 degrees called?",
+      "answers": {
+        "A": "Acute angle",
+        "B": "Right angle",
+        "C": "Obtuse angle"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which physicist discovered the phenomenon of electromagnetic induction?",
+      "answers": {
+        "A": "Michael Faraday",
+        "B": "James Clerk Maxwell",
+        "C": "Heinrich Hertz"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which geological period is commonly known as the Age of Dinosaurs?",
+      "answers": {
+        "A": "Paleozoic",
+        "B": "Cenozoic",
+        "C": "Mesozoic"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the condition in which a person experiences difficulty distinguishing between certain colours, particularly red and green?",
+      "answers": {
+        "A": "Astigmatism",
+        "B": "Colour vision deficiency",
+        "C": "Myopia"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the traditional Spanish dish made with rice, saffron and often seafood or meat?",
+      "answers": {
+        "A": "Gazpacho",
+        "B": "Tortilla española",
+        "C": "Paella"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Fill in the blank: The ancient Inca city of Machu Picchu is located in modern-day ______.",
+      "answers": {
+        "A": "Bolivia",
+        "B": "Chile",
+        "C": "Peru"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city hosted the first official World Expo in 1851?",
+      "answers": {
+        "A": "Paris",
+        "B": "Vienna",
+        "C": "London"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which computer scientist created the Linux kernel?",
+      "answers": {
+        "A": "Dennis Ritchie",
+        "B": "Linus Torvalds",
+        "C": "Ken Thompson"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is credited with developing the first successful polio vaccine?",
+      "answers": {
+        "A": "United States",
+        "B": "Germany",
+        "C": "United Kingdom"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the phrase: The ancient Roman road connecting Rome with Capua was known as the ____.",
+      "answers": {
+        "A": "Via Augusta",
+        "B": "Via Appia",
+        "C": "Via Sacra"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for a government in which religious authorities exercise political power?",
+      "answers": {
+        "A": "Theocracy",
+        "B": "Oligarchy",
+        "C": "Plutocracy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which navigation technique involves estimating a vessel's current position using its previous position, direction and distance travelled?",
+      "answers": {
+        "A": "Triangulation",
+        "B": "Celestial photography",
+        "C": "Dead reckoning"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which battle in 490 BC saw the Athenians defeat a Persian force?",
+      "answers": {
+        "A": "Battle of Marathon",
+        "B": "Battle of Thermopylae",
+        "C": "Battle of Salamis"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which herb is especially common in Vietnamese cuisine and has a fresh, citrusy flavor?",
+      "answers": {
+        "A": "Thai basil",
+        "B": "Sage",
+        "C": "Marjoram"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country produces the most cocoa beans worldwide?",
+      "answers": {
+        "A": "Ghana",
+        "B": "Ivory Coast",
+        "C": "Ecuador"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which musical instrument is traditionally associated with the Andean region and consists of a series of panpipes?",
+      "answers": {
+        "A": "Charango",
+        "B": "Bombo",
+        "C": "Siku"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which city was the principal centre of ukiyo-e production during the Edo period?",
+      "answers": {
+        "A": "Kyoto",
+        "B": "Osaka",
+        "C": "Edo"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I discovered the first antibiotic, penicillin, after noticing mould inhibiting bacterial growth in 1928.",
+      "answers": {
+        "A": "Louis Pasteur",
+        "B": "Joseph Lister",
+        "C": "Alexander Fleming"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the phenomenon in which a sound wave bends around an obstacle?",
+      "answers": {
+        "A": "Diffraction",
+        "B": "Reflection",
+        "C": "Absorption"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which country is credited with developing the board game Go?",
+      "answers": {
+        "A": "China",
+        "B": "Japan",
+        "C": "South Korea"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which economic term describes a sustained general increase in prices across an economy?",
+      "answers": {
+        "A": "Deflation",
+        "B": "Stagflation",
+        "C": "Inflation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which branch of mathematics studies the properties of integers and prime numbers?",
+      "answers": {
+        "A": "Number theory",
+        "B": "Calculus",
+        "C": "Differential geometry"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the traditional Japanese garment worn beneath a kimono?",
+      "answers": {
+        "A": "Nagajuban",
+        "B": "Hakama",
+        "C": "Haori"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which architectural structure in ancient Rome was primarily designed to carry water over long distances using gravity?",
+      "answers": {
+        "A": "Aqueduct",
+        "B": "Amphitheatre",
+        "C": "Basilica"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which instrument is traditionally associated with the Japanese court music genre Gagaku?",
+      "answers": {
+        "A": "Didgeridoo",
+        "B": "Shakuhachi",
+        "C": "Hichiriki"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is a weather radar particularly useful for detecting?",
+      "answers": {
+        "A": "Deep ocean currents",
+        "B": "Precipitation and its movement",
+        "C": "Subsurface earthquakes"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which African waterfall is traditionally known as Mosi-oa-Tunya, meaning 'The Smoke That Thunders'?",
+      "answers": {
+        "A": "Tugela Falls",
+        "B": "Victoria Falls",
+        "C": "Blue Nile Falls"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the specialised pigment that allows octopuses to change colour?",
+      "answers": {
+        "A": "Melanin",
+        "B": "Chromatophores",
+        "C": "Haemoglobin"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which famous museum is located in Paris?",
+      "answers": {
+        "A": "The Prado",
+        "B": "The Louvre",
+        "C": "The Uffizi"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which marine animal is a cartilaginous fish?",
+      "answers": {
+        "A": "Shark",
+        "B": "Tuna",
+        "C": "Seahorse"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Mesopotamian god was associated with the sun and justice?",
+      "answers": {
+        "A": "Enki",
+        "B": "Shamash",
+        "C": "Tammuz"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Who was the Egyptian queen who allied herself with Julius Caesar and later Mark Antony?",
+      "answers": {
+        "A": "Nefertiti",
+        "B": "Hatshepsut",
+        "C": "Cleopatra VII"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which medieval document, sealed by King John in 1215, established the principle that the monarch was subject to the law?",
+      "answers": {
+        "A": "Domesday Book",
+        "B": "Magna Carta",
+        "C": "Bill of Rights"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Chinese official developed an important wooden movable type system around 1298?",
+      "answers": {
+        "A": "Bi Sheng",
+        "B": "Cai Lun",
+        "C": "Wang Zhen"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the principal function of myelin in the nervous system?",
+      "answers": {
+        "A": "Producing neurotransmitters",
+        "B": "Storing calcium",
+        "C": "Insulating nerve fibres to speed up signal transmission"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the process in which a company sells shares to the public for the first time?",
+      "answers": {
+        "A": "Merger",
+        "B": "Initial public offering",
+        "C": "Stock split"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Arrange these inventions from earliest to latest: the mechanical clock, the printing press, and the telephone.",
+      "answers": {
+        "A": "Mechanical clock, printing press, telephone",
+        "B": "Printing press, telephone, mechanical clock",
+        "C": "Telephone, mechanical clock, printing press"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the term for a word that imitates a sound?",
+      "answers": {
+        "A": "Onomatopoeia",
+        "B": "Metaphor",
+        "C": "Alliteration"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the technical name for the fear of long words?",
+      "answers": {
+        "A": "Hippopotomonstrosesquipedaliophobia",
+        "B": "Agoraphobia",
+        "C": "Claustrophobia"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which marine creature has three hearts and blue blood?",
+      "answers": {
+        "A": "Manta ray",
+        "B": "Octopus",
+        "C": "Sea turtle"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which vitamin is synthesised by the human body when skin is exposed to ultraviolet B radiation?",
+      "answers": {
+        "A": "Vitamin C",
+        "B": "Vitamin D",
+        "C": "Vitamin K"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the Japanese art of repairing broken pottery with gold or silver-coloured lacquer?",
+      "answers": {
+        "A": "Origami",
+        "B": "Kintsugi",
+        "C": "Ikebana"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the process through which glaciers gradually move downhill under gravity?",
+      "answers": {
+        "A": "Abrasion",
+        "B": "Deflation",
+        "C": "Glacial flow"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the name of the mathematical field concerned with probability distributions and statistical inference?",
+      "answers": {
+        "A": "Number theory",
+        "B": "Statistics",
+        "C": "Geometry"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is traditionally associated with the invention of the board game Go?",
+      "answers": {
+        "A": "Japan",
+        "B": "South Korea",
+        "C": "China"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which animal is famous for having a transparent head?",
+      "answers": {
+        "A": "Anglerfish",
+        "B": "Manta ray",
+        "C": "Barreleye fish"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What is the primary purpose of the wax coating on many plant leaves?",
+      "answers": {
+        "A": "To attract pollinators",
+        "B": "To reduce water loss",
+        "C": "To absorb sunlight"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the name of the deep-sea zone where sunlight cannot penetrate?",
+      "answers": {
+        "A": "Mesopelagic zone",
+        "B": "Bathypelagic zone",
+        "C": "Epipelagic zone"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which traditional Japanese textile dyeing technique uses indigo?",
+      "answers": {
+        "A": "Aizome",
+        "B": "Shibori",
+        "C": "Nishijin-ori"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which famous composer continued composing music despite becoming profoundly deaf?",
+      "answers": {
+        "A": "Frédéric Chopin",
+        "B": "Ludwig van Beethoven",
+        "C": "Franz Schubert"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which part of a plant conducts water from the roots to the leaves?",
+      "answers": {
+        "A": "Phloem",
+        "B": "Xylem",
+        "C": "Stomata"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which country is famous for the ancient archaeological site of Angkor Wat?",
+      "answers": {
+        "A": "Thailand",
+        "B": "Cambodia",
+        "C": "Vietnam"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the collective name for the tiny pores on plant leaves that regulate gas exchange?",
+      "answers": {
+        "A": "Xylem",
+        "B": "Stomata",
+        "C": "Phloem"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the term for the study of human population statistics, including birth rates and mortality?",
+      "answers": {
+        "A": "Demography",
+        "B": "Ethnography",
+        "C": "Cartography"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European city is famous for the Atomium structure?",
+      "answers": {
+        "A": "Amsterdam",
+        "B": "Brussels",
+        "C": "Copenhagen"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which insect group includes beetles?",
+      "answers": {
+        "A": "Coleoptera",
+        "B": "Hymenoptera",
+        "C": "Hemiptera"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the famous Japanese mountain that is also a volcano?",
+      "answers": {
+        "A": "Mount Fuji",
+        "B": "Mount Aso",
+        "C": "Mount Haku"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European city is traditionally associated with the signing of the Treaty of Maastricht in 1992?",
+      "answers": {
+        "A": "Brussels",
+        "B": "Maastricht",
+        "C": "Strasbourg"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the golden hour?",
+      "answers": {
+        "A": "The period around sunrise or sunset with soft, warm light",
+        "B": "Exactly one hour at noon",
+        "C": "The time when a camera battery is fully charged"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What is the name of the Japanese word for a paper-folding art?",
+      "answers": {
+        "A": "Origami",
+        "B": "Ikebana",
+        "C": "Calligraphy"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which economic indicator measures the total value of goods and services produced within a country during a specific period?",
+      "answers": {
+        "A": "Consumer Price Index",
+        "B": "Gross Domestic Product",
+        "C": "Balance of Trade"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the literary term for a word that sounds like another word but has a different meaning?",
+      "answers": {
+        "A": "Homophone",
+        "B": "Homograph",
+        "C": "Synonym"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which dinosaur is known from fossils found in North America and had a large nasal crest?",
+      "answers": {
+        "A": "Corythosaurus",
+        "B": "Spinosaurus",
+        "C": "Plateosaurus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which European city is divided by the River Tiber?",
+      "answers": {
+        "A": "Rome",
+        "B": "Paris",
+        "C": "Vienna"
+      },
+      "correct_answer": "A"
+    }
+  ]
+}
