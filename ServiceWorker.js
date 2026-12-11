@@ -1,5 +1,5 @@
 /* VERSION: Increase this number for every new game release. */
-const CACHE_VERSION = "funtrivia-v4.2.18";
+const CACHE_VERSION = "funtrivia-v4.2.19";
 const CACHE_NAME = CACHE_VERSION;
 const CACHE_PREFIX = "funtrivia-";
 
