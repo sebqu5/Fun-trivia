@@ -1,115 +1,205 @@
 {
   "questions": [
     {
-      "question": "Which king of Israel had a throne decorated with ivory and overlaid with refined gold? (1 Kings 10:18)",
+      "question": "R — Which biblical woman demonstrated remarkable wisdom when she prevented David from shedding blood? (1 Samuel 25:23-31)",
+      "answers": {
+        "A": "Michal",
+        "B": "Abigail",
+        "C": "Bath-sheba"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Bible character was instructed to take off his sandals because the place where he stood was holy ground?",
+      "answers": {
+        "A": "Joshua",
+        "B": "Elijah",
+        "C": "Moses"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "2 Chronicles 26 — Why was King Uzziah struck with leprosy?",
+      "answers": {
+        "A": "He became proud and unlawfully attempted to burn incense",
+        "B": "He refused to build the temple",
+        "C": "He worshipped foreign gods"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What did the recovered inscription warn foreigners would happen if they crossed the temple barrier?",
+      "answers": {
+        "A": "They would be fined",
+        "B": "They would be responsible for their own death",
+        "C": "They would be permanently expelled from Jerusalem"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "According to Hebrews 10:5, what did God prepare for Jesus?",
+      "answers": {
+        "A": "A royal palace",
+        "B": "A heavenly throne",
+        "C": "A body"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Greek word was used for a thief who typically stole secretly?",
+      "answers": {
+        "A": "Lestes",
+        "B": "Kleptes",
+        "C": "Diakonos"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Why did Jehovah give Israel the power to acquire wealth? (Deuteronomy 8:18)",
+      "answers": {
+        "A": "To carry out his covenant with their forefathers",
+        "B": "To make Israel superior in every business",
+        "C": "To establish a worldwide empire"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "According to Matthew 23:24, what small creature did Jesus mention that people strained out?",
+      "answers": {
+        "A": "The gnat",
+        "B": "The ant",
+        "C": "The locust"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the expression: The Bible's 66 books were written over approximately ______ years.",
+      "answers": {
+        "A": "600",
+        "B": "1,000",
+        "C": "1,600"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "According to 2 Samuel 14:33, what did David do when Absalom finally came before him?",
+      "answers": {
+        "A": "He refused to speak to him",
+        "B": "He sent him away",
+        "C": "He kissed him"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which two men were described as being like lions and as swift as gazelles on the mountains?",
+      "answers": {
+        "A": "The sons of Zeruiah",
+        "B": "The sons of Benjamin",
+        "C": "The sons of Gad"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What did the dove bring back to Noah the second time it returned? (Genesis 8:11)",
+      "answers": {
+        "A": "A branch of cedar",
+        "B": "A freshly plucked olive leaf",
+        "C": "A piece of fruit"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How long did the land have rest during the days of Gideon? Judges 8:28",
+      "answers": {
+        "A": "23 years",
+        "B": "30 years",
+        "C": "40 years"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the principal trade for which Lydia's original city, Thyatira, was known?",
+      "answers": {
+        "A": "Shipbuilding",
+        "B": "Dyeing",
+        "C": "Silver mining"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What is the main message of Song 134, “My Child, Be Wise”?",
+      "answers": {
+        "A": "Seek recognition from others",
+        "B": "Avoid making personal decisions",
+        "C": "Make Jehovah's heart rejoice by being wise"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "According to Genesis 17:7, with whom would Jehovah keep his covenant?",
+      "answers": {
+        "A": "Only with Abraham",
+        "B": "Only with Ishmael",
+        "C": "With Abraham and his offspring throughout their generations"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Who am I? I was the man who cut off a piece of Saul's robe while the king was relieving himself in a cave.",
       "answers": {
         "A": "David",
-        "B": "Solomon",
+        "B": "Jonathan",
+        "C": "Abishai"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What had caught the ram in the thicket? (Genesis 22:13)",
+      "answers": {
+        "A": "Its legs",
+        "B": "Its tail",
+        "C": "Its horns"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the name of the city where Paul first met Lydia?",
+      "answers": {
+        "A": "Thessalonica",
+        "B": "Philippi",
+        "C": "Corinth"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Esther 4:14 — What did Mordecai believe would happen if Esther remained silent?",
+      "answers": {
+        "A": "Relief and deliverance would arise from another source",
+        "B": "The Jews would immediately surrender",
+        "C": "The king would cancel the decree"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the name of the disciple also known as Tabitha? (Acts 9:36)",
+      "answers": {
+        "A": "Lydia",
+        "B": "Dorcas",
+        "C": "Priscilla"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "According to 1 Kings 17:1, during whose reign did Elijah announce a drought?",
+      "answers": {
+        "A": "Solomon",
+        "B": "Hezekiah",
         "C": "Ahab"
       },
-      "correct_answer": "B"
-    },
-    {
-      "question": "In the Bible account at 1 Samuel 17:34-36, which animals had David protected his father's sheep from?",
-      "answers": {
-        "A": "Wolves and foxes",
-        "B": "A lion and a bear",
-        "C": "Wild dogs and leopards"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What happened when Elijah prayed for rain on Mount Carmel? (1 Kings 18:42-45)",
-      "answers": {
-        "A": "A heavy rainstorm developed",
-        "B": "Fire descended again",
-        "C": "The sea dried up"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "In Zechariah's seventh vision, where was the container holding the woman called Wickedness transported?",
-      "answers": {
-        "A": "Babylon",
-        "B": "Egypt",
-        "C": "Shinar"
-      },
       "correct_answer": "C"
     },
     {
-      "question": "What type of song is Psalm 127 identified as in its opening heading?",
-      "answers": {
-        "A": "A Song of the Ascents",
-        "B": "A Song of Mourning",
-        "C": "A Song of Victory"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Where did the leaders of the tower flee after Abimelech captured the city? Judges 9:46",
-      "answers": {
-        "A": "To the vault of the house of El-berith",
-        "B": "To Mount Gerizim",
-        "C": "To the house of Baal-berith"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "In Zephaniah 2:3, what are meek ones encouraged to seek?",
-      "answers": {
-        "A": "Wealth and security",
-        "B": "Jehovah, righteousness, and meekness",
-        "C": "Political independence"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "According to Mark 7:23, where do all these wicked things originate?",
-      "answers": {
-        "A": "From within, out of the heart",
-        "B": "From the surrounding community",
-        "C": "From the food a person consumes"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Complete the expression from Proverbs 30:24: 'There are four things on earth that are instinctively wise, although they are ______.'",
-      "answers": {
-        "A": "Small",
-        "B": "Weak",
-        "C": "Slow"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Which woman concealed the Israelite spies under stalks of flax drying on her roof?",
-      "answers": {
-        "A": "Deborah",
-        "B": "Rahab",
-        "C": "Jael"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "In 2 Kings 4:34, what did Elisha do when he revived the Shunammite woman's son?",
-      "answers": {
-        "A": "He prayed from outside the house",
-        "B": "He stretched himself out over the boy",
-        "C": "He poured water over him"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "Ecclesiastes 2:17 — Why did Solomon become distressed with life?",
-      "answers": {
-        "A": "He lacked material possessions",
-        "B": "He had lost his kingdom",
-        "C": "Human efforts seemed futile and distressing"
-      },
-      "correct_answer": "C"
-    },
-    {
-      "question": "What was the name of the king who had a dream about a giant image with a head of gold?",
+      "question": "Which king's dream featured a huge image with a head of gold, chest of silver, belly of copper and legs of iron?",
       "answers": {
         "A": "Belshazzar",
         "B": "Nebuchadnezzar",
@@ -118,785 +208,695 @@
       "correct_answer": "B"
     },
     {
-      "question": "What did Jesus say his followers should be in Matthew 5:14?",
+      "question": "According to Genesis 17:10, what was the sign of the covenant with Abraham?",
       "answers": {
-        "A": "The salt of the earth",
-        "B": "The shepherds of Israel",
-        "C": "The light of the world"
-      },
-      "correct_answer": "C"
-    },
-    {
-      "question": "Which angel announced the birth of John the Baptist? (Luke 1:11-13)",
-      "answers": {
-        "A": "Gabriel",
-        "B": "Michael",
-        "C": "An unnamed angel"
+        "A": "Circumcision",
+        "B": "The rainbow",
+        "C": "The Sabbath"
       },
       "correct_answer": "A"
     },
     {
-      "question": "When David selected five smooth stones to face Goliath, where did he put them?",
+      "question": "How many years did the Bible-writing period span, from Moses' writings to John's final writings, according to All Scripture Is Inspired of God and Beneficial?",
       "answers": {
-        "A": "In the pouch of his shepherd's bag",
-        "B": "Inside his tunic",
-        "C": "In a leather container attached to his belt"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to “More Than Many Sparrows,” what do the birds not do?",
-      "answers": {
-        "A": "Fly and sing",
-        "B": "Sow and reap",
-        "C": "Build and gather"
+        "A": "About 1,000 years",
+        "B": "About 1,610 years",
+        "C": "About 2,500 years"
       },
       "correct_answer": "B"
     },
     {
-      "question": "I was a young man who fell asleep during Paul's lengthy speech and plunged from a third-story window. Who am I?",
+      "question": "According to the Bible writers chart, who wrote the book of Ruth?",
       "answers": {
-        "A": "Tychicus",
-        "B": "Eutychus",
-        "C": "Trophimus"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "For how many years did the Midianites oppress Israel before Gideon became a deliverer?",
-      "answers": {
-        "A": "Seven years",
-        "B": "Five years",
-        "C": "Twelve years"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What unusual item did Jonathan use to signal David that Saul intended to kill him?",
-      "answers": {
-        "A": "A bow and arrow",
-        "B": "A shepherd's staff",
-        "C": "A piece of cloth"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What did the School of Hillel consider a possible reason for divorce?",
-      "answers": {
-        "A": "Only adultery",
-        "B": "Even something as minor as spoiling a meal",
-        "C": "Only the wife's inability to have children"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "When King Saul's son Jonathan died, what happened to his five-year-old son?",
-      "answers": {
-        "A": "He was taken captive by the Philistines",
-        "B": "He was hidden in the temple",
-        "C": "His nurse dropped him while fleeing, leaving him crippled"
-      },
-      "correct_answer": "C"
-    },
-    {
-      "question": "Numbers 35:11 — Why were cities of refuge established?",
-      "answers": {
-        "A": "To protect someone who unintentionally caused a death",
-        "B": "To imprison foreign kings",
-        "C": "To house the nation's soldiers"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Who was the mother of King Lemuel, whose wise sayings are recorded in Proverbs?",
-      "answers": {
-        "A": "Bath-sheba",
-        "B": "An unnamed queen",
-        "C": "Abigail"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "According to Revelation 19:14, who follow Jesus riding on white horses?",
-      "answers": {
-        "A": "The kings of the earth",
-        "B": "The armies in heaven",
-        "C": "The 144,000 only"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "Which song encourages us to work together in unity? (Song 101)",
-      "answers": {
-        "A": "Working Together in Unity",
-        "B": "Assist Those Who Are Weak",
-        "C": "Shepherds—Gifts in Men"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to Ezra 1:2-3, which Persian king issued a proclamation allowing the Jews to return to Jerusalem?",
-      "answers": {
-        "A": "Cyrus",
-        "B": "Darius",
-        "C": "Ahasuerus"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "When Paul was shipwrecked on his journey to Rome, approximately how many people were aboard the vessel?",
-      "answers": {
-        "A": "176",
-        "B": "276",
-        "C": "376"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "Which two Judean kings have been identified by name on ancient clay seal impressions discussed in The Watchtower?",
-      "answers": {
-        "A": "David and Solomon",
-        "B": "Ahaz and Hezekiah",
-        "C": "Manasseh and Josiah"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "How many anchors did the sailors drop from the stern before daybreak during the voyage to Rome?",
-      "answers": {
-        "A": "Two",
-        "B": "Three",
-        "C": "Four"
-      },
-      "correct_answer": "C"
-    },
-    {
-      "question": "Song 52, ''Christian Dedication,'' says Jehovah created what?",
-      "answers": {
-        "A": "The universe, earth, and sky",
-        "B": "Only the earth",
-        "C": "Only the stars"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "In Lessons You Can Learn From the Bible, which young man defeated Goliath?",
-      "answers": {
-        "A": "Jonathan",
+        "A": "Samuel",
         "B": "David",
-        "C": "Josiah"
+        "C": "Nathan"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the expression Jesus used concerning the four night watches: late in the day, at midnight, at cockcrowing, and ______.",
+      "answers": {
+        "A": "At sunrise",
+        "B": "Early in the morning",
+        "C": "At noon"
       },
       "correct_answer": "B"
     },
     {
-      "question": "What did Jesus say the Samaritan woman could receive from him that would become a source of water within her?",
+      "question": "Who courageously opposed King Ahab's unjust seizure of Naboth's vineyard? (1 Kings 21:17-24)",
       "answers": {
-        "A": "Living water",
-        "B": "The bread of life",
-        "C": "The gift of prophecy"
+        "A": "Elijah",
+        "B": "Nathan",
+        "C": "Isaiah"
       },
       "correct_answer": "A"
     },
     {
-      "question": "In which year did John the Baptist begin his ministry, according to the chronology explained in Insight on the Scriptures?",
+      "question": "Complete the expression: 'The handwriting is on the wall' originated from an event involving which Babylonian king?",
       "answers": {
-        "A": "29 C.E.",
-        "B": "33 C.E.",
-        "C": "36 C.E."
+        "A": "Nebuchadnezzar",
+        "B": "Belshazzar",
+        "C": "Evil-merodach"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which city was famous for its papyrus trade and gave rise to the Greek word associated with the Bible's name?",
+      "answers": {
+        "A": "Byblos",
+        "B": "Tyre",
+        "C": "Sidon"
       },
       "correct_answer": "A"
     },
     {
-      "question": "Which archaeological inscription mentions a dynasty associated with King David?",
+      "question": "Which prophet was instructed to cook his food using human excrement as fuel, before Jehovah allowed him to use cow dung instead? (Ezekiel 4:12-15)",
       "answers": {
-        "A": "The Tel Dan Inscription",
+        "A": "Jeremiah",
+        "B": "Ezekiel",
+        "C": "Hosea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which two spies demonstrated faith and courage when examining Canaan? (Numbers 14:6-9)",
+      "answers": {
+        "A": "Joshua and Caleb",
+        "B": "Moses and Aaron",
+        "C": "Gad and Asher"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In The Origin of Life—Five Questions Worth Asking, what is the function of the cell membrane?",
+      "answers": {
+        "A": "It regulates what enters and leaves the cell",
+        "B": "It produces all the body's oxygen",
+        "C": "It stores memories"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which Bible book records the incident of the woman who dropped a millstone on Abimelech?",
+      "answers": {
+        "A": "Judges",
+        "B": "1 Samuel",
+        "C": "2 Kings"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What did Ashley, who had served for more than 30 years, identify as key to listening well?",
+      "answers": {
+        "A": "Taking extensive notes",
+        "B": "Sitting at the very back",
+        "C": "Preparation"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "After the spirit came out, what did the child seem to be? (Mark 9:26)",
+      "answers": {
+        "A": "Asleep",
+        "B": "Dead",
+        "C": "Unconscious but speaking"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "According to Genesis 22:12, why did Jehovah stop Abraham from sacrificing Isaac?",
+      "answers": {
+        "A": "Isaac had escaped",
+        "B": "Abraham had become tired",
+        "C": "Abraham had demonstrated his fear of God"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "Which Bible writer was a prince and prophet and completed his book before 648 B.C.E.?",
+      "answers": {
+        "A": "Zephaniah",
+        "B": "Habakkuk",
+        "C": "Nahum"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "According to Acts 18:12, which Roman official was the proconsul of Achaia when Paul was brought before him?",
+      "answers": {
+        "A": "Felix",
+        "B": "Gallio",
+        "C": "Sergius Paulus"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What motivated the other officials to investigate Daniel? (Daniel 6:4)",
+      "answers": {
+        "A": "Their desire to improve the kingdom",
+        "B": "Their fear of Babylon",
+        "C": "Jealousy and resentment"
+      },
+      "correct_answer": "C"
+    },
+    {
+      "question": "What was the earliest known reference to Israel outside the Bible, according to Awake!—2010?",
+      "answers": {
+        "A": "The Merneptah Stela",
         "B": "The Rosetta Stone",
-        "C": "The Siloam Inscription"
+        "C": "The Cyrus Cylinder"
       },
       "correct_answer": "A"
     },
     {
-      "question": "Which Bible writer completed his writings at approximately 98 C.E., bringing the writing of the Scriptures to a close?",
+      "question": "According to Mark 7:35, what happened immediately after Jesus said 'Ephphatha'?",
       "answers": {
-        "A": "The apostle Peter",
-        "B": "The apostle Paul",
-        "C": "The apostle John"
+        "A": "The man's eyes were opened",
+        "B": "His ears were opened and his speech impediment was removed",
+        "C": "His legs were strengthened"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Israelite king was foretold by name more than 300 years before he destroyed Jeroboam's altar at Bethel?",
+      "answers": {
+        "A": "Hezekiah",
+        "B": "Josiah",
+        "C": "Manasseh"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "In “Joy of Conventions,” what do we feel when attending a convention?",
+      "answers": {
+        "A": "Unity and love",
+        "B": "Competition and fear",
+        "C": "Isolation and sadness"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "How many times did Naaman immerse himself in the Jordan River before his leprosy disappeared? (2 Kings 5:14)",
+      "answers": {
+        "A": "Three",
+        "B": "Five",
+        "C": "Seven"
       },
       "correct_answer": "C"
     },
     {
-      "question": "According to Exodus 31:18, what was written on the two tablets of stone?",
+      "question": "Which two men were appointed to oversee the distribution of food to the widows in Jerusalem's early Christian congregation?",
       "answers": {
-        "A": "The Ten Commandments",
-        "B": "The names of Israel's tribes",
-        "C": "The genealogy of Moses"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What was the name of the city from which Aquila originally came before settling in Corinth?",
-      "answers": {
-        "A": "Tarsus",
-        "B": "Pontus",
-        "C": "Antioch"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "Which direction did Jonah go after leaving Nineveh, where he made himself a temporary shelter?",
-      "answers": {
-        "A": "East of the city",
-        "B": "West of the city",
-        "C": "South of the city"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to 1 Chronicles 8:12, what two places did Shemed build?",
-      "answers": {
-        "A": "Ono and Lod",
-        "B": "Geba and Gibeon",
-        "C": "Aijalon and Gath"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Which king was assassinated by his servant Zimri? (1 Kings 16:9-10)",
-      "answers": {
-        "A": "Ahab",
-        "B": "Omri",
-        "C": "Elah"
+        "A": "Peter and John",
+        "B": "Paul and Barnabas",
+        "C": "The seven qualified men selected by the congregation"
       },
       "correct_answer": "C"
     },
     {
-      "question": "What unusual action did Jesus perform for his disciples during his final evening with them before his death?",
+      "question": "Song 68, 'Sowing Kingdom Seed', uses which comparison for the preaching work?",
       "answers": {
-        "A": "He washed their feet",
-        "B": "He anointed their heads",
-        "C": "He cut their hair"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to 1 Kings 14:8, in whose eyes did David do what was right?",
-      "answers": {
-        "A": "Jehovah's",
-        "B": "Jeroboam's",
-        "C": "Rehoboam's"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What was the name of the Israelite woman who hid the messengers sent by King Saul's son Ish-bosheth?",
-      "answers": {
-        "A": "Michal",
-        "B": "Rahab",
-        "C": "Abigail"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Which king was struck with leprosy after presumptuously attempting to burn incense in Jehovah's temple?",
-      "answers": {
-        "A": "Uzziah",
-        "B": "Ahaz",
-        "C": "Amaziah"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to the Bible's account, which city did Sargon II claim to have captured in his royal annals?",
-      "answers": {
-        "A": "Jericho",
-        "B": "Samaria",
-        "C": "Jerusalem"
+        "A": "Building a house",
+        "B": "Sowing seeds",
+        "C": "Climbing a mountain"
       },
       "correct_answer": "B"
     },
     {
-      "question": "According to Galatians 5:22, what quality follows love?",
+      "question": "Which Scripture says that Jehovah is near to those brokenhearted? (Psalm 34:18)",
       "answers": {
-        "A": "Kindness",
-        "B": "Joy",
-        "C": "Faith"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What was the name of the Assyrian king whose records mention receiving tribute from Jehu?",
-      "answers": {
-        "A": "Tiglath-pileser III",
-        "B": "Shalmaneser III",
-        "C": "Sargon II"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "How old was David when he died? (1 Kings 2:10, 11; 2 Samuel 5:4)",
-      "answers": {
-        "A": "60 years",
-        "B": "70 years",
-        "C": "80 years"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What did the Israelites do with the blood of the Passover animal before eating it? (Exodus 12:7)",
-      "answers": {
-        "A": "Sprinkled it on the altar",
-        "B": "Put it on the doorposts and upper doorframe",
-        "C": "Poured it into a bronze basin outside the house"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "Which Bible book was completed in 1512 B.C.E. and covered just one month of events?",
-      "answers": {
-        "A": "Exodus",
-        "B": "Leviticus",
-        "C": "Numbers"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What does Galatians 3:24 say the Law served as?",
-      "answers": {
-        "A": "A permanent arrangement for salvation",
-        "B": "A replacement for the Abrahamic promise",
-        "C": "A tutor leading to Christ"
+        "A": "Psalm 19:1",
+        "B": "Psalm 91:1",
+        "C": "Psalm 34:18"
       },
       "correct_answer": "C"
     },
     {
-      "question": "According to Genesis 41:42, what did Pharaoh give Joseph as a symbol of authority?",
+      "question": "What was the main practical advantage of allowing pigeons as well as turtledoves to be offered in sacrifice?",
       "answers": {
-        "A": "A golden crown",
-        "B": "A royal sword",
-        "C": "His signet ring"
+        "A": "Pigeons were available throughout the year",
+        "B": "Pigeons were considered more valuable",
+        "C": "Pigeons required no preparation"
       },
-      "correct_answer": "C"
+      "correct_answer": "A"
     },
     {
-      "question": "Which apostle was described as having a mother-in-law who was healed by Jesus?",
+      "question": "Which prophet's words were fulfilled by the slaughter of the young boys? (Matthew 2:17, 18)",
       "answers": {
-        "A": "John",
-        "B": "Peter",
-        "C": "Thomas"
+        "A": "Jeremiah",
+        "B": "Isaiah",
+        "C": "Amos"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the description: Rahab hid the Israelite spies beneath stalks of ______ on her roof.",
+      "answers": {
+        "A": "Flax",
+        "B": "Barley",
+        "C": "Wheat"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In 'Keep Yourselves in God's Love', what does Romans 12:2 encourage Christians not to do?",
+      "answers": {
+        "A": "Be molded by this system of things",
+        "B": "Study the Scriptures",
+        "C": "Renew their minds"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "According to Zechariah 4:6, by what would the temple work be accomplished?",
+      "answers": {
+        "A": "Military strength",
+        "B": "Jehovah's spirit",
+        "C": "Human wealth"
       },
       "correct_answer": "B"
     },
     {
-      "question": "What was the name of the commander of King Saul's army?",
+      "question": "According to Psalm 23:1, Jehovah is compared to what?",
       "answers": {
-        "A": "Abner",
-        "B": "Joab",
-        "C": "Abishai"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to Ezra 10:4, what encouragement was Ezra given?",
-      "answers": {
-        "A": "Rise up and act; we are with you",
-        "B": "Leave Jerusalem immediately",
-        "C": "Wait for the Persian king"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "In the publication The Bible—What Is Its Message?, who led the Israelites out of Egypt?",
-      "answers": {
-        "A": "Joshua",
-        "B": "Aaron",
-        "C": "Moses"
+        "A": "A king",
+        "B": "A fortress",
+        "C": "A shepherd"
       },
       "correct_answer": "C"
     },
     {
-      "question": "According to Romans 1:20, what can be understood from creation?",
+      "question": "Ehud was left-handed. On which side of his body did he conceal his sword before meeting King Eglon? (Judges 3:15, 16)",
       "answers": {
-        "A": "The names of every angel",
-        "B": "The future of every nation",
-        "C": "God's invisible qualities"
-      },
-      "correct_answer": "C"
-    },
-    {
-      "question": "According to Matthew 6:26, what can we learn from the birds?",
-      "answers": {
-        "A": "They gather wealth",
-        "B": "Jehovah provides for them",
-        "C": "They never experience danger"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "How many armed men had already fallen from the Easterners' army by Judges 8:10?",
-      "answers": {
-        "A": "120,000",
-        "B": "15,000",
-        "C": "77,000"
+        "A": "His right thigh",
+        "B": "His left thigh",
+        "C": "Behind his back"
       },
       "correct_answer": "A"
     },
     {
-      "question": "According to John 19:26-27, who did Jesus entrust his mother to?",
+      "question": "Which Bible writer was a fisherman before becoming an apostle and contributed three letters as well as a Gospel?",
       "answers": {
         "A": "Peter",
-        "B": "The disciple whom he loved",
-        "C": "Joseph of Arimathea"
+        "B": "John",
+        "C": "James"
       },
       "correct_answer": "B"
     },
     {
-      "question": "Which commandment did Jesus mention concerning parents? (Mark 7:10; Exodus 20:12)",
+      "question": "Which Bible writer was identified in All Scripture Is Inspired of God and Beneficial as a singer who wrote some of the Psalms?",
       "answers": {
-        "A": "You must not steal",
-        "B": "Honor your father and your mother",
-        "C": "You must not bear false witness"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "In the Bible account at Genesis 35:18, what was Rachel's second son's name?",
-      "answers": {
-        "A": "Judah",
-        "B": "Benjamin",
-        "C": "Joseph"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "Who was the first woman to become a judge in Israel? (Judges 4:4)",
-      "answers": {
-        "A": "Ruth",
-        "B": "Deborah",
-        "C": "Abigail"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What was the name of the young man who fell asleep during Paul's lengthy speech in Troas?",
-      "answers": {
-        "A": "Trophimus",
-        "B": "Eutychus",
-        "C": "Aristarchus"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "In which cave was the Isaiah scroll discovered in 1947?",
-      "answers": {
-        "A": "Cave 11",
-        "B": "Cave 1",
-        "C": "Cave 4"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What did the Syrians mistakenly hear that caused them to abandon their camp near Samaria?",
-      "answers": {
-        "A": "The sound of chariots crossing a river",
-        "B": "The sound of a great military force",
-        "C": "The sound of Israelite trumpets"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What was the approximate year when the first systematic modern archaeological excavations began in Egypt, according to the publication?",
-      "answers": {
-        "A": "1850",
-        "B": "1843",
-        "C": "1890"
+        "A": "Asaph",
+        "B": "Agur",
+        "C": "Lemuel"
       },
       "correct_answer": "A"
     },
     {
-      "question": "According to Psalm 37:4, what will Jehovah grant?",
+      "question": "According to Romans 2:14-15, what does a person's conscience do?",
       "answers": {
-        "A": "The desires of your heart",
-        "B": "Every material possession requested",
-        "C": "Freedom from every problem"
+        "A": "It serves as a witness, accusing or excusing him",
+        "B": "It guarantees perfect decisions",
+        "C": "It replaces the need for Bible knowledge"
       },
       "correct_answer": "A"
     },
     {
-      "question": "Psalm 27:1 — Whom did David identify as his light and salvation?",
+      "question": "According to Acts 28:30-31, what was Paul doing while under house arrest in Rome?",
       "answers": {
-        "A": "The king of Israel",
-        "B": "The high priest",
-        "C": "Jehovah"
+        "A": "Preaching about God's Kingdom",
+        "B": "Serving as a Roman governor",
+        "C": "Preparing to become emperor"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Complete the expression from Proverbs 30:25: 'The ants are not a strong people, yet they prepare their food in the ______.'",
+      "answers": {
+        "A": "Summer",
+        "B": "Spring",
+        "C": "Winter"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "According to Revelation 7:1-3, what was placed on the foreheads of God's slaves?",
+      "answers": {
+        "A": "A golden crown",
+        "B": "A written prophecy",
+        "C": "A seal"
       },
       "correct_answer": "C"
     },
     {
-      "question": "Why was the camel considered unclean? (Deuteronomy 14:7)",
+      "question": "According to Joshua 6:20, how did the people enter the city after the wall fell?",
       "answers": {
-        "A": "It chewed the cud but did not have split hooves",
-        "B": "It had split hooves but did not chew the cud",
-        "C": "It had no horns"
+        "A": "Straight ahead",
+        "B": "Through one designated gate",
+        "C": "After waiting until evening"
       },
       "correct_answer": "A"
     },
     {
-      "question": "What was the name of the high priest who questioned Jesus?",
+      "question": "Which son of David tried to seize the throne before Solomon became king? (1 Kings 1:5)",
       "answers": {
-        "A": "Caiaphas",
-        "B": "Annas",
-        "C": "Gamaliel"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "When should we not withhold good from others? (Proverbs 3:27)",
-      "answers": {
-        "A": "When it is within our power to help",
-        "B": "Only during special occasions",
-        "C": "Only when asked repeatedly"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to Genesis 19:8, what was notable about Lot's two daughters?",
-      "answers": {
-        "A": "They had never had sexual relations with a man",
-        "B": "They were married to the visitors",
-        "C": "They were already living in Zoar"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What material was wrapped around the Isaiah scroll found in the Dead Sea cave?",
-      "answers": {
-        "A": "Linen",
-        "B": "Wool",
-        "C": "Cotton"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Complete the expression: The Hebrew word cho'dhesh, meaning month, comes from a root meaning ______.",
-      "answers": {
-        "A": "Harvest",
-        "B": "New",
-        "C": "Count"
+        "A": "Absalom",
+        "B": "Adonijah",
+        "C": "Amnon"
       },
       "correct_answer": "B"
     },
     {
-      "question": "According to Acts 20:35, what words of Jesus did Paul quote that are not recorded in the four Gospel accounts?",
+      "question": "What was the original purpose of the Ark's four feet, according to Insight on the Scriptures?",
       "answers": {
-        "A": "There is more happiness in giving than there is in receiving",
-        "B": "The meek will inherit the earth",
-        "C": "Love your enemies"
+        "A": "To raise the chest off the floor",
+        "B": "To secure it inside the tabernacle",
+        "C": "To support the golden cherubs"
       },
       "correct_answer": "A"
     },
     {
-      "question": "What was the name of the Jewish man whose five daughters successfully appealed for an inheritance when their father died without sons?",
+      "question": "What does 1 Corinthians 10:13 assure Christians about temptation?",
       "answers": {
-        "A": "Zelophehad",
-        "B": "Korah",
-        "C": "Eleazar"
+        "A": "God provides a way out so they can endure",
+        "B": "They will never experience temptation",
+        "C": "They must overcome everything without help"
       },
       "correct_answer": "A"
     },
     {
-      "question": "How many men did Gideon eventually take into battle against the Midianites after Jehovah reduced his army?",
+      "question": "Which of these was NOT one of the three languages used in the Behistun Inscription?",
       "answers": {
-        "A": "300",
-        "B": "1,000",
-        "C": "3,000"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What do the many waters represent in Revelation 17:15?",
-      "answers": {
-        "A": "Literal oceans",
-        "B": "Angels and spirits",
-        "C": "Peoples, crowds, nations, and languages"
+        "A": "Old Persian",
+        "B": "Elamite",
+        "C": "Hebrew"
       },
       "correct_answer": "C"
     },
     {
-      "question": "What was the name of the father of King Uzziah? (2 Kings 15:1-2)",
+      "question": "What was the name of the Roman military officer who commanded 100 soldiers and became a Christian after Peter preached to him? (Acts 10:1)",
       "answers": {
-        "A": "Amaziah",
-        "B": "Jotham",
-        "C": "Joash"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "How much did Zacchaeus promise to give to the poor?",
-      "answers": {
-        "A": "Half his belongings",
-        "B": "One-quarter of his belongings",
-        "C": "All his belongings"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What was the original meaning of the name Dorcas?",
-      "answers": {
-        "A": "Dove",
-        "B": "Gazelle",
-        "C": "Lily"
+        "A": "Julius",
+        "B": "Cornelius",
+        "C": "Claudius"
       },
       "correct_answer": "B"
     },
     {
-      "question": "How did Jesus react when his disciples tried to prevent people from bringing children to him? (Mark 10:14)",
+      "question": "In “Hearer of Prayer,” what is Jehovah called?",
       "answers": {
-        "A": "He ignored the situation",
-        "B": "He praised the disciples",
-        "C": "He became indignant"
+        "A": "The Hearer of Prayer",
+        "B": "The Judge of Nations",
+        "C": "The King of Earth"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What was the name of the woman who hid the household idols in her camel's saddle?",
+      "answers": {
+        "A": "Leah",
+        "B": "Rachel",
+        "C": "Bilhah"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Gospel was completed first, according to the chronology chart in All Scripture Is Inspired of God and Beneficial?",
+      "answers": {
+        "A": "Matthew",
+        "B": "Mark",
+        "C": "Luke"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Who circumcised her son using a flint stone after Moses encountered Jehovah's angel? (Exodus 4:24-26)",
+      "answers": {
+        "A": "Miriam",
+        "B": "Zipporah",
+        "C": "Jochebed"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Which Babylonian ruler's policy of returning captives to their homelands is corroborated by an ancient clay cylinder?",
+      "answers": {
+        "A": "Nebuchadnezzar",
+        "B": "Cyrus the Great",
+        "C": "Belshazzar"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What did Samuel say was better than sacrifice? (1 Samuel 15:22)",
+      "answers": {
+        "A": "Obedience",
+        "B": "Generosity",
+        "C": "Public worship"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which two men conducted important property-related transactions at city gates?",
+      "answers": {
+        "A": "Abraham and Boaz",
+        "B": "Moses and Joshua",
+        "C": "David and Solomon"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Where was Jesus baptized? (Mark 1:9)",
+      "answers": {
+        "A": "The Jordan River",
+        "B": "The Euphrates River",
+        "C": "The Nile River"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "V — What was the name of the Roman official who succeeded Felix as governor of Judea? (Acts 24:27)",
+      "answers": {
+        "A": "Gallio",
+        "B": "Festus",
+        "C": "Pilate"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the Jewish Christian who accompanied Paul and Barnabas but later deserted them in Pamphylia?",
+      "answers": {
+        "A": "John Mark",
+        "B": "Silas",
+        "C": "Titus"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In Genesis 39:9, what reason did Joseph give for refusing Potiphar's wife's advances?",
+      "answers": {
+        "A": "He feared losing his position",
+        "B": "He did not want to sin against God",
+        "C": "He had promised his brothers"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the name of the Christian woman who lived in Joppa and was known for good deeds? (Acts 9:36)",
+      "answers": {
+        "A": "Lydia",
+        "B": "Tabitha",
+        "C": "Phoebe"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "Song 131 — “What God Has Yoked Together”: What does Jehovah bring together in marriage?",
+      "answers": {
+        "A": "A man and a woman",
+        "B": "Two congregations",
+        "C": "Two families only"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What did Jonathan dip into the honeycomb before bringing it to his mouth? (1 Samuel 14:27)",
+      "answers": {
+        "A": "His spear",
+        "B": "The end of his staff",
+        "C": "His finger"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What did Jonathan's armor-bearer say when Jonathan proposed attacking the Philistine outpost?",
+      "answers": {
+        "A": "Jehovah will fight for us",
+        "B": "Do whatever your heart inclines you to do",
+        "C": "Wait until the army arrives"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "According to James 1:2-4, what can the testing of our faith produce?",
+      "answers": {
+        "A": "Material prosperity",
+        "B": "Freedom from all trials",
+        "C": "Endurance"
       },
       "correct_answer": "C"
     },
     {
-      "question": "The Gezer Calendar is believed to have been written as what kind of exercise?",
+      "question": "Which expression describes the special position of closeness and favour that John enjoyed when reclining beside Jesus at the Last Passover? (John 13:23)",
       "answers": {
-        "A": "A schoolboy's memory exercise",
-        "B": "A royal tax record",
-        "C": "A priest's agricultural manual"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "According to Isaiah 42:8, does Jehovah share his glory with another?",
-      "answers": {
-        "A": "Yes, with every human ruler",
-        "B": "No",
-        "C": "Yes, with idols"
+        "A": "The right-hand position",
+        "B": "The bosom position",
+        "C": "The firstborn position"
       },
       "correct_answer": "B"
     },
     {
-      "question": "What identifying item did Rahab have to hang in her window to protect her household?",
+      "question": "According to Genesis 1:26, over which creatures did God give humans authority?",
       "answers": {
-        "A": "A red cord",
-        "B": "A white cloth",
-        "C": "A woollen blanket"
+        "A": "Fish, birds, and animals of the earth",
+        "B": "Angels and demons",
+        "C": "Only domestic animals"
       },
       "correct_answer": "A"
     },
     {
-      "question": "According to the Watchtower discussion of Lydia, what expensive substance could be extracted from certain marine mollusks to produce purple dye?",
+      "question": "According to Daniel 8:3-7, which animals were represented in Daniel's vision by the two-horned ram and the hairy male goat?",
       "answers": {
-        "A": "Indigo",
-        "B": "Tyrian purple",
-        "C": "Saffron"
+        "A": "Medo-Persia and Greece",
+        "B": "Babylon and Egypt",
+        "C": "Assyria and Rome"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "What did the millstone crush? Judges 9:53",
+      "answers": {
+        "A": "His skull",
+        "B": "His sword arm",
+        "C": "His leg"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "When making papyrus sheets, how were the strips arranged?",
+      "answers": {
+        "A": "In alternating layers with the fibres running in different directions",
+        "B": "In one layer running parallel",
+        "C": "In a circular pattern"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Song 88, “Make Me Know Your Ways”: What should we ask Jehovah to help us understand?",
+      "answers": {
+        "A": "The world's changing philosophies",
+        "B": "His ways and guidance",
+        "C": "Other people's private affairs"
       },
       "correct_answer": "B"
     },
     {
-      "question": "Which statement correctly identifies the relationship between Mahlon and Chilion?",
+      "question": "According to the marginal references for 2 Samuel 14:7, which two passages concern the avenger of blood?",
       "answers": {
-        "A": "They were brothers",
-        "B": "They were cousins",
-        "C": "They were father and son"
+        "A": "Numbers 35:19 and Deuteronomy 19:11, 12",
+        "B": "Exodus 19:5 and Numbers 6:27",
+        "C": "Deuteronomy 3:14 and Genesis 45:15"
       },
       "correct_answer": "A"
     },
     {
-      "question": "In 1 Timothy 1:5, what results from love out of a clean heart, a good conscience and faith without hypocrisy?",
-      "answers": {
-        "A": "The objective of the commandment",
-        "B": "Material prosperity",
-        "C": "Political authority"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Which song is number 47?",
-      "answers": {
-        "A": "Pray to Jehovah Each Day",
-        "B": "Daily Walking With Jehovah",
-        "C": "Making Jehovah’s Heart Glad"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What was unusual about the six stone water jars at the wedding in Cana?",
-      "answers": {
-        "A": "They were used exclusively for storing wine",
-        "B": "They were made from imported marble",
-        "C": "They were provided for Jewish purification practices"
-      },
-      "correct_answer": "C"
-    },
-    {
-      "question": "Who am I? I was a young man whose Greek father was mentioned by Paul, although my mother was a Jewish believer. (Acts 16:1)",
+      "question": "Which Roman commander unexpectedly withdrew his troops after surrounding Jerusalem decades before its destruction?",
       "answers": {
         "A": "Titus",
-        "B": "Timothy",
-        "C": "Silas"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "According to Psalm 40:3, what effect would David's experience have on many people?",
-      "answers": {
-        "A": "They would see, fear Jehovah, and trust in him",
-        "B": "They would leave their homes",
-        "C": "They would become kings"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "Where did David pretend to be insane to escape danger? (1 Samuel 21:10-15)",
-      "answers": {
-        "A": "Gath",
-        "B": "Moab",
-        "C": "Jerusalem"
-      },
-      "correct_answer": "A"
-    },
-    {
-      "question": "What did ancient Israelites use sloping rooftops for in connection with their water supply?",
-      "answers": {
-        "A": "To direct water into irrigation ditches",
-        "B": "To prevent water from reaching wells",
-        "C": "To channel rainwater into cisterns"
+        "B": "Vespasian",
+        "C": "Cestius Gallus"
       },
       "correct_answer": "C"
     },
     {
-      "question": "According to 2 Samuel 6:14-16, what did David do when the Ark was brought to Jerusalem?",
+      "question": "According to the Bible's account, which ruler ordered the destruction of the male children in Bethlehem who were two years old and under?",
       "answers": {
-        "A": "He offered a lengthy speech",
-        "B": "He danced with all his might",
-        "C": "He played a trumpet"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "What did ancient document handlers often place around a document before applying a lump of wet clay and stamping it?",
-      "answers": {
-        "A": "A leather strap",
-        "B": "A cord",
-        "C": "A metal chain"
-      },
-      "correct_answer": "B"
-    },
-    {
-      "question": "According to Romans 12:12, what should Christians be constant in?",
-      "answers": {
-        "A": "Prayer",
-        "B": "Argument",
-        "C": "Seeking wealth"
+        "A": "Herod the Great",
+        "B": "Herod Antipas",
+        "C": "Pontius Pilate"
       },
       "correct_answer": "A"
     },
     {
-      "question": "CHALLENGING — After Sisera fled to Jael's tent, what unusual drink did she give him when he requested water? (Judges 4:19)",
+      "question": "Which psalm is cross-referenced with Oreb and Zeeb in Judges 7:25?",
       "answers": {
-        "A": "Curdled milk",
-        "B": "Goat's milk mixed with honey",
-        "C": "Fermented wine"
+        "A": "Psalm 83:11",
+        "B": "Psalm 23:4",
+        "C": "Psalm 110:1"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "According to 2 Samuel 14:2, what did Joab tell the woman from Tekoa not to do?",
+      "answers": {
+        "A": "Eat bread",
+        "B": "Rub herself with oil",
+        "C": "Speak to the king"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "How many baskets of leftovers did Jesus remind the disciples were collected after feeding the 5,000? (Matthew 16:9)",
+      "answers": {
+        "A": "Seven",
+        "B": "Twelve",
+        "C": "Three"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "According to Joshua 7:8, what did Joshua ask Jehovah after Israel's retreat?",
+      "answers": {
+        "A": "What can I say now that Israel has turned its back before its enemies?",
+        "B": "Why did the priests leave the Ark?",
+        "C": "Why did Jericho fall?"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "In the publication Pure Worship of Jehovah—Restored At Last!, which prophet's visions feature prominently?",
+      "answers": {
+        "A": "Jeremiah",
+        "B": "Ezekiel",
+        "C": "Hosea"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What happened to the ships that King Jehoshaphat built at Ezion-geber?",
+      "answers": {
+        "A": "They were captured by the Egyptians",
+        "B": "They were wrecked and could not sail",
+        "C": "They were destroyed by fire"
+      },
+      "correct_answer": "B"
+    },
+    {
+      "question": "What was the principal man's name on Malta whose father Paul healed of fever and dysentery?",
+      "answers": {
+        "A": "Publius",
+        "B": "Claudius",
+        "C": "Sergius"
+      },
+      "correct_answer": "A"
+    },
+    {
+      "question": "Which biblical character used a two-edged sword approximately one cubit long to assassinate King Eglon?",
+      "answers": {
+        "A": "Ehud",
+        "B": "Shamgar",
+        "C": "Othniel"
       },
       "correct_answer": "A"
     }
